@@ -1,0 +1,16 @@
+{
+  "id": "yoka33/blind-discovery-22dd7b15-1",
+  "title": "blind-discovery-22dd7b15-1",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "talkingdata-adtracking-fraud-detection"
+  ],
+  "kernel_sources": []
+}

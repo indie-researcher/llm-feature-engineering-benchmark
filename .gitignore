@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.kaggle/
+.env
+
+results/workers/
+results/report.json
+results/missing_after_run.json
