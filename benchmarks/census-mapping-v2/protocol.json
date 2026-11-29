@@ -1,0 +1,16 @@
+{
+  "census_sha256": "7baf754794f8addc6a2586ec8782e447bbea809419d3365cb6a5e0dca9d9e1d3",
+  "task_sha256": "c1520a11115c8d2d999c2d7ee7bf15ba48a3943b0e0961216fe038abb04d1ab6",
+  "analyzer_sha256": "814af09bff5d2edcbf3cdfe75644fc68100eb0d108505139afaf40b35ba175c9",
+  "models": [
+    "gpt-6.2-astra",
+    "claude-sonnet-5-5-default"
+  ],
+  "reps": 10,
+  "budget": 30,
+  "arms": [
+    "canonical_blind",
+    "renamed_blind",
+    "renamed_semantic"
+  ]
+}
