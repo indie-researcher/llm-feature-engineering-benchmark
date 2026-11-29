@@ -1,0 +1,34 @@
+[
+  {
+    "competition": "talkingdata-adtracking-fraud-detection",
+    "gpu": false,
+    "id": "yoka33/blind-night-13c84247-td-dev",
+    "job": "td-dev",
+    "path": "kaggle/blind-night-13c84247-td-dev",
+    "slug": "blind-night-13c84247-td-dev"
+  },
+  {
+    "competition": "talkingdata-adtracking-fraud-detection",
+    "gpu": false,
+    "id": "yoka33/blind-night-13c84247-td-nov7",
+    "job": "td-nov7",
+    "path": "kaggle/blind-night-13c84247-td-nov7",
+    "slug": "blind-night-13c84247-td-nov7"
+  },
+  {
+    "competition": "avazu-ctr-prediction",
+    "gpu": true,
+    "id": "yoka33/blind-night-13c84247-avazu",
+    "job": "avazu",
+    "path": "kaggle/blind-night-13c84247-avazu",
+    "slug": "blind-night-13c84247-avazu"
+  },
+  {
+    "competition": "ieee-fraud-detection",
+    "gpu": true,
+    "id": "yoka33/blind-night-13c84247-ieee",
+    "job": "ieee",
+    "path": "kaggle/blind-night-13c84247-ieee",
+    "slug": "blind-night-13c84247-ieee"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "benchmarks/night-replication-v1/PROTOCOL.md": "d12bf4455d558e9c897cd222c16b0f8f6fa7da91d19c8f32afa9f40448dd2eea",
+  "benchmarks/night-replication-v1/analyze.py": "e54e9ed1461f23e0f55598b54874835ba9b8d3130537a1801f8c30b9d7598b9e",
+  "benchmarks/night-replication-v1/common.py": "831c5dc26f43ee564afdb5a09641c1e5f1a4c722badb2a72f5a400bc8b281e6d",
+  "benchmarks/night-replication-v1/kernels.json": "18baabe0ea51722c4b49dc70f93ea1c6c90b90278840276a58dfc4d263a8b2aa",
+  "benchmarks/night-replication-v1/plan.json": "13c842476444018dd74965927ea64473c4a80fd664ef651e0805a41e6bf5fb8f",
+  "benchmarks/night-replication-v1/prepare.py": "bc71ead481085cc71741253b76a11e1ded41dcbe33b219994fc5d2231ba12ec9",
+  "benchmarks/night-replication-v1/td.py": "3d99e02406e2645e63aae4a637286765a528398022f3b8fa89f4785f09f73f52",
+  "benchmarks/night-replication-v1/transfer.py": "bd80e735e3ac70997e27ffa26dd72644c624f114d714e8dc29de7a3fa8c05a4a",
+  "kaggle/blind-night-13c84247-avazu/kernel-metadata.json": "18485b74718d4be7d114f7079aee5c8ba42ad6a8beafcf610b7a4015ef7bf1aa",
+  "kaggle/blind-night-13c84247-avazu/run.py": "6f190f09a6f4a719e682e6f867b7cb35edc98944dd4304fc6566234d97ba1291",
+  "kaggle/blind-night-13c84247-ieee/kernel-metadata.json": "d3659051fa1da2eedc690b1d8cda6948d584cba7f02899cd27080ba7dde163af",
+  "kaggle/blind-night-13c84247-ieee/run.py": "83273af8480351d82e984ae1a84aa081c40398e73374bf232c861708dae57ef5",
+  "kaggle/blind-night-13c84247-td-dev/kernel-metadata.json": "d3eaca38d03d0c4fb3712b2e787803ab9f8c155e55ce63510ef5d8d210801b1a",
+  "kaggle/blind-night-13c84247-td-dev/run.py": "01053bc1948aebf60750ffaf844f6c5a8c988b78b3638e145d5a06033eea94b5",
+  "kaggle/blind-night-13c84247-td-nov7/kernel-metadata.json": "7d0e361f1991983a19aa2c84d34e4f3262cb98c46ba6bac415d6600d414b3505",
+  "kaggle/blind-night-13c84247-td-nov7/run.py": "458c7dd6466c87de00daf117779040bce78d016faa5b8efae3f806d9dfb0e59d"
+}
