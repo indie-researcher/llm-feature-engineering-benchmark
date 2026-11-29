@@ -1,7 +1,7 @@
 {
   "census_sha256": "7baf754794f8addc6a2586ec8782e447bbea809419d3365cb6a5e0dca9d9e1d3",
   "task_sha256": "a92d41c55a8a05649eea30d7108cfe7b3e0c827a65c9b92831c93b638c32bb47",
-  "analyzer_sha256": "4262c3506cec688a70287af83458043c4a6e5ed5ae03c5af4b5465e73011c05f",
+  "analyzer_sha256": "4e384829ee0b0c753fc60fb9a4b5175f2896ede1a3de061e088f3adfd86e49c5",
   "budget": 30,
   "reps": 3,
   "models": [

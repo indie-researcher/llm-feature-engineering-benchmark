@@ -71,7 +71,8 @@ def main():
     found=defaultdict(list)
     for p in sorted((OUT/'downloads').rglob('census_pilot.json')):
         rel=p.relative_to(OUT/'downloads').parts
-        if rel[0] in MODELS:found[rel[0]].append(p)
+        for model in MODELS:
+            if model in rel[:-1]:found[model].append(p)
     runs=[]; missing=[]; slots_by={}
     for model in MODELS:
         paths=found[model]
