@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "models": [
+    "gpt-6.2-astra",
+    "claude-sonnet-5-5-default"
+  ],
+  "tasks": 8,
+  "raw_budget": 30,
+  "arms": [
+    "blind",
+    "semantic"
+  ],
+  "hashes": {
+    "prepare.py": "b76f12831a6769d671c686d7f8fb1a8acaf555f794e6532cc59dbcf9b76ce061",
+    "evaluate.py": "472e97df7790e6f0cfc84a67b530e45686b72bb389cab0d9c74fcaad949c3457",
+    "task.py": "7708957430c1d22af57df890febb0e95bf323c98c5cd464d455b550042e820c1",
+    "private_design.json": "2d7414e3e7177f1a76197b80edec9b7b336881bc11b8eb541087c06cf3266ad4",
+    "oracle.json": "cb8bf42346d4d45aa513aa18363d68b6f1bbd7943e40c74746f29ab642c40cf5",
+    "PROTOCOL.md": "e3c3d5b1bccad8f3e938770d290ee7eab94ca775e8a709dedb634595bcacbaaf"
+  }
+}

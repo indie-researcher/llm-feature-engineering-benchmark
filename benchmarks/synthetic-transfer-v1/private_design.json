@@ -1,0 +1,213 @@
+[
+  {
+    "id": 0,
+    "name": "Marketplace",
+    "aliases": [
+      "c4",
+      "c2",
+      "c3",
+      "c1",
+      "c0"
+    ],
+    "roles": [
+      "visitor",
+      "listing",
+      "client",
+      "region",
+      "referral"
+    ],
+    "planted": {
+      "op": "count",
+      "keys": [
+        "c2",
+        "c4"
+      ]
+    },
+    "seed": 81000
+  },
+  {
+    "id": 1,
+    "name": "Support",
+    "aliases": [
+      "c3",
+      "c2",
+      "c1",
+      "c4",
+      "c0"
+    ],
+    "roles": [
+      "customer",
+      "topic",
+      "interface",
+      "office",
+      "queue"
+    ],
+    "planted": {
+      "op": "nunique",
+      "keys": [
+        "c3"
+      ],
+      "target": "c2"
+    },
+    "seed": 81100
+  },
+  {
+    "id": 2,
+    "name": "Media",
+    "aliases": [
+      "c1",
+      "c3",
+      "c0",
+      "c4",
+      "c2"
+    ],
+    "roles": [
+      "viewer",
+      "title",
+      "player",
+      "market",
+      "source"
+    ],
+    "planted": {
+      "op": "cumcount",
+      "keys": [
+        "c1"
+      ]
+    },
+    "seed": 81200
+  },
+  {
+    "id": 3,
+    "name": "Payments",
+    "aliases": [
+      "c2",
+      "c0",
+      "c3",
+      "c4",
+      "c1"
+    ],
+    "roles": [
+      "account",
+      "merchant",
+      "terminal",
+      "country",
+      "gateway"
+    ],
+    "planted": {
+      "op": "lag",
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "k": 1,
+      "dir": "prev"
+    },
+    "seed": 81300
+  },
+  {
+    "id": 4,
+    "name": "Telemetry",
+    "aliases": [
+      "c3",
+      "c4",
+      "c2",
+      "c0",
+      "c1"
+    ],
+    "roles": [
+      "sensor",
+      "signal",
+      "firmware",
+      "site",
+      "collector"
+    ],
+    "planted": {
+      "op": "roll",
+      "keys": [
+        "c3"
+      ],
+      "w": 600
+    },
+    "seed": 81400
+  },
+  {
+    "id": 5,
+    "name": "Logistics",
+    "aliases": [
+      "c1",
+      "c3",
+      "c4",
+      "c0",
+      "c2"
+    ],
+    "roles": [
+      "parcel",
+      "route",
+      "scanner",
+      "depot",
+      "carrier"
+    ],
+    "planted": {
+      "op": "count",
+      "keys": [
+        "c2",
+        "c3"
+      ]
+    },
+    "seed": 81500
+  },
+  {
+    "id": 6,
+    "name": "Reservations",
+    "aliases": [
+      "c3",
+      "c4",
+      "c1",
+      "c0",
+      "c2"
+    ],
+    "roles": [
+      "customer",
+      "slot",
+      "interface",
+      "clinic",
+      "referral"
+    ],
+    "planted": {
+      "op": "lag",
+      "keys": [
+        "c1",
+        "c3"
+      ],
+      "k": 1,
+      "dir": "next"
+    },
+    "seed": 81600
+  },
+  {
+    "id": 7,
+    "name": "Subscriptions",
+    "aliases": [
+      "c2",
+      "c4",
+      "c0",
+      "c1",
+      "c3"
+    ],
+    "roles": [
+      "subscriber",
+      "plan",
+      "client",
+      "territory",
+      "campaign"
+    ],
+    "planted": {
+      "op": "nunique",
+      "keys": [
+        "c4"
+      ],
+      "target": "c2"
+    },
+    "seed": 81700
+  }
+]
