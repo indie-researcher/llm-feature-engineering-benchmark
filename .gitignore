@@ -6,3 +6,6 @@ __pycache__/
 results/workers/
 results/report.json
 results/missing_after_run.json
+
+results/confirmation/
+__pycache__/
