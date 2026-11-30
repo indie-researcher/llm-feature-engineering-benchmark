@@ -19,3 +19,20 @@ Next protocol: [baseline saturation and conditional utility](benchmarks/mechanis
 
 Status: planned; no outcomes yet.
 <!-- mechanism-v1:end -->
+
+<!-- saturation-v1:start -->
+## Baseline saturation: evidence and confirmation
+
+The mechanism experiment reduced the individual-feature advantage under richer baselines. This is descriptive evidence, not proof of a universal mechanism. The earlier conditional selection method used extra fits; earlier two-seed results were identical.
+
+| Dataset | Weak individual advantage (validation) | Rich individual advantage (validation) | Rich conditional stack advantage (test) |
+|---|---:|---:|---:|
+| td-dev | +0.000563 | +0.000010 | -0.000000 |
+| td-nov7 | +0.000467 | +0.000039 | +0.000057 |
+| avazu | -0.000039 | -0.000050 | +0.000717 |
+| ieee | +0.001380 | -0.000021 | +0.000358 |
+
+See [frozen protocol](benchmarks/saturation-v1/PROTOCOL.md). The follow-up excludes exact baseline duplicates, uses strictly prior-event statistics, tests four nested baselines and records conditional temporal-block uncertainty and CPU fit costs. Criteo is the only new dataset; other periods were previously inspected. No claims of independent tasks, dollar superiority or leaderboard competitiveness.
+
+Status: frozen protocol, results pending.
+<!-- saturation-v1:end -->
