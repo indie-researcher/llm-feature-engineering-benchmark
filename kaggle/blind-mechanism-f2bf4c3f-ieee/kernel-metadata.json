@@ -1,0 +1,16 @@
+{
+  "code_file": "run.py",
+  "competition_sources": [
+    "ieee-fraud-detection"
+  ],
+  "dataset_sources": [],
+  "enable_gpu": true,
+  "enable_internet": false,
+  "enable_tpu": false,
+  "id": "yoka33/blind-mechanism-f2bf4c3f-ieee",
+  "is_private": true,
+  "kernel_sources": [],
+  "kernel_type": "script",
+  "language": "python",
+  "title": "blind-mechanism-f2bf4c3f-ieee"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "gpu": false,
+    "id": "yoka33/blind-mechanism-f2bf4c3f-td-dev",
+    "job": "td-dev",
+    "path": "kaggle/blind-mechanism-f2bf4c3f-td-dev",
+    "slug": "blind-mechanism-f2bf4c3f-td-dev"
+  },
+  {
+    "gpu": false,
+    "id": "yoka33/blind-mechanism-f2bf4c3f-td-nov7",
+    "job": "td-nov7",
+    "path": "kaggle/blind-mechanism-f2bf4c3f-td-nov7",
+    "slug": "blind-mechanism-f2bf4c3f-td-nov7"
+  },
+  {
+    "gpu": true,
+    "id": "yoka33/blind-mechanism-f2bf4c3f-avazu",
+    "job": "avazu",
+    "path": "kaggle/blind-mechanism-f2bf4c3f-avazu",
+    "slug": "blind-mechanism-f2bf4c3f-avazu"
+  },
+  {
+    "gpu": true,
+    "id": "yoka33/blind-mechanism-f2bf4c3f-ieee",
+    "job": "ieee",
+    "path": "kaggle/blind-mechanism-f2bf4c3f-ieee",
+    "slug": "blind-mechanism-f2bf4c3f-ieee"
+  }
+]
