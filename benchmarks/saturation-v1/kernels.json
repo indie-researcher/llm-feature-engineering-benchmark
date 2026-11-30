@@ -1,0 +1,30 @@
+[
+  {
+    "gpu": false,
+    "id": "yoka33/blind-saturation-48fa1c64-td",
+    "job": "td",
+    "path": "kaggle/blind-saturation-48fa1c64-td",
+    "slug": "blind-saturation-48fa1c64-td"
+  },
+  {
+    "gpu": false,
+    "id": "yoka33/blind-saturation-48fa1c64-avazu",
+    "job": "avazu",
+    "path": "kaggle/blind-saturation-48fa1c64-avazu",
+    "slug": "blind-saturation-48fa1c64-avazu"
+  },
+  {
+    "gpu": true,
+    "id": "yoka33/blind-saturation-48fa1c64-ieee",
+    "job": "ieee",
+    "path": "kaggle/blind-saturation-48fa1c64-ieee",
+    "slug": "blind-saturation-48fa1c64-ieee"
+  },
+  {
+    "gpu": true,
+    "id": "yoka33/blind-saturation-48fa1c64-criteo",
+    "job": "criteo",
+    "path": "kaggle/blind-saturation-48fa1c64-criteo",
+    "slug": "blind-saturation-48fa1c64-criteo"
+  }
+]
