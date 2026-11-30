@@ -50,31 +50,19 @@ def sample_read(f,kwargs,rate,seed,filter_fn=None):
     if not parts:raise ValueError('Empty sample')
     return pd.concat(parts,ignore_index=True),n
 
-CRITEO_URL='https://go.criteo.net/criteo-research-kaggle-display-advertising-challenge-dataset.tar.gz'
+CRITEO_URL='https://www.kaggle.com/datasets/mrkmakr/criteo-dataset'
 def criteo_source():
-    import urllib.request, tarfile, tempfile, shutil
-    root=Path(tempfile.mkdtemp(prefix='criteo-',dir='/kaggle/temp' if Path('/kaggle/temp').is_dir() else '/tmp'))
-    dest=root/'train.txt'; digest=hashlib.sha256()
-    try:
-        print('CRITEO_SOURCE_V3',CRITEO_URL,flush=True)
-        with urllib.request.urlopen(CRITEO_URL,timeout=120) as response:
-            print('CRITEO_RESOLVED_URL',response.geturl(),flush=True)
-            with tarfile.open(fileobj=response,mode='r|gz') as archive:
-                for member in archive:
-                    guard()
-                    if member.isfile() and Path(member.name).name=='train.txt':
-                        print('CRITEO_TRAIN_MEMBER',member.name,member.size,flush=True)
-                        with archive.extractfile(member) as src, dest.open('wb') as out:
-                            while True:
-                                chunk=src.read(8*1024*1024)
-                                if not chunk:break
-                                guard();out.write(chunk);digest.update(chunk)
-                        assert dest.stat().st_size==member.size
-                        print('CRITEO_TRAIN_SHA256',digest.hexdigest(),flush=True)
-                        return dest,digest.hexdigest()
-        raise FileNotFoundError('Publisher archive does not contain train.txt')
-    except BaseException:
-        shutil.rmtree(root,ignore_errors=True);raise
+    paths=sorted(Path('/kaggle/input').rglob('train.txt'))
+    if len(paths)!=1:raise FileNotFoundError(f'Expected exactly one mounted train.txt, found {paths}')
+    f=paths[0]; digest=hashlib.sha256()
+    print('CRITEO_MIRROR_V4',CRITEO_URL,f,f.stat().st_size,flush=True)
+    with f.open('rb') as h:
+        while True:
+            chunk=h.read(8*1024*1024)
+            if not chunk:break
+            guard();digest.update(chunk)
+    print('CRITEO_TRAIN_SHA256',digest.hexdigest(),flush=True)
+    return f,digest.hexdigest()
 
 def load():
     j=CFG['job'];
@@ -93,12 +81,9 @@ def load():
         if sep is None:raise ValueError('Unrecognized Criteo 40-column format')
         header=None if line.split(sep)[0].strip('"') in ('0','1') else 0
         raw=[f'I{i}' for i in range(1,14)]+[f'C{i}' for i in range(1,27)];roles=[f'C{i}' for i in range(1,6)];cat={f'C{i}' for i in range(1,27)}
-        try:
-            assert sep=='\t' and header is None, 'Expected original 40-column headerless TSV'
-            d,n=sample_read(f,dict(sep=sep,header=header,names=['y']+raw,dtype={c:'string' for c in raw}),.025,9303)
-            assert n==45840617, f'Unexpected Criteo training row count: {n}'
-        finally:
-            f.unlink(missing_ok=True);f.parent.rmdir()
+        assert sep=='\t' and header is None, 'Expected original 40-column headerless TSV'
+        d,n=sample_read(f,dict(sep=sep,header=header,names=['y']+raw,dtype={c:'string' for c in raw}),.025,9303)
+        assert n==45840617, f'Unexpected Criteo training row count: {n}'
         d['y']=d.y.astype('uint8');d['time']=d['_row'];d['period']=np.minimum(4,d.time*5//n);d['block']=np.minimum(49,d.time*50//n);splits=[[0,1,2],[3],[4]];desc='chronological row order 60/20/20; no timestamps, 10 equal ordinal test blocks; new to this project if not previously inspected'
     else:raise ValueError(j)
     d=d.sort_values(['time','_row'],kind='stable').reset_index(drop=True); assert set(d.y.unique())=={0,1}; assert all(c in raw for c in roles)

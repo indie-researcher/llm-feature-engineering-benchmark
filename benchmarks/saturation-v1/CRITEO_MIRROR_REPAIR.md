@@ -1,0 +1,3 @@
+# Criteo source access amendment V4
+
+Publisher redirect failed DNS resolution before any Criteo evaluation. Attach Kaggle mirror mrkmakr/criteo-dataset after metadata lists train.txt. Read the mounted raw file without network or local download, require headerless 40-column TSV and 45,840,617 rows, preserve row order and record SHA256. These checks do not establish original row order or byte-identical provenance; the mirror remains unverified against the publisher archive. Confirm its terms before use. No change to frozen proposal pools, sampling, splits, model parameters, selection, metrics or decision gate. Other workers untouched.
