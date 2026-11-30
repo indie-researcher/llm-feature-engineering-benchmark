@@ -50,6 +50,32 @@ def sample_read(f,kwargs,rate,seed,filter_fn=None):
     if not parts:raise ValueError('Empty sample')
     return pd.concat(parts,ignore_index=True),n
 
+CRITEO_URL='https://go.criteo.net/criteo-research-kaggle-display-advertising-challenge-dataset.tar.gz'
+def criteo_source():
+    import urllib.request, tarfile, tempfile, shutil
+    root=Path(tempfile.mkdtemp(prefix='criteo-',dir='/kaggle/temp' if Path('/kaggle/temp').is_dir() else '/tmp'))
+    dest=root/'train.txt'; digest=hashlib.sha256()
+    try:
+        print('CRITEO_SOURCE_V3',CRITEO_URL,flush=True)
+        with urllib.request.urlopen(CRITEO_URL,timeout=120) as response:
+            print('CRITEO_RESOLVED_URL',response.geturl(),flush=True)
+            with tarfile.open(fileobj=response,mode='r|gz') as archive:
+                for member in archive:
+                    guard()
+                    if member.isfile() and Path(member.name).name=='train.txt':
+                        print('CRITEO_TRAIN_MEMBER',member.name,member.size,flush=True)
+                        with archive.extractfile(member) as src, dest.open('wb') as out:
+                            while True:
+                                chunk=src.read(8*1024*1024)
+                                if not chunk:break
+                                guard();out.write(chunk);digest.update(chunk)
+                        assert dest.stat().st_size==member.size
+                        print('CRITEO_TRAIN_SHA256',digest.hexdigest(),flush=True)
+                        return dest,digest.hexdigest()
+        raise FileNotFoundError('Publisher archive does not contain train.txt')
+    except BaseException:
+        shutil.rmtree(root,ignore_errors=True);raise
+
 def load():
     j=CFG['job'];
     if j=='td':
@@ -61,13 +87,18 @@ def load():
     elif j=='ieee':
         roles=['card1','ProductCD','DeviceType','DeviceInfo','addr1'];d=pd.read_csv(find(['train_transaction.csv']),low_memory=False);z=pd.read_csv(find(['train_identity.csv']),low_memory=False);d=d.merge(z,on='TransactionID',how='left',validate='one_to_one');del z;n=len(d);d['_row']=np.arange(n);d['time']=d.pop('TransactionDT').astype('int64');d['hour']=(d.time//3600)%24;d['period']=d.time//86400;d['block']=d.period//7;d['y']=d.pop('isFraud').astype('uint8');raw=[c for c in d if c not in {'TransactionID','_row','time','period','block','y'}];cat={c for c in raw if not pd.api.types.is_numeric_dtype(d[c]) or c.startswith(('card','addr')) or c=='hour'};days=sorted(map(int,d.period.unique()));a=int(.6*len(days));b=int(.8*len(days));splits=[days[:a],days[a:b],days[b:]];desc='chronological 60/20/20 days; previously inspected'
     elif j=='criteo':
-        f=find(['train.txt','train.csv','train.txt.gz','train.csv.gz']);op=gzip.open if f.suffix=='.gz' else open
+        f,source_sha=criteo_source();op=open
         with op(f,'rt',encoding='utf-8-sig') as h: line=h.readline().strip('\n\r')
         sep='\t' if line.count('\t')==39 else ',' if line.count(',')==39 else None
         if sep is None:raise ValueError('Unrecognized Criteo 40-column format')
         header=None if line.split(sep)[0].strip('"') in ('0','1') else 0
         raw=[f'I{i}' for i in range(1,14)]+[f'C{i}' for i in range(1,27)];roles=[f'C{i}' for i in range(1,6)];cat={f'C{i}' for i in range(1,27)}
-        d,n=sample_read(f,dict(sep=sep,header=header,names=['y']+raw,dtype={c:'string' for c in raw}),.025,9303)
+        try:
+            assert sep=='\t' and header is None, 'Expected original 40-column headerless TSV'
+            d,n=sample_read(f,dict(sep=sep,header=header,names=['y']+raw,dtype={c:'string' for c in raw}),.025,9303)
+            assert n==45840617, f'Unexpected Criteo training row count: {n}'
+        finally:
+            f.unlink(missing_ok=True);f.parent.rmdir()
         d['y']=d.y.astype('uint8');d['time']=d['_row'];d['period']=np.minimum(4,d.time*5//n);d['block']=np.minimum(49,d.time*50//n);splits=[[0,1,2],[3],[4]];desc='chronological row order 60/20/20; no timestamps, 10 equal ordinal test blocks; new to this project if not previously inspected'
     else:raise ValueError(j)
     d=d.sort_values(['time','_row'],kind='stable').reset_index(drop=True); assert set(d.y.unique())=={0,1}; assert all(c in raw for c in roles)
@@ -88,6 +119,7 @@ def load():
         else:rr.append(pd.to_numeric(d[c].iloc[ii],errors='coerce').to_numpy(dtype='float32'))
     rich=np.column_stack(rr).astype('float32');rich[~np.isfinite(rich)]=np.nan;del rr
     meta=dict(job=j,roles=roles,raw_columns=raw,split_description=desc,fold_values=splits,source_rows_read=n,context_rows=len(d),fold_n=list(map(len,idx)),positives=[int(d.y.iloc[i].sum()) for i in idx],train_max_time=int(d.time.iloc[idx[0][-1]]),valid_min_time=int(d.time.iloc[idx[1][0]]),valid_max_time=int(d.time.iloc[idx[1][-1]]),test_min_time=int(d.time.iloc[idx[2][0]]),extra_raw_counts=len(extra))
+    if j=='criteo':meta.update(source_url=CRITEO_URL,source_train_sha256=source_sha)
     del d;gc.collect();return y,blocks,idx,small,ii,weak,wc,rich,rc,extra,meta
 
 def auc_parts(y,p,b,levels):

@@ -8,10 +8,11 @@
   "benchmarks/saturation-v1/worker.py": "5d74d715c08b2fcbd4625909639ad9e2223fc74d822cd2aee0b014bd7404edfe",
   "kaggle/blind-saturation-48fa1c64-avazu/kernel-metadata.json": "57e958c25a0053f4ec36d0051cf6d94d0f108ae9ed211346c9f6371010f2d8d9",
   "kaggle/blind-saturation-48fa1c64-avazu/run.py": "3a83c06ad83215bbb0a6508a6d831ddff3f5111a61999c12856b906001c9253f",
-  "kaggle/blind-saturation-48fa1c64-criteo/kernel-metadata.json": "84f608fddea7a2d3b758d7879bb4df027fdd047bb825e66a3b8190ecf8df8d86",
-  "kaggle/blind-saturation-48fa1c64-criteo/run.py": "6947f6f93a7e3e75f6203f8d66db7d32ef9ccb987cef1187340084e265fe3c91",
+  "kaggle/blind-saturation-48fa1c64-criteo/kernel-metadata.json": "211750c7f9d8a8ef665b05d6b25aabfd8b444d3245b5b40e614c484dbb2a93a5",
+  "kaggle/blind-saturation-48fa1c64-criteo/run.py": "36b9ec583b04cf830af78e0519d3fcea05795172c29bc7245817dc06e862f9cc",
   "kaggle/blind-saturation-48fa1c64-ieee/kernel-metadata.json": "468288f1d6fd5c10f3f46a328ebdcbc577fd98c4be2bccced64cf562b118ea8f",
   "kaggle/blind-saturation-48fa1c64-ieee/run.py": "6e2f6eebddbaedd7ce95e0fb2b11a82d3ce2a372023e761e13406fea56226fd5",
   "kaggle/blind-saturation-48fa1c64-td/kernel-metadata.json": "88456f814a5c4ec30de453ddf4809696056677f2ec941b9d177b9584b93c67ab",
-  "kaggle/blind-saturation-48fa1c64-td/run.py": "b0c5e7d5b4673db2a7a46a5e9f734163dc1744910f7f742486ff455c9c71b7ce"
+  "kaggle/blind-saturation-48fa1c64-td/run.py": "b0c5e7d5b4673db2a7a46a5e9f734163dc1744910f7f742486ff455c9c71b7ce",
+  "benchmarks/saturation-v1/CRITEO_SOURCE_REPAIR.md": "b0f97739825f6c901f897ec800de84df6669caa865d298a92ad4313c0ca36c2a"
 }
