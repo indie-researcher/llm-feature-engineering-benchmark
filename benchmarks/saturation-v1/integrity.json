@@ -5,13 +5,13 @@
   "benchmarks/saturation-v1/kernels.json": "a72172d7a6132c4cdd1121dd165c03521d628635cc35548e56aaaa1588df076d",
   "benchmarks/saturation-v1/plan.json": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
   "benchmarks/saturation-v1/prepare.py": "4cba2cd83f47103d9a83ee127ddd99dce068fe6c6a9416d7e2840d5a2cfa2ea8",
-  "benchmarks/saturation-v1/worker.py": "3211f97ae0f95be0b9f699f84fca99fef0d1a1d307a54d35a731e56161134f76",
+  "benchmarks/saturation-v1/worker.py": "5d74d715c08b2fcbd4625909639ad9e2223fc74d822cd2aee0b014bd7404edfe",
   "kaggle/blind-saturation-48fa1c64-avazu/kernel-metadata.json": "57e958c25a0053f4ec36d0051cf6d94d0f108ae9ed211346c9f6371010f2d8d9",
-  "kaggle/blind-saturation-48fa1c64-avazu/run.py": "cacdd52f465c5f275b2d8704e9026125ff7fdd3c7f1f64f1cb604b18588dcbab",
+  "kaggle/blind-saturation-48fa1c64-avazu/run.py": "3a83c06ad83215bbb0a6508a6d831ddff3f5111a61999c12856b906001c9253f",
   "kaggle/blind-saturation-48fa1c64-criteo/kernel-metadata.json": "84f608fddea7a2d3b758d7879bb4df027fdd047bb825e66a3b8190ecf8df8d86",
-  "kaggle/blind-saturation-48fa1c64-criteo/run.py": "71a28257bab8cce0bee70168d47102c6faaa393b39a79a0f882419cfddc63bc3",
+  "kaggle/blind-saturation-48fa1c64-criteo/run.py": "6947f6f93a7e3e75f6203f8d66db7d32ef9ccb987cef1187340084e265fe3c91",
   "kaggle/blind-saturation-48fa1c64-ieee/kernel-metadata.json": "468288f1d6fd5c10f3f46a328ebdcbc577fd98c4be2bccced64cf562b118ea8f",
-  "kaggle/blind-saturation-48fa1c64-ieee/run.py": "c1faaf999eda71fad8f770bc50c2391b9aae7ca5421e35ad75f256cafdc1051f",
+  "kaggle/blind-saturation-48fa1c64-ieee/run.py": "6e2f6eebddbaedd7ce95e0fb2b11a82d3ce2a372023e761e13406fea56226fd5",
   "kaggle/blind-saturation-48fa1c64-td/kernel-metadata.json": "88456f814a5c4ec30de453ddf4809696056677f2ec941b9d177b9584b93c67ab",
-  "kaggle/blind-saturation-48fa1c64-td/run.py": "7ee0edbdffdb78c751794297a8aca8475c2262981f6fb4747d3361f40cacaf46"
+  "kaggle/blind-saturation-48fa1c64-td/run.py": "b0c5e7d5b4673db2a7a46a5e9f734163dc1744910f7f742486ff455c9c71b7ce"
 }

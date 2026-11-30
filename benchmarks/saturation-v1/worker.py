@@ -103,7 +103,10 @@ class Journal:
             for line in self.path.read_text().splitlines():
                 r=json.loads(line);assert r['hash']==CFG['hash'] and r['job']==CFG['job'];k=(r['kind'],r['id']);assert k not in self.rows;self.rows[k]=r
     def put(self,kind,id,**v):
-        k=(kind,id);r=dict(hash=CFG['hash'],job=CFG['job'],kind=kind,id=id,**v)
+        k=(kind,id);identity=dict(hash=CFG['hash'],job=CFG['job'],kind=kind,id=id)
+        for field,value in identity.items():
+            if field in v and v[field]!=value:raise ValueError('Journal metadata conflict: '+field)
+        r={**v,**identity}
         if k in self.rows:assert self.rows[k]==r;return self.rows[k]
         with self.path.open('a') as f:f.write(canon(r)+'\n');f.flush();os.fsync(f.fileno())
         self.rows[k]=r;return r
@@ -153,4 +156,5 @@ def evaluate(data,j,rounds=80):
     j.put('complete','done',n_arms=len(CFG['arms']))
 
 def main():
+    print('SATURATION_JOURNAL_FIX_V2',CFG['job'],CFG['hash'],flush=True)
     tests();j=Journal('/kaggle/working/saturation.jsonl');evaluate(load(),j,CFG['rounds'])
