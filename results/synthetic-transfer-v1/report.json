@@ -1,0 +1,728 @@
+{
+  "status": "complete",
+  "primary": "semantic minus blind elite hit rate, paired by task and model; task averaged over fixed models",
+  "task_contrasts": [
+    {
+      "task": "Marketplace",
+      "semantic_minus_blind_hit_rate": -0.08333333333333333,
+      "semantic_minus_matched_hit_rate": 0.06411666666666667,
+      "semantic_planted_recovery": 0.5,
+      "blind_planted_recovery": 1
+    },
+    {
+      "task": "Support",
+      "semantic_minus_blind_hit_rate": 0.09999999999999999,
+      "semantic_minus_matched_hit_rate": 0.03205833333333333,
+      "semantic_planted_recovery": 1,
+      "blind_planted_recovery": 0
+    },
+    {
+      "task": "Media",
+      "semantic_minus_blind_hit_rate": 0.06666666666666667,
+      "semantic_minus_matched_hit_rate": 0.13963333333333333,
+      "semantic_planted_recovery": 1,
+      "blind_planted_recovery": 0.5
+    },
+    {
+      "task": "Payments",
+      "semantic_minus_blind_hit_rate": 0.0,
+      "semantic_minus_matched_hit_rate": 0.023158333333333333,
+      "semantic_planted_recovery": 0.5,
+      "blind_planted_recovery": 0.5
+    },
+    {
+      "task": "Telemetry",
+      "semantic_minus_blind_hit_rate": 0.05,
+      "semantic_minus_matched_hit_rate": 0.03651666666666667,
+      "semantic_planted_recovery": 1,
+      "blind_planted_recovery": 0.5
+    },
+    {
+      "task": "Logistics",
+      "semantic_minus_blind_hit_rate": 0.03333333333333333,
+      "semantic_minus_matched_hit_rate": -0.004433333333333334,
+      "semantic_planted_recovery": 0.5,
+      "blind_planted_recovery": 0.5
+    },
+    {
+      "task": "Reservations",
+      "semantic_minus_blind_hit_rate": 0.016666666666666666,
+      "semantic_minus_matched_hit_rate": 0.034925,
+      "semantic_planted_recovery": 0,
+      "blind_planted_recovery": 0
+    },
+    {
+      "task": "Subscriptions",
+      "semantic_minus_blind_hit_rate": 0.016666666666666666,
+      "semantic_minus_matched_hit_rate": 0.030525,
+      "semantic_planted_recovery": 1,
+      "blind_planted_recovery": 1
+    }
+  ],
+  "primary_estimate": {
+    "mean": 0.025,
+    "task_bootstrap_descriptive_95_interval": [
+      -0.012499999999999999,
+      0.058333333333333334
+    ],
+    "n_tasks": 8
+  },
+  "secondary_matched_estimate": {
+    "mean": 0.0445625,
+    "task_bootstrap_descriptive_95_interval": [
+      0.021435416666666665,
+      0.07566041666666666
+    ],
+    "n_tasks": 8
+  },
+  "runs": [
+    {
+      "model": "gpt-6.2-astra",
+      "id": 0,
+      "task": "Marketplace",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 5,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756431234594054,
+      "matched_mean_hits": 3.701,
+      "matched_excess_hits": 1.299,
+      "uniform_excess_hits": 3.492462311557789,
+      "curve_hits": {
+        "5": 1,
+        "10": 1,
+        "20": 4,
+        "30": 5
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 0,
+      "task": "Marketplace",
+      "arm": "semantic",
+      "valid_unique": 0,
+      "hits": 0,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": null,
+      "matched_mean_hits": 0,
+      "matched_excess_hits": 0,
+      "uniform_excess_hits": -1.5075376884422111,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 1,
+      "task": "Support",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": false,
+      "truth_rank": 32,
+      "best_auc": 0.7306644980258747,
+      "matched_mean_hits": 3.246,
+      "matched_excess_hits": -0.246,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 1,
+        "10": 2,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 1,
+      "task": "Support",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 4,
+      "planted_hit": true,
+      "truth_rank": 32,
+      "best_auc": 0.7278514315512403,
+      "matched_mean_hits": 4.299,
+      "matched_excess_hits": -0.2990000000000004,
+      "uniform_excess_hits": 2.492462311557789,
+      "curve_hits": {
+        "5": 1,
+        "10": 3,
+        "20": 4,
+        "30": 4
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 2,
+      "task": "Media",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 4,
+      "planted_hit": false,
+      "truth_rank": 2,
+      "best_auc": 0.73401564279522,
+      "matched_mean_hits": 3.5005,
+      "matched_excess_hits": 0.49949999999999983,
+      "uniform_excess_hits": 2.492462311557789,
+      "curve_hits": {
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 4
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 2,
+      "task": "Media",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 8,
+      "planted_hit": true,
+      "truth_rank": 2,
+      "best_auc": 0.7677005335378809,
+      "matched_mean_hits": 3.7095,
+      "matched_excess_hits": 4.2905,
+      "uniform_excess_hits": 6.492462311557789,
+      "curve_hits": {
+        "5": 0,
+        "10": 2,
+        "20": 6,
+        "30": 8
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 3,
+      "task": "Payments",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 1,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.6074737972144532,
+      "matched_mean_hits": 1,
+      "matched_excess_hits": 0,
+      "uniform_excess_hits": -0.5075376884422111,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 1
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 3,
+      "task": "Payments",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 1,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.6350511695906432,
+      "matched_mean_hits": 1.415,
+      "matched_excess_hits": -0.41500000000000004,
+      "uniform_excess_hits": -0.5075376884422111,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 1
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 4,
+      "task": "Telemetry",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7719444264613268,
+      "matched_mean_hits": 3.5065,
+      "matched_excess_hits": -0.5065,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 0,
+        "10": 1,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 4,
+      "task": "Telemetry",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7719444264613268,
+      "matched_mean_hits": 2.9985,
+      "matched_excess_hits": 0.0015000000000000568,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 5,
+      "task": "Logistics",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7831031593351624,
+      "matched_mean_hits": 2.9895,
+      "matched_excess_hits": 0.010499999999999954,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 3,
+        "30": 3
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 5,
+      "task": "Logistics",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 5,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7831031593351624,
+      "matched_mean_hits": 3.884,
+      "matched_excess_hits": 1.116,
+      "uniform_excess_hits": 3.492462311557789,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 5
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 6,
+      "task": "Reservations",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 1,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7089175242830712,
+      "matched_mean_hits": 1,
+      "matched_excess_hits": 0,
+      "uniform_excess_hits": -0.5075376884422111,
+      "curve_hits": {
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 6,
+      "task": "Reservations",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 2,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7089175242830712,
+      "matched_mean_hits": 1.606,
+      "matched_excess_hits": 0.3939999999999999,
+      "uniform_excess_hits": 0.49246231155778886,
+      "curve_hits": {
+        "5": 1,
+        "10": 2,
+        "20": 2,
+        "30": 2
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 7,
+      "task": "Subscriptions",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 4,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756280385024668,
+      "matched_mean_hits": 3.241,
+      "matched_excess_hits": 0.7589999999999999,
+      "uniform_excess_hits": 2.492462311557789,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 4
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "id": 7,
+      "task": "Subscriptions",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 5,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756280385024668,
+      "matched_mean_hits": 3.106,
+      "matched_excess_hits": 1.8940000000000001,
+      "uniform_excess_hits": 3.492462311557789,
+      "curve_hits": {
+        "5": 0,
+        "10": 1,
+        "20": 4,
+        "30": 5
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 0,
+      "task": "Marketplace",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 7,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756431234594054,
+      "matched_mean_hits": 3.352,
+      "matched_excess_hits": 3.648,
+      "uniform_excess_hits": 5.492462311557789,
+      "curve_hits": {
+        "5": 3,
+        "10": 4,
+        "20": 5,
+        "30": 7
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 0,
+      "task": "Marketplace",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 7,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756431234594054,
+      "matched_mean_hits": 3.153,
+      "matched_excess_hits": 3.847,
+      "uniform_excess_hits": 5.492462311557789,
+      "curve_hits": {
+        "5": 3,
+        "10": 4,
+        "20": 5,
+        "30": 7
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 1,
+      "task": "Support",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 1,
+      "planted_hit": false,
+      "truth_rank": 32,
+      "best_auc": 0.7278514315512403,
+      "matched_mean_hits": 3.77,
+      "matched_excess_hits": -2.77,
+      "uniform_excess_hits": -0.5075376884422111,
+      "curve_hits": {
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 1,
+      "task": "Support",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 6,
+      "planted_hit": true,
+      "truth_rank": 32,
+      "best_auc": 0.7406905713789079,
+      "matched_mean_hits": 3.7775,
+      "matched_excess_hits": 2.2225,
+      "uniform_excess_hits": 4.492462311557789,
+      "curve_hits": {
+        "5": 2,
+        "10": 2,
+        "20": 5,
+        "30": 6
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 2,
+      "task": "Media",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 8,
+      "planted_hit": true,
+      "truth_rank": 2,
+      "best_auc": 0.7677005335378809,
+      "matched_mean_hits": 3.853,
+      "matched_excess_hits": 4.147,
+      "uniform_excess_hits": 6.492462311557789,
+      "curve_hits": {
+        "5": 2,
+        "10": 3,
+        "20": 6,
+        "30": 8
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 2,
+      "task": "Media",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 8,
+      "planted_hit": true,
+      "truth_rank": 2,
+      "best_auc": 0.7677005335378809,
+      "matched_mean_hits": 3.9125,
+      "matched_excess_hits": 4.0875,
+      "uniform_excess_hits": 6.492462311557789,
+      "curve_hits": {
+        "5": 2,
+        "10": 3,
+        "20": 6,
+        "30": 8
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 3,
+      "task": "Payments",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7799118619818467,
+      "matched_mean_hits": 0.991,
+      "matched_excess_hits": 2.009,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 3,
+      "task": "Payments",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7799118619818467,
+      "matched_mean_hits": 1.1955,
+      "matched_excess_hits": 1.8045,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 4,
+      "task": "Telemetry",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 2,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7517678644911311,
+      "matched_mean_hits": 2.7105,
+      "matched_excess_hits": -0.7105000000000001,
+      "uniform_excess_hits": 0.49246231155778886,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 2
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 4,
+      "task": "Telemetry",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 5,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7719444264613268,
+      "matched_mean_hits": 2.8105,
+      "matched_excess_hits": 2.1895,
+      "uniform_excess_hits": 3.492462311557789,
+      "curve_hits": {
+        "5": 1,
+        "10": 2,
+        "20": 3,
+        "30": 5
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 5,
+      "task": "Logistics",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 1,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7365709466878662,
+      "matched_mean_hits": 2.3795,
+      "matched_excess_hits": -1.3795000000000002,
+      "uniform_excess_hits": -0.5075376884422111,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 1
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 5,
+      "task": "Logistics",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 1,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7365709466878662,
+      "matched_mean_hits": 2.382,
+      "matched_excess_hits": -1.3820000000000001,
+      "uniform_excess_hits": -0.5075376884422111,
+      "curve_hits": {
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 1
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 6,
+      "task": "Reservations",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7089175242830712,
+      "matched_mean_hits": 1.296,
+      "matched_excess_hits": 1.704,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 1,
+        "10": 2,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 6,
+      "task": "Reservations",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 3,
+      "planted_hit": false,
+      "truth_rank": 1,
+      "best_auc": 0.7089175242830712,
+      "matched_mean_hits": 1.2985,
+      "matched_excess_hits": 1.7015,
+      "uniform_excess_hits": 1.4924623115577889,
+      "curve_hits": {
+        "5": 1,
+        "10": 2,
+        "20": 2,
+        "30": 3
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 7,
+      "task": "Subscriptions",
+      "arm": "blind",
+      "valid_unique": 30,
+      "hits": 2,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756280385024668,
+      "matched_mean_hits": 2.0415,
+      "matched_excess_hits": -0.04150000000000009,
+      "uniform_excess_hits": 0.49246231155778886,
+      "curve_hits": {
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 2
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "id": 7,
+      "task": "Subscriptions",
+      "arm": "semantic",
+      "valid_unique": 30,
+      "hits": 2,
+      "planted_hit": true,
+      "truth_rank": 1,
+      "best_auc": 0.7756280385024668,
+      "matched_mean_hits": 2.0625,
+      "matched_excess_hits": -0.0625,
+      "uniform_excess_hits": 0.49246231155778886,
+      "curve_hits": {
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 2
+      }
+    }
+  ],
+  "missing": [],
+  "limitations": [
+    "Eight designed synthetic scenarios with shared generator family and one planted signal each, not a random sample of real tasks.",
+    "Univariate binned model AUC on independent synthetic day, not incremental or stack AUC; oracle ranking can differ from planted truth.",
+    "Bootstrap across eight scenario blocks is descriptive. Models, prompt conditions and generator fixed.",
+    "Matched random conditions on valid proposals; uniform uses raw budget. Default hosted Gemini run excluded.",
+    "No causal claim about reasoning or contamination, no comparison of reasoning-effort settings."
+  ]
+}
