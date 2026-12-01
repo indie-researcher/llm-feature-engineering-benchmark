@@ -1,0 +1,657 @@
+{
+  "endpoint": "mean top 10 individual proxy AUC deltas at equal unique budgets; not a stack score",
+  "H1_H6": [
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_1",
+      "rep": 0,
+      "budget": 44,
+      "batch_advantage": -0.00014491361425905192,
+      "causal_advantage": -7.012559274385214e-05,
+      "advantage_loss": -7.478802151519978e-05,
+      "no_numeric_id_roll_advantage": -7.012559274385214e-05
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_1",
+      "rep": 1,
+      "budget": 44,
+      "batch_advantage": 0.0007630234468986859,
+      "causal_advantage": 0.000646329349469588,
+      "advantage_loss": 0.00011669409742909786,
+      "no_numeric_id_roll_advantage": 0.000646329349469588
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_1",
+      "rep": 2,
+      "budget": 44,
+      "batch_advantage": 0.0004636442027433266,
+      "causal_advantage": 0.000365518181641278,
+      "advantage_loss": 9.812602110204863e-05,
+      "no_numeric_id_roll_advantage": 0.000365518181641278
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_2",
+      "rep": 0,
+      "budget": 56,
+      "batch_advantage": 2.9664106619646793e-05,
+      "causal_advantage": -2.3776043467172228e-05,
+      "advantage_loss": 5.344015008681902e-05,
+      "no_numeric_id_roll_advantage": -8.765099487435552e-05
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_2",
+      "rep": 1,
+      "budget": 56,
+      "batch_advantage": 0.0003298244355555241,
+      "causal_advantage": 0.0003661309292200205,
+      "advantage_loss": -3.630649366449638e-05,
+      "no_numeric_id_roll_advantage": 0.00064277607061457
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_2",
+      "rep": 2,
+      "budget": 56,
+      "batch_advantage": 0.0008080609315305623,
+      "causal_advantage": 0.0008474912994176909,
+      "advantage_loss": -3.943036788712855e-05,
+      "no_numeric_id_roll_advantage": 0.0009005269432868501
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_3",
+      "rep": 0,
+      "budget": 55,
+      "batch_advantage": -0.00040307941232201803,
+      "causal_advantage": -0.0005184472459543793,
+      "advantage_loss": 0.00011536783363236123,
+      "no_numeric_id_roll_advantage": -0.0005227256368234628
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_3",
+      "rep": 1,
+      "budget": 55,
+      "batch_advantage": 0.0005005859809410783,
+      "causal_advantage": 0.0005270588546373743,
+      "advantage_loss": -2.6472873696296016e-05,
+      "no_numeric_id_roll_advantage": 0.0005106570147226479
+    },
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "run": "run_3",
+      "rep": 2,
+      "budget": 55,
+      "batch_advantage": 0.00011669199963110781,
+      "causal_advantage": 0.00035853146290152314,
+      "advantage_loss": -0.00024183946327041534,
+      "no_numeric_id_roll_advantage": 0.0004853511146833073
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_1",
+      "rep": 0,
+      "budget": 52,
+      "batch_advantage": 0.0007810452907928396,
+      "causal_advantage": 0.0011801264561675405,
+      "advantage_loss": -0.00039908116537470083,
+      "no_numeric_id_roll_advantage": 0.0012760969779033295
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_1",
+      "rep": 1,
+      "budget": 52,
+      "batch_advantage": 0.0005156918215325609,
+      "causal_advantage": 0.0006894635756435454,
+      "advantage_loss": -0.00017377175411098446,
+      "no_numeric_id_roll_advantage": 0.0006894635756435454
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_1",
+      "rep": 2,
+      "budget": 52,
+      "batch_advantage": 0.0008773182244039247,
+      "causal_advantage": 0.001383783832950969,
+      "advantage_loss": -0.0005064656085470444,
+      "no_numeric_id_roll_advantage": 0.001455747545224562
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_2",
+      "rep": 0,
+      "budget": 54,
+      "batch_advantage": 0.0016266629695152579,
+      "causal_advantage": 0.0016183484111661154,
+      "advantage_loss": 8.314558349142463e-06,
+      "no_numeric_id_roll_advantage": 0.0016183484111661154
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_2",
+      "rep": 1,
+      "budget": 54,
+      "batch_advantage": 0.00033531501033919303,
+      "causal_advantage": 0.00037334266431260366,
+      "advantage_loss": -3.802765397341063e-05,
+      "no_numeric_id_roll_advantage": 0.00037334266431260366
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_2",
+      "rep": 2,
+      "budget": 54,
+      "batch_advantage": 0.0011211734752536416,
+      "causal_advantage": 0.0014647094303218205,
+      "advantage_loss": -0.0003435359550681789,
+      "no_numeric_id_roll_advantage": 0.0014647094303218205
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_3",
+      "rep": 0,
+      "budget": 53,
+      "batch_advantage": 0.001226606007317614,
+      "causal_advantage": 0.0012396195231468288,
+      "advantage_loss": -1.3013515829214716e-05,
+      "no_numeric_id_roll_advantage": 0.0012044891684795164
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_3",
+      "rep": 1,
+      "budget": 53,
+      "batch_advantage": 0.001126628285209659,
+      "causal_advantage": 0.0010783531491505684,
+      "advantage_loss": 4.827513605909061e-05,
+      "no_numeric_id_roll_advantage": 0.0012512231634722705
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "run": "run_3",
+      "rep": 2,
+      "budget": 53,
+      "batch_advantage": 0.0012761225527223683,
+      "causal_advantage": 0.0012437869459222097,
+      "advantage_loss": 3.2335606800158604e-05,
+      "no_numeric_id_roll_advantage": 0.0012086565912548973
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_1",
+      "rep": 0,
+      "budget": 48,
+      "batch_advantage": -0.0004184684203258538,
+      "causal_advantage": -0.00013912199683643357,
+      "advantage_loss": -0.0002793464234894202,
+      "no_numeric_id_roll_advantage": -0.00013912199683643357
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_1",
+      "rep": 1,
+      "budget": 48,
+      "batch_advantage": 0.000382401526160012,
+      "causal_advantage": 0.0004113588054489134,
+      "advantage_loss": -2.895727928890144e-05,
+      "no_numeric_id_roll_advantage": 0.0004113588054489134
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_1",
+      "rep": 2,
+      "budget": 48,
+      "batch_advantage": -0.000389452212133008,
+      "causal_advantage": -0.00025783687089148133,
+      "advantage_loss": -0.00013161534124152665,
+      "no_numeric_id_roll_advantage": -0.00025783687089148133
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_2",
+      "rep": 0,
+      "budget": 56,
+      "batch_advantage": 0.00028922197313375006,
+      "causal_advantage": 0.00020954533890633637,
+      "advantage_loss": 7.967663422741368e-05,
+      "no_numeric_id_roll_advantage": 0.00020954533890633637
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_2",
+      "rep": 1,
+      "budget": 56,
+      "batch_advantage": 0.0005650216707175072,
+      "causal_advantage": 0.0005100515774031809,
+      "advantage_loss": 5.4970093314326315e-05,
+      "no_numeric_id_roll_advantage": 0.0005100515774031809
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_2",
+      "rep": 2,
+      "budget": 56,
+      "batch_advantage": 0.0005530088501259985,
+      "causal_advantage": 0.0005777788301265631,
+      "advantage_loss": -2.4769980000564646e-05,
+      "no_numeric_id_roll_advantage": 0.0006353439599517509
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_3",
+      "rep": 0,
+      "budget": 53,
+      "batch_advantage": 0.0002474252016135323,
+      "causal_advantage": 0.0002584457169273139,
+      "advantage_loss": -1.1020515313781595e-05,
+      "no_numeric_id_roll_advantage": 0.0002584457169273139
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_3",
+      "rep": 1,
+      "budget": 53,
+      "batch_advantage": 0.0005692174536028663,
+      "causal_advantage": 0.0006831121102247595,
+      "advantage_loss": -0.00011389465662189316,
+      "no_numeric_id_roll_advantage": 0.0006831121102247595
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "run": "run_3",
+      "rep": 2,
+      "budget": 53,
+      "batch_advantage": 0.0008285254328656867,
+      "causal_advantage": 0.0007777241147247432,
+      "advantage_loss": 5.080131814094355e-05,
+      "no_numeric_id_roll_advantage": 0.0007777241147247432
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_1",
+      "rep": 0,
+      "budget": 50,
+      "batch_advantage": 0.0013550948927472217,
+      "causal_advantage": 0.0012199224811724088,
+      "advantage_loss": 0.00013517241157481289,
+      "no_numeric_id_roll_advantage": 0.0012836798113285757
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_1",
+      "rep": 1,
+      "budget": 50,
+      "batch_advantage": 0.0006056958196777548,
+      "causal_advantage": 0.00041289798465523643,
+      "advantage_loss": 0.00019279783502251834,
+      "no_numeric_id_roll_advantage": 0.0006814223314627887
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_1",
+      "rep": 2,
+      "budget": 50,
+      "batch_advantage": 0.0003537041040020328,
+      "causal_advantage": 0.00015119357589592555,
+      "advantage_loss": 0.00020251052810610722,
+      "no_numeric_id_roll_advantage": 0.00037476389371686805
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_2",
+      "rep": 0,
+      "budget": 48,
+      "batch_advantage": 0.0007582385429461326,
+      "causal_advantage": 0.0006326880359624363,
+      "advantage_loss": 0.00012555050698369622,
+      "no_numeric_id_roll_advantage": 0.0005560689616384007
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_2",
+      "rep": 1,
+      "budget": 48,
+      "batch_advantage": 0.0005509145844487101,
+      "causal_advantage": 0.0003531084414848725,
+      "advantage_loss": 0.00019780614296383762,
+      "no_numeric_id_roll_advantage": 0.0004619166820980401
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_2",
+      "rep": 2,
+      "budget": 48,
+      "batch_advantage": 0.00039835761315632856,
+      "causal_advantage": 0.0002212750196017299,
+      "advantage_loss": 0.00017708259355459866,
+      "no_numeric_id_roll_advantage": 0.00013536887684740834
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_3",
+      "rep": 0,
+      "budget": 49,
+      "batch_advantage": 0.0006628021440753816,
+      "causal_advantage": 0.0005420067743253099,
+      "advantage_loss": 0.00012079536975007174,
+      "no_numeric_id_roll_advantage": 0.000758152250673905
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_3",
+      "rep": 1,
+      "budget": 49,
+      "batch_advantage": 0.0005947824912465095,
+      "causal_advantage": 0.0006959790290705595,
+      "advantage_loss": -0.00010119653782405006,
+      "no_numeric_id_roll_advantage": 0.0009037967647832715
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "run": "run_3",
+      "rep": 2,
+      "budget": 49,
+      "batch_advantage": 0.00016586436570649598,
+      "causal_advantage": 0.00026864430898433395,
+      "advantage_loss": -0.00010277994327783797,
+      "no_numeric_id_roll_advantage": 0.0004696317983617802
+    }
+  ],
+  "H1_H6_means": {
+    "batch_advantage": 0.0005395117152275828,
+    "causal_advantage": 0.0005638616239191939,
+    "advantage_loss": -2.434990869161114e-05
+  },
+  "H2": {
+    "budget": 107,
+    "within": [
+      0.0051433892432562614,
+      0.005592775466943225,
+      0.00524263150769034,
+      0.005410890369781573
+    ],
+    "mixed": [
+      0.0053767033925799235,
+      0.005532514202184974,
+      0.005568260056045548,
+      0.0054998353955480915,
+      0.005650724871638077,
+      0.005713389557457753,
+      0.005272781614723487,
+      0.005457875687793499,
+      0.005497125587144587,
+      0.00539080815886809,
+      0.005524600743801182,
+      0.00552638581384684,
+      0.0054786374600024395,
+      0.005623747189627327,
+      0.005639980250028527,
+      0.005276635574400717,
+      0.005440996934774646,
+      0.005432415110470017,
+      0.005368849168241721,
+      0.00551288626803447,
+      0.00552996618953324,
+      0.005468341638210974,
+      0.0056249921822321405,
+      0.005612222036434921,
+      0.0052527183944674,
+      0.005439458264001015,
+      0.005427286567243897,
+      0.005584992223169586,
+      0.0054833688918720916,
+      0.005450181216441331,
+      0.005655661237592576,
+      0.005634361125977471,
+      0.005565637313651876,
+      0.005509435833439529,
+      0.005449294373564243,
+      0.005359244692869436,
+      0.005585495414191828,
+      0.00547921620748298,
+      0.005418561211336484,
+      0.0056767072228272744,
+      0.005603692782340598,
+      0.005541273955326596,
+      0.005464167315043597,
+      0.005432962688729705,
+      0.005367413839072157,
+      0.0056106330341152005,
+      0.005469318507752916,
+      0.005449041499373773,
+      0.005681389103870135,
+      0.005556735040023146,
+      0.005538034190495206,
+      0.005520826590799909,
+      0.005396142770090607,
+      0.005365416659388273,
+      0.005206613138040328,
+      0.005146934185130049,
+      0.005068129291933888,
+      0.005442018071632992,
+      0.005345688874898577,
+      0.005289320929814349,
+      0.00548504141349389,
+      0.005374484278762126,
+      0.005286935375765976,
+      0.005210102382719857,
+      0.005138351252787224,
+      0.005063179280025093,
+      0.005411597205326048,
+      0.005319400775809614,
+      0.005265065171935211,
+      0.005405773545147573,
+      0.00532560067409008,
+      0.005279787345476457,
+      0.005256818518502739,
+      0.005148324113893053,
+      0.005070617203986821,
+      0.005448771044420393,
+      0.005322434592155027,
+      0.005250029054789993,
+      0.005481933521223036,
+      0.0053190221294289715,
+      0.0052585378582285115,
+      0.0055419679888821,
+      0.005395478920102969,
+      0.005332227219228014,
+      0.005651425912364619,
+      0.005527720991642337,
+      0.005492950180169615,
+      0.00566486901599335,
+      0.005554597453256318,
+      0.005526313203258732,
+      0.005642309859647997,
+      0.005525138175995909,
+      0.005475502281983301,
+      0.0057719390683216845,
+      0.005647986137195516,
+      0.005601876492970084,
+      0.0057790272690669605,
+      0.00565131911194011,
+      0.005590255096106867,
+      0.005440580138286185,
+      0.005351275557004374,
+      0.0052572270745218485,
+      0.005585313833100027,
+      0.0054955699044118315,
+      0.00542075115188067,
+      0.0056136772191188785,
+      0.0054777624646737055,
+      0.005423377408127076
+    ],
+    "mean_within": 0.00534742164691785,
+    "mean_mixed": 0.005454150866748546,
+    "difference": 0.00010672921983069603
+  },
+  "H3": [
+    {
+      "op": "cumcount",
+      "models": 1,
+      "n": 19,
+      "mean": 0.0010173583059004691,
+      "median": 0.0008821187246714768
+    },
+    {
+      "op": "cumcount",
+      "models": 2,
+      "n": 14,
+      "mean": -0.00024342864312494012,
+      "median": 0.0007774834511314332
+    },
+    {
+      "op": "cumcount",
+      "models": 3,
+      "n": 8,
+      "mean": -3.937344684040722e-05,
+      "median": 0.0019309629032258635
+    },
+    {
+      "op": "cumcount",
+      "models": 4,
+      "n": 5,
+      "mean": 0.002466018072697507,
+      "median": 0.0009670347790458056
+    },
+    {
+      "op": "lag",
+      "models": 1,
+      "n": 88,
+      "mean": 0.0024530111789999726,
+      "median": 0.0025102736433683104
+    },
+    {
+      "op": "lag",
+      "models": 2,
+      "n": 15,
+      "mean": 0.002306021247069438,
+      "median": 0.002012517265035818
+    },
+    {
+      "op": "lag",
+      "models": 3,
+      "n": 6,
+      "mean": 0.003237106717059938,
+      "median": 0.0038296775009860617
+    },
+    {
+      "op": "nunique",
+      "models": 1,
+      "n": 28,
+      "mean": 0.0023127845384306256,
+      "median": 0.001820547801904382
+    },
+    {
+      "op": "nunique",
+      "models": 2,
+      "n": 12,
+      "mean": 0.0010038313252526316,
+      "median": 0.003196940469858578
+    },
+    {
+      "op": "nunique",
+      "models": 3,
+      "n": 2,
+      "mean": 0.0010172872675584532,
+      "median": 0.0010172872675584532
+    },
+    {
+      "op": "nunique",
+      "models": 4,
+      "n": 1,
+      "mean": 0.004562746403841023,
+      "median": 0.004562746403841023
+    },
+    {
+      "op": "ratio",
+      "models": 1,
+      "n": 36,
+      "mean": 0.002278307604519343,
+      "median": 0.0024228996169705086
+    },
+    {
+      "op": "ratio",
+      "models": 2,
+      "n": 6,
+      "mean": 0.003538670656990687,
+      "median": 0.0037490876416483854
+    },
+    {
+      "op": "ratio",
+      "models": 3,
+      "n": 4,
+      "mean": 0.0026244920303064856,
+      "median": 0.0028349963889907626
+    },
+    {
+      "op": "ratio",
+      "models": 4,
+      "n": 1,
+      "mean": 0.003908625221453854,
+      "median": 0.003908625221453854
+    },
+    {
+      "op": "roll",
+      "models": 1,
+      "n": 113,
+      "mean": 0.002309562281827616,
+      "median": 0.002263500644610006
+    },
+    {
+      "op": "roll",
+      "models": 2,
+      "n": 6,
+      "mean": 0.0036318938491164223,
+      "median": 0.0036250834664258713
+    },
+    {
+      "op": "roll",
+      "models": 3,
+      "n": 1,
+      "mean": 0.0035266428162803454,
+      "median": 0.0035266428162803454
+    }
+  ],
+  "H5": [
+    {
+      "model": "ChatGPT GPT-6.2 High",
+      "raw": 180,
+      "invalid": 12,
+      "within_run_duplicates": 0,
+      "unique": 124
+    },
+    {
+      "model": "Claude Sonnet 5.5 (free tier)",
+      "raw": 180,
+      "invalid": 0,
+      "within_run_duplicates": 1,
+      "unique": 118
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "raw": 180,
+      "invalid": 0,
+      "within_run_duplicates": 8,
+      "unique": 132
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "raw": 180,
+      "invalid": 2,
+      "within_run_duplicates": 15,
+      "unique": 107
+    }
+  ],
+  "limitations": [
+    "DEV only; shared features and runs are dependent",
+    "Three runs per model; no population-level statistical claim",
+    "H1 controls randomize identifiers conditional on proposed structure, not the entire grammar",
+    "H6 only tests next-lag availability and numeric-ID rolling sensitivity; no online deployment claim",
+    "No independent-day or stack evaluation yet"
+  ]
+}

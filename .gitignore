@@ -9,3 +9,73 @@ results/missing_after_run.json
 
 results/confirmation/
 __pycache__/
+
+# BEGIN publication cleanup
+# Local execution artifacts (research evidence is intentionally retained)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.kaggle/
+kaggle.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.log
+*.attempted
+*.submitted
+auto.done
+*.tmp
+*.swp
+*.run.json
+*.task.json
+/results/**/launch/
+/results/**/download/
+/results/**/launch_attempted
+/results/**/models_submitted
+/results/**/prelaunch-status.txt
+/results/**/model_*.txt
+/results/**/submission*.csv*
+/results/**/sample_submission*.csv*
+# Raw data, archives and model weights; do not redistribute
+train.csv*
+test.csv*
+train.txt*
+test.txt*
+train_transaction.csv*
+train_identity.csv*
+test_transaction.csv*
+test_identity.csv*
+test_supplement.csv*
+sample_submission.csv*
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.zip
+*.tar.gz
+*.7z
+# Superseded/local installers; existing tracked history is retained
+/prepare_repo_release.sh
+/apply_final_readme.sh
+/run_final_audit.sh
+/run_talkingdata_submission.sh
+/partial_confirmation.jsonl
+/results/publication-review-v1/apply_final_readme.sh
+/results/publication-review-v1/SIGNOFF.md
+/results/publication-review-v1/REVIEW_CHECKLIST.md
+/results/publication-review-v1/release_hygiene.json
+/results/publication-review-v1/*.svg
+/results/final-audit-v1/attenuation.svg
+/results/final-audit-v1/diagnostic/diagnostic.json
+# END publication cleanup

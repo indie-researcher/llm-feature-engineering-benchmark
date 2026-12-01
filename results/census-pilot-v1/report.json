@@ -1,0 +1,889 @@
+{
+  "status": "complete",
+  "universe": 796,
+  "elite_count": 40,
+  "elite_cutoff": 0.005149477262535451,
+  "primary": "semantic minus blind top-5% hit rate per 30 raw slots; pilot descriptive",
+  "summary": {
+    "gpt-6.2-astra/blind": {
+      "runs": 3,
+      "mean_hits": 6,
+      "mean_unique": 30,
+      "mean_top5_delta": 0.007520275155488558,
+      "mean_structure_matched_excess_hits": 0.7370000000000001,
+      "mean_uniform_excess_hits": 4.494666666666666,
+      "mean_jaccard_between_runs": 0.5977443609022557,
+      "unique_across_runs": 43
+    },
+    "gpt-6.2-astra/semantic": {
+      "runs": 3,
+      "mean_hits": 7.333333333333333,
+      "mean_unique": 30,
+      "mean_top5_delta": 0.007806628471843125,
+      "mean_structure_matched_excess_hits": 3.6813333333333333,
+      "mean_uniform_excess_hits": 5.844833333333334,
+      "mean_jaccard_between_runs": 0.8787878787878788,
+      "unique_across_runs": 33
+    },
+    "claude-sonnet-5-5-default/blind": {
+      "runs": 3,
+      "mean_hits": 6.666666666666667,
+      "mean_unique": 30,
+      "mean_top5_delta": 0.007827781816039003,
+      "mean_structure_matched_excess_hits": 3.3681666666666668,
+      "mean_uniform_excess_hits": 5.1835,
+      "mean_jaccard_between_runs": 0.8095238095238095,
+      "unique_across_runs": 35
+    },
+    "claude-sonnet-5-5-default/semantic": {
+      "runs": 3,
+      "mean_hits": 6.333333333333333,
+      "mean_unique": 30,
+      "mean_top5_delta": 0.007812436760353303,
+      "mean_structure_matched_excess_hits": 3.3216666666666668,
+      "mean_uniform_excess_hits": 4.843,
+      "mean_jaccard_between_runs": 0.8095238095238095,
+      "unique_across_runs": 35
+    }
+  },
+  "paired_differences": [
+    {
+      "model": "gpt-6.2-astra",
+      "rep": 0,
+      "semantic_minus_blind_hits": 2,
+      "semantic_minus_blind_rate": 0.06666666666666665,
+      "semantic_minus_blind_top5_mean_delta": 0.00015516140395062123
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "semantic_minus_blind_hits": 1,
+      "semantic_minus_blind_rate": 0.033333333333333326,
+      "semantic_minus_blind_top5_mean_delta": 0.00015516140395062123
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "semantic_minus_blind_hits": 1,
+      "semantic_minus_blind_rate": 0.033333333333333326,
+      "semantic_minus_blind_top5_mean_delta": 0.000548737141162459
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "rep": 0,
+      "semantic_minus_blind_hits": 0,
+      "semantic_minus_blind_rate": 0.0,
+      "semantic_minus_blind_top5_mean_delta": 0.0
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "rep": 1,
+      "semantic_minus_blind_hits": -1,
+      "semantic_minus_blind_rate": -0.033333333333333326,
+      "semantic_minus_blind_top5_mean_delta": -4.603516705710062e-05
+    },
+    {
+      "model": "claude-sonnet-5-5-default",
+      "rep": 2,
+      "semantic_minus_blind_hits": 0,
+      "semantic_minus_blind_rate": 0.0,
+      "semantic_minus_blind_top5_mean_delta": 0.0
+    }
+  ],
+  "aggregate_blind_global_permutation": {
+    "expected_hits": 25.55,
+    "reference_95_interval": [
+      15,
+      41
+    ],
+    "fraction_at_least_observed": 0.13333333333333333
+  },
+  "missing": [],
+  "runs": [
+    {
+      "hits": 6,
+      "hit_rate_raw": 0.2,
+      "unique": 30,
+      "mean_delta": 0.003294315533346685,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007651467067892504,
+      "curves": {
+        "5": {
+          "hits": 1,
+          "best_delta": 0.007520431326721422
+        },
+        "10": {
+          "hits": 2,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "gpt-6.2-astra",
+      "rep": 0,
+      "arm": "blind",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "count": 10,
+        "lag": 10,
+        "nunique": 5,
+        "roll": 5
+      },
+      "uniform": {
+        "expected_hits": 1.5125,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0035
+      },
+      "structure_matched": {
+        "expected_hits": 5.2515,
+        "reference_95_interval": [
+          3,
+          7
+        ],
+        "fraction_at_least_observed": 0.3915
+      },
+      "global_permutation": {
+        "expected_hits": 5.25,
+        "reference_95_interval": [
+          4,
+          6
+        ],
+        "fraction_at_least_observed": 0.3333333333333333
+      }
+    },
+    {
+      "hits": 8,
+      "hit_rate_raw": 0.26666666666666666,
+      "unique": 30,
+      "mean_delta": 0.0010137539344860058,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007806628471843125,
+      "curves": {
+        "5": {
+          "hits": 4,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 8,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "gpt-6.2-astra",
+      "rep": 0,
+      "arm": "semantic",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "lag": 7,
+        "count": 10,
+        "nunique": 8,
+        "roll": 3,
+        "cumcount": 2
+      },
+      "uniform": {
+        "expected_hits": 1.5215,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0
+      },
+      "structure_matched": {
+        "expected_hits": 3.5965,
+        "reference_95_interval": [
+          1,
+          7
+        ],
+        "fraction_at_least_observed": 0.011
+      },
+      "global_permutation": {
+        "expected_hits": 3.6,
+        "reference_95_interval": [
+          0,
+          9
+        ],
+        "fraction_at_least_observed": 0.15
+      }
+    },
+    {
+      "hits": 6,
+      "hit_rate_raw": 0.2,
+      "unique": 30,
+      "mean_delta": 0.0031360878452320828,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007651467067892504,
+      "curves": {
+        "5": {
+          "hits": 1,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 2,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "arm": "blind",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "lag": 10,
+        "count": 10,
+        "nunique": 5,
+        "roll": 5
+      },
+      "uniform": {
+        "expected_hits": 1.4965,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.001
+      },
+      "structure_matched": {
+        "expected_hits": 5.271,
+        "reference_95_interval": [
+          3,
+          7
+        ],
+        "fraction_at_least_observed": 0.3965
+      },
+      "global_permutation": {
+        "expected_hits": 5.25,
+        "reference_95_interval": [
+          4,
+          6
+        ],
+        "fraction_at_least_observed": 0.3333333333333333
+      }
+    },
+    {
+      "hits": 7,
+      "hit_rate_raw": 0.23333333333333334,
+      "unique": 30,
+      "mean_delta": 0.0010380979604608894,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007806628471843125,
+      "curves": {
+        "5": {
+          "hits": 4,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "arm": "semantic",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "lag": 7,
+        "count": 10,
+        "nunique": 8,
+        "roll": 3,
+        "cumcount": 2
+      },
+      "uniform": {
+        "expected_hits": 1.507,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0
+      },
+      "structure_matched": {
+        "expected_hits": 3.6535,
+        "reference_95_interval": [
+          1,
+          7
+        ],
+        "fraction_at_least_observed": 0.0305
+      },
+      "global_permutation": {
+        "expected_hits": 3.7,
+        "reference_95_interval": [
+          0,
+          8
+        ],
+        "fraction_at_least_observed": 0.24166666666666667
+      }
+    },
+    {
+      "hits": 6,
+      "hit_rate_raw": 0.2,
+      "unique": 30,
+      "mean_delta": 0.0032077593114084313,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007257891330680666,
+      "curves": {
+        "5": {
+          "hits": 1,
+          "best_delta": 0.007520431326721422
+        },
+        "10": {
+          "hits": 2,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "arm": "blind",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "count": 10,
+        "lag": 10,
+        "nunique": 5,
+        "roll": 5
+      },
+      "uniform": {
+        "expected_hits": 1.507,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0025
+      },
+      "structure_matched": {
+        "expected_hits": 5.2665,
+        "reference_95_interval": [
+          3,
+          7
+        ],
+        "fraction_at_least_observed": 0.4
+      },
+      "global_permutation": {
+        "expected_hits": 5.25,
+        "reference_95_interval": [
+          4,
+          6
+        ],
+        "fraction_at_least_observed": 0.4166666666666667
+      }
+    },
+    {
+      "hits": 7,
+      "hit_rate_raw": 0.23333333333333334,
+      "unique": 30,
+      "mean_delta": 0.0010380979604608894,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007806628471843125,
+      "curves": {
+        "5": {
+          "hits": 4,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "arm": "semantic",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "lag": 7,
+        "count": 10,
+        "nunique": 8,
+        "roll": 3,
+        "cumcount": 2
+      },
+      "uniform": {
+        "expected_hits": 1.437,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0005
+      },
+      "structure_matched": {
+        "expected_hits": 3.706,
+        "reference_95_interval": [
+          1,
+          7
+        ],
+        "fraction_at_least_observed": 0.0395
+      },
+      "global_permutation": {
+        "expected_hits": 3.7,
+        "reference_95_interval": [
+          0,
+          8
+        ],
+        "fraction_at_least_observed": 0.24166666666666667
+      }
+    },
+    {
+      "hits": 7,
+      "hit_rate_raw": 0.23333333333333334,
+      "unique": 30,
+      "mean_delta": 0.004190552983479186,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007843126871724703,
+      "curves": {
+        "5": {
+          "hits": 4,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "claude-sonnet-5-5-default",
+      "rep": 0,
+      "arm": "blind",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "nunique": 8,
+        "count": 10,
+        "lag": 7,
+        "cumcount": 2,
+        "roll": 3
+      },
+      "uniform": {
+        "expected_hits": 1.4705,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0
+      },
+      "structure_matched": {
+        "expected_hits": 3.5935,
+        "reference_95_interval": [
+          1,
+          7
+        ],
+        "fraction_at_least_observed": 0.034
+      },
+      "global_permutation": {
+        "expected_hits": 3.55,
+        "reference_95_interval": [
+          0,
+          9
+        ],
+        "fraction_at_least_observed": 0.20833333333333334
+      }
+    },
+    {
+      "hits": 7,
+      "hit_rate_raw": 0.23333333333333334,
+      "unique": 30,
+      "mean_delta": 0.004190552983479186,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007843126871724703,
+      "curves": {
+        "5": {
+          "hits": 4,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "claude-sonnet-5-5-default",
+      "rep": 0,
+      "arm": "semantic",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "nunique": 8,
+        "count": 10,
+        "lag": 7,
+        "cumcount": 2,
+        "roll": 3
+      },
+      "uniform": {
+        "expected_hits": 1.4625,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0
+      },
+      "structure_matched": {
+        "expected_hits": 3.6035,
+        "reference_95_interval": [
+          1,
+          7
+        ],
+        "fraction_at_least_observed": 0.035
+      },
+      "global_permutation": {
+        "expected_hits": 3.55,
+        "reference_95_interval": [
+          0,
+          9
+        ],
+        "fraction_at_least_observed": 0.20833333333333334
+      }
+    },
+    {
+      "hits": 7,
+      "hit_rate_raw": 0.23333333333333334,
+      "unique": 30,
+      "mean_delta": 0.004190552983479186,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007843126871724703,
+      "curves": {
+        "5": {
+          "hits": 4,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 7,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "claude-sonnet-5-5-default",
+      "rep": 1,
+      "arm": "blind",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "nunique": 8,
+        "count": 10,
+        "lag": 7,
+        "cumcount": 2,
+        "roll": 3
+      },
+      "uniform": {
+        "expected_hits": 1.507,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.0005
+      },
+      "structure_matched": {
+        "expected_hits": 3.557,
+        "reference_95_interval": [
+          1,
+          7
+        ],
+        "fraction_at_least_observed": 0.03
+      },
+      "global_permutation": {
+        "expected_hits": 3.55,
+        "reference_95_interval": [
+          0,
+          9
+        ],
+        "fraction_at_least_observed": 0.20833333333333334
+      }
+    },
+    {
+      "hits": 6,
+      "hit_rate_raw": 0.2,
+      "unique": 30,
+      "mean_delta": 0.0038972049536443324,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007797091704667603,
+      "curves": {
+        "5": {
+          "hits": 2,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 3,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "claude-sonnet-5-5-default",
+      "rep": 1,
+      "arm": "semantic",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "nunique": 9,
+        "count": 9,
+        "lag": 7,
+        "cumcount": 2,
+        "roll": 3
+      },
+      "uniform": {
+        "expected_hits": 1.501,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.002
+      },
+      "structure_matched": {
+        "expected_hits": 2.669,
+        "reference_95_interval": [
+          0,
+          6
+        ],
+        "fraction_at_least_observed": 0.029
+      },
+      "global_permutation": {
+        "expected_hits": 2.7,
+        "reference_95_interval": [
+          0,
+          8
+        ],
+        "fraction_at_least_observed": 0.16666666666666666
+      }
+    },
+    {
+      "hits": 6,
+      "hit_rate_raw": 0.2,
+      "unique": 30,
+      "mean_delta": 0.0038972049536443324,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007797091704667603,
+      "curves": {
+        "5": {
+          "hits": 2,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 3,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "claude-sonnet-5-5-default",
+      "rep": 2,
+      "arm": "blind",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "nunique": 9,
+        "count": 9,
+        "lag": 7,
+        "cumcount": 2,
+        "roll": 3
+      },
+      "uniform": {
+        "expected_hits": 1.472,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.003
+      },
+      "structure_matched": {
+        "expected_hits": 2.745,
+        "reference_95_interval": [
+          0,
+          6
+        ],
+        "fraction_at_least_observed": 0.029
+      },
+      "global_permutation": {
+        "expected_hits": 2.7,
+        "reference_95_interval": [
+          0,
+          8
+        ],
+        "fraction_at_least_observed": 0.16666666666666666
+      }
+    },
+    {
+      "hits": 6,
+      "hit_rate_raw": 0.2,
+      "unique": 30,
+      "mean_delta": 0.0038972049536443324,
+      "best_delta": 0.00984158938291313,
+      "top5_mean_delta": 0.007797091704667603,
+      "curves": {
+        "5": {
+          "hits": 2,
+          "best_delta": 0.00984158938291313
+        },
+        "10": {
+          "hits": 3,
+          "best_delta": 0.00984158938291313
+        },
+        "20": {
+          "hits": 5,
+          "best_delta": 0.00984158938291313
+        },
+        "30": {
+          "hits": 6,
+          "best_delta": 0.00984158938291313
+        }
+      },
+      "model": "claude-sonnet-5-5-default",
+      "rep": 2,
+      "arm": "semantic",
+      "returned": 30,
+      "fenced": false,
+      "errors": {},
+      "extra": 0,
+      "missing_slots": 0,
+      "operations": {
+        "nunique": 9,
+        "count": 9,
+        "lag": 7,
+        "cumcount": 2,
+        "roll": 3
+      },
+      "uniform": {
+        "expected_hits": 1.5075,
+        "reference_95_interval": [
+          0,
+          4
+        ],
+        "fraction_at_least_observed": 0.003
+      },
+      "structure_matched": {
+        "expected_hits": 2.7625,
+        "reference_95_interval": [
+          0,
+          6
+        ],
+        "fraction_at_least_observed": 0.0325
+      },
+      "global_permutation": {
+        "expected_hits": 2.7,
+        "reference_95_interval": [
+          0,
+          8
+        ],
+        "fraction_at_least_observed": 0.16666666666666666
+      }
+    }
+  ],
+  "limitations": [
+    "DEV proxy single-feature score only; not stack AUC or independent-day validation",
+    "Three pairs/model, fixed models, one dataset; no confirmatory p-values",
+    "Permutation is a conditional reference for arbitrary anonymous identifier assignment; not proof of memorization or reasoning",
+    "Uniform control uses 30 distinct valid specs; structure-matched control conditions on valid unique proposals and preserves h roles",
+    "Jaccard measures repeated specification selection, not functional feature correlation",
+    "Hosted model defaults and actual inference cost not controlled"
+  ]
+}

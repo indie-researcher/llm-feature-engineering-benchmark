@@ -1,0 +1,1400 @@
+{
+  "checks": [
+    {
+      "check": "discovery completeness",
+      "detail": "Expected analysis fields (not an execution manifest)",
+      "status": "PASS"
+    },
+    {
+      "check": "confirmation completeness",
+      "detail": "{'full_done': 114, 'full_expected': 114, 'proxy_done': 176, 'proxy_expected': 176, 'missing_full': [], 'missing_proxy': []}",
+      "status": "PASS"
+    },
+    {
+      "check": "pilot completeness",
+      "detail": "complete",
+      "status": "PASS"
+    },
+    {
+      "check": "mapping completeness",
+      "detail": "complete",
+      "status": "PASS"
+    },
+    {
+      "check": "synthetic completeness",
+      "detail": "complete",
+      "status": "PASS"
+    },
+    {
+      "check": "replication completeness",
+      "detail": "complete",
+      "status": "PASS"
+    },
+    {
+      "check": "mechanism completeness",
+      "detail": "complete",
+      "status": "PASS"
+    },
+    {
+      "check": "saturation completeness",
+      "detail": "complete",
+      "status": "PASS"
+    },
+    {
+      "check": "confirmation plan/report match",
+      "detail": "data/confirmation_plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "replication plan/report match",
+      "detail": "benchmarks/night-replication-v1/plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "mechanism plan/report match",
+      "detail": "benchmarks/mechanism-v1/plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "saturation plan/report match",
+      "detail": "benchmarks/saturation-v1/plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "benchmarks/night-replication-v1 manifest",
+      "detail": "22 current files match",
+      "status": "PASS"
+    },
+    {
+      "check": "benchmarks/mechanism-v1 manifest",
+      "detail": "21 current files match",
+      "status": "PASS"
+    },
+    {
+      "check": "benchmarks/saturation-v1 manifest",
+      "detail": "23 current files match",
+      "status": "PASS"
+    },
+    {
+      "check": "benchmarks/td-submission-v1 manifest",
+      "detail": "14 current files match",
+      "status": "PASS"
+    },
+    {
+      "check": "benchmarks/transfer-submission-v1 manifest",
+      "detail": "14 current files match",
+      "status": "PASS"
+    },
+    {
+      "check": "census-pilot-v1 protocol hashes",
+      "detail": "[]",
+      "status": "PASS"
+    },
+    {
+      "check": "census-mapping-v2 protocol hashes",
+      "detail": "[]",
+      "status": "PASS"
+    },
+    {
+      "check": "blind-confirmation-freeze frozen plan",
+      "detail": "data/confirmation_plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "mechanism-v1-freeze frozen plan",
+      "detail": "benchmarks/mechanism-v1/plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "saturation-v1-freeze frozen plan",
+      "detail": "benchmarks/saturation-v1/plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "td chronological split",
+      "detail": "Nov8 08-12 / 12-14 / 14-16; previously inspected day",
+      "status": "PASS"
+    },
+    {
+      "check": "td recorded seed/selection audit",
+      "detail": "{'sealed_before_test': True, 'exact_baseline_overlap': 0, 'all_baseline_seed_predictions_differ': True, 'test_blocks': 12, 'bootstrap_draws': 500}",
+      "status": "PASS"
+    },
+    {
+      "check": "td journal seal/references",
+      "detail": "1627 records, 720 fits",
+      "status": "PASS"
+    },
+    {
+      "check": "td validation selection replay",
+      "detail": "Reconstructed all top-3 selections from original fit records",
+      "status": "PASS"
+    },
+    {
+      "check": "avazu chronological split",
+      "detail": "Oct21-25 / 26-27 / 28-30; previously inspected",
+      "status": "PASS"
+    },
+    {
+      "check": "avazu recorded seed/selection audit",
+      "detail": "{'sealed_before_test': True, 'exact_baseline_overlap': 0, 'all_baseline_seed_predictions_differ': True, 'test_blocks': 3, 'bootstrap_draws': 0}",
+      "status": "PASS"
+    },
+    {
+      "check": "avazu journal seal/references",
+      "detail": "1611 records, 704 fits",
+      "status": "PASS"
+    },
+    {
+      "check": "avazu validation selection replay",
+      "detail": "Reconstructed all top-3 selections from original fit records",
+      "status": "PASS"
+    },
+    {
+      "check": "ieee chronological split",
+      "detail": "chronological 60/20/20 days; previously inspected",
+      "status": "PASS"
+    },
+    {
+      "check": "ieee recorded seed/selection audit",
+      "detail": "{'sealed_before_test': True, 'exact_baseline_overlap': 0, 'all_baseline_seed_predictions_differ': True, 'test_blocks': 7, 'bootstrap_draws': 500}",
+      "status": "PASS"
+    },
+    {
+      "check": "ieee journal seal/references",
+      "detail": "1615 records, 708 fits",
+      "status": "PASS"
+    },
+    {
+      "check": "ieee validation selection replay",
+      "detail": "Reconstructed all top-3 selections from original fit records",
+      "status": "PASS"
+    },
+    {
+      "check": "criteo chronological split",
+      "detail": "chronological row order 60/20/20; no timestamps, 10 equal ordinal test blocks; new to this project if not previously inspected",
+      "status": "PASS"
+    },
+    {
+      "check": "criteo recorded seed/selection audit",
+      "detail": "{'sealed_before_test': True, 'exact_baseline_overlap': 0, 'all_baseline_seed_predictions_differ': True, 'test_blocks': 10, 'bootstrap_draws': 500}",
+      "status": "PASS"
+    },
+    {
+      "check": "criteo journal seal/references",
+      "detail": "1645 records, 738 fits",
+      "status": "PASS"
+    },
+    {
+      "check": "criteo validation selection replay",
+      "detail": "Reconstructed all top-3 selections from original fit records",
+      "status": "PASS"
+    },
+    {
+      "check": "Criteo L1-L3 prediction diversity",
+      "detail": "Flag if fewer than half of 64 candidates produce distinct validation predictions; heuristic diagnostic only.",
+      "status": "REVIEW"
+    },
+    {
+      "check": "Criteo model utilization diagnostic",
+      "detail": "Optional validation-only follow-up: diagnose-criteo, diagnostic-collect; otherwise explicitly leave mechanism unresolved",
+      "status": "PASS"
+    },
+    {
+      "check": "td submission manifest and selection",
+      "detail": "baseline",
+      "status": "PASS"
+    },
+    {
+      "check": "td leaderboard evidence",
+      "detail": "live",
+      "status": "PASS"
+    },
+    {
+      "check": "avazu submission manifest and selection",
+      "detail": "baseline",
+      "status": "PASS"
+    },
+    {
+      "check": "avazu leaderboard evidence",
+      "detail": "live",
+      "status": "PASS"
+    },
+    {
+      "check": "ieee submission manifest and selection",
+      "detail": "consensus",
+      "status": "PASS"
+    },
+    {
+      "check": "ieee leaderboard evidence",
+      "detail": "live",
+      "status": "PASS"
+    },
+    {
+      "check": "criteo submission manifest and selection",
+      "detail": "baseline",
+      "status": "PASS"
+    },
+    {
+      "check": "criteo leaderboard evidence",
+      "detail": "live",
+      "status": "PASS"
+    }
+  ],
+  "criteo_diagnostic": {
+    "constant_training_columns": 0,
+    "features": 64,
+    "fits": [
+      {
+        "auc": 0.7562182464357254,
+        "candidate_gain": {},
+        "candidate_splits": {},
+        "feature_fraction": 0.85,
+        "ids": [],
+        "level": "L1",
+        "prediction_sha": "c933f80692f7a330eb1dc86a86169dff35cdee90e18059b2687d9206e7e77ede"
+      },
+      {
+        "auc": 0.7569037247318934,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "02eef80d29113b6b3271f6fe"
+        ],
+        "level": "L1",
+        "prediction_sha": "5d0fb25d515b765cbfa9d9495ffb2272b71e22fce1586e2d1c7b6e6fae0d0bdd"
+      },
+      {
+        "auc": 0.7569037247318934,
+        "candidate_gain": {
+          "2d8ef0e77cfd214f5731cae8": 0.0
+        },
+        "candidate_splits": {
+          "2d8ef0e77cfd214f5731cae8": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "2d8ef0e77cfd214f5731cae8"
+        ],
+        "level": "L1",
+        "prediction_sha": "5d0fb25d515b765cbfa9d9495ffb2272b71e22fce1586e2d1c7b6e6fae0d0bdd"
+      },
+      {
+        "auc": 0.7569037247318934,
+        "candidate_gain": {
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L1",
+        "prediction_sha": "5d0fb25d515b765cbfa9d9495ffb2272b71e22fce1586e2d1c7b6e6fae0d0bdd"
+      },
+      {
+        "auc": 0.7570056719827778,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0,
+          "2d8ef0e77cfd214f5731cae8": 0.0,
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0,
+          "2d8ef0e77cfd214f5731cae8": 0,
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "02eef80d29113b6b3271f6fe",
+          "2d8ef0e77cfd214f5731cae8",
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L1",
+        "prediction_sha": "86f4172e4b4ce7ea0cb819c9d1f7b4e153b7a682d548f4009e89bc57f9b3d9c6"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {},
+        "candidate_splits": {},
+        "feature_fraction": 1.0,
+        "ids": [],
+        "level": "L1",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "02eef80d29113b6b3271f6fe"
+        ],
+        "level": "L1",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "2d8ef0e77cfd214f5731cae8": 0.0
+        },
+        "candidate_splits": {
+          "2d8ef0e77cfd214f5731cae8": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "2d8ef0e77cfd214f5731cae8"
+        ],
+        "level": "L1",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L1",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0,
+          "2d8ef0e77cfd214f5731cae8": 0.0,
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0,
+          "2d8ef0e77cfd214f5731cae8": 0,
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "02eef80d29113b6b3271f6fe",
+          "2d8ef0e77cfd214f5731cae8",
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L1",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7567504932896989,
+        "candidate_gain": {},
+        "candidate_splits": {},
+        "feature_fraction": 0.85,
+        "ids": [],
+        "level": "L2",
+        "prediction_sha": "d21b599a270f3c268e13ea54fcf769c55c93309c5eb2aad0bfb096c9de05bcd0"
+      },
+      {
+        "auc": 0.756378148067971,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "02eef80d29113b6b3271f6fe"
+        ],
+        "level": "L2",
+        "prediction_sha": "fc269be801821465da5bf41b6a713931ed502f7ebbd0aa19acaf32cb76b8b44e"
+      },
+      {
+        "auc": 0.756378148067971,
+        "candidate_gain": {
+          "2d8ef0e77cfd214f5731cae8": 0.0
+        },
+        "candidate_splits": {
+          "2d8ef0e77cfd214f5731cae8": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "2d8ef0e77cfd214f5731cae8"
+        ],
+        "level": "L2",
+        "prediction_sha": "fc269be801821465da5bf41b6a713931ed502f7ebbd0aa19acaf32cb76b8b44e"
+      },
+      {
+        "auc": 0.756378148067971,
+        "candidate_gain": {
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L2",
+        "prediction_sha": "fc269be801821465da5bf41b6a713931ed502f7ebbd0aa19acaf32cb76b8b44e"
+      },
+      {
+        "auc": 0.7559936654567234,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0,
+          "2d8ef0e77cfd214f5731cae8": 0.0,
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0,
+          "2d8ef0e77cfd214f5731cae8": 0,
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "02eef80d29113b6b3271f6fe",
+          "2d8ef0e77cfd214f5731cae8",
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L2",
+        "prediction_sha": "f6acad3a37971a80b1be758cb481dbf86b5a4244b1646c561cbe2f03dffe6547"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {},
+        "candidate_splits": {},
+        "feature_fraction": 1.0,
+        "ids": [],
+        "level": "L2",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "02eef80d29113b6b3271f6fe"
+        ],
+        "level": "L2",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "2d8ef0e77cfd214f5731cae8": 0.0
+        },
+        "candidate_splits": {
+          "2d8ef0e77cfd214f5731cae8": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "2d8ef0e77cfd214f5731cae8"
+        ],
+        "level": "L2",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L2",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0,
+          "2d8ef0e77cfd214f5731cae8": 0.0,
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0,
+          "2d8ef0e77cfd214f5731cae8": 0,
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "02eef80d29113b6b3271f6fe",
+          "2d8ef0e77cfd214f5731cae8",
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L2",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7560384303485536,
+        "candidate_gain": {},
+        "candidate_splits": {},
+        "feature_fraction": 0.85,
+        "ids": [],
+        "level": "L3",
+        "prediction_sha": "2ef951fa2e59f3f848a049a21ca28bdb486ef8c6abe6ebee50b337a4149d1943"
+      },
+      {
+        "auc": 0.7564015268050559,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "02eef80d29113b6b3271f6fe"
+        ],
+        "level": "L3",
+        "prediction_sha": "0cea2aa2758562e250745d49664faf3481ae4a2e567d46e49a1d676ec5ecb06a"
+      },
+      {
+        "auc": 0.7564015268050559,
+        "candidate_gain": {
+          "2d8ef0e77cfd214f5731cae8": 0.0
+        },
+        "candidate_splits": {
+          "2d8ef0e77cfd214f5731cae8": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "2d8ef0e77cfd214f5731cae8"
+        ],
+        "level": "L3",
+        "prediction_sha": "0cea2aa2758562e250745d49664faf3481ae4a2e567d46e49a1d676ec5ecb06a"
+      },
+      {
+        "auc": 0.7564015268050559,
+        "candidate_gain": {
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L3",
+        "prediction_sha": "0cea2aa2758562e250745d49664faf3481ae4a2e567d46e49a1d676ec5ecb06a"
+      },
+      {
+        "auc": 0.75592995656371,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0,
+          "2d8ef0e77cfd214f5731cae8": 0.0,
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0,
+          "2d8ef0e77cfd214f5731cae8": 0,
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 0.85,
+        "ids": [
+          "02eef80d29113b6b3271f6fe",
+          "2d8ef0e77cfd214f5731cae8",
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L3",
+        "prediction_sha": "abd533c697d660540f133c4a968908e5ec335fb52459226a850fca31ba2c1fe4"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {},
+        "candidate_splits": {},
+        "feature_fraction": 1.0,
+        "ids": [],
+        "level": "L3",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "02eef80d29113b6b3271f6fe"
+        ],
+        "level": "L3",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "2d8ef0e77cfd214f5731cae8": 0.0
+        },
+        "candidate_splits": {
+          "2d8ef0e77cfd214f5731cae8": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "2d8ef0e77cfd214f5731cae8"
+        ],
+        "level": "L3",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L3",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      },
+      {
+        "auc": 0.7561300426287981,
+        "candidate_gain": {
+          "02eef80d29113b6b3271f6fe": 0.0,
+          "2d8ef0e77cfd214f5731cae8": 0.0,
+          "2f26b80e7a4b1dc2248ab4a9": 0.0
+        },
+        "candidate_splits": {
+          "02eef80d29113b6b3271f6fe": 0,
+          "2d8ef0e77cfd214f5731cae8": 0,
+          "2f26b80e7a4b1dc2248ab4a9": 0
+        },
+        "feature_fraction": 1.0,
+        "ids": [
+          "02eef80d29113b6b3271f6fe",
+          "2d8ef0e77cfd214f5731cae8",
+          "2f26b80e7a4b1dc2248ab4a9"
+        ],
+        "level": "L3",
+        "prediction_sha": "8e3b1d43b3c1bd7bcea3fbcd293914c79ad2a4cb037055536900b8f72693e8a1"
+      }
+    ],
+    "scope": "Exploratory validation-only; fixed pre-existing pools, no new test metrics; feature_fraction sensitivity, not causal proof",
+    "unique_training_columns": 61
+  },
+  "engineering": {
+    "avazu": {
+      "files": {
+        "baseline": {
+          "header": [
+            "id",
+            "click"
+          ],
+          "name": "submission_baseline.csv",
+          "rows": 4577464,
+          "sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9"
+        },
+        "selected": {
+          "header": [
+            "id",
+            "click"
+          ],
+          "name": "submission_selected.csv",
+          "rows": 4577464,
+          "sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9"
+        }
+      },
+      "holdout": {
+        "baseline": {
+          "auc": 0.7331443541801819,
+          "logloss": 0.4044769569355774
+        },
+        "selected": {
+          "auc": 0.7331443541801819,
+          "logloss": 0.4044769569355774
+        }
+      },
+      "holdout_improvement": -0.0,
+      "identical_submission_files": true,
+      "metric": "logloss",
+      "private_improvement": null,
+      "scores": {
+        "baseline": {
+          "description": "Research transfer avazu baseline e5b0afd32b",
+          "private": "0.39473",
+          "public": "0.39666",
+          "ref": "59209815",
+          "status": "SubmissionStatus.COMPLETE"
+        },
+        "selected": {
+          "description": "Research transfer avazu baseline e5b0afd32b",
+          "note": "Identical file; not separately submitted",
+          "private": "0.39473",
+          "public": "0.39666",
+          "ref": "59209815",
+          "status": "SubmissionStatus.COMPLETE"
+        }
+      },
+      "scores_source": "live",
+      "selected": "baseline",
+      "validation": {
+        "baseline": {
+          "auc": 0.7413082965642867,
+          "logloss": 0.38502036434627407
+        },
+        "best_two_union": {
+          "auc": 0.740624279232974,
+          "logloss": 0.3852803516665972
+        },
+        "consensus": {
+          "auc": 0.7413080959158616,
+          "logloss": 0.38500311271766097
+        },
+        "heuristic": {
+          "auc": 0.7411903781077566,
+          "logloss": 0.3850563038988587
+        },
+        "llm": {
+          "auc": 0.7412061364436524,
+          "logloss": 0.38505802056626404
+        },
+        "random": {
+          "auc": 0.740974601192251,
+          "logloss": 0.3851394435574637
+        },
+        "union": {
+          "auc": 0.7410033086190219,
+          "logloss": 0.3851431186726334
+        }
+      },
+      "validation_improvement": -0.0
+    },
+    "criteo": {
+      "files": {
+        "baseline": {
+          "header": [
+            "Id",
+            "Predicted"
+          ],
+          "name": "submission_baseline.csv",
+          "rows": 6042135,
+          "sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446"
+        },
+        "selected": {
+          "header": [
+            "Id",
+            "Predicted"
+          ],
+          "name": "submission_selected.csv",
+          "rows": 6042135,
+          "sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446"
+        }
+      },
+      "holdout": {
+        "baseline": {
+          "auc": 0.7749222784930263,
+          "logloss": 0.47353848425537587
+        },
+        "selected": {
+          "auc": 0.7749222784930263,
+          "logloss": 0.47353848425537587
+        }
+      },
+      "holdout_improvement": -0.0,
+      "identical_submission_files": true,
+      "metric": "logloss",
+      "private_improvement": null,
+      "scores": {
+        "baseline": {
+          "description": "Research transfer criteo baseline 379f568950",
+          "private": "0.46934",
+          "public": "0.46960",
+          "ref": "59206614",
+          "status": "SubmissionStatus.COMPLETE"
+        },
+        "selected": {
+          "description": "Research transfer criteo baseline 379f568950",
+          "note": "Identical file; not separately submitted",
+          "private": "0.46934",
+          "public": "0.46960",
+          "ref": "59206614",
+          "status": "SubmissionStatus.COMPLETE"
+        }
+      },
+      "scores_source": "live",
+      "selected": "baseline",
+      "validation": {
+        "baseline": {
+          "auc": 0.7788030977583791,
+          "logloss": 0.4651458202681114
+        },
+        "best_two_union": {
+          "auc": 0.778849810564225,
+          "logloss": 0.4651954549045791
+        },
+        "consensus": {
+          "auc": 0.7787230548266795,
+          "logloss": 0.46522719598768286
+        },
+        "heuristic": {
+          "auc": 0.7786205507624002,
+          "logloss": 0.4653533555581139
+        },
+        "llm": {
+          "auc": 0.7787230548266795,
+          "logloss": 0.46522719598768286
+        },
+        "random": {
+          "auc": 0.7787230548266795,
+          "logloss": 0.46522719598768286
+        },
+        "union": {
+          "auc": 0.7787250991048832,
+          "logloss": 0.4652461159143033
+        }
+      },
+      "validation_improvement": -0.0
+    },
+    "ieee": {
+      "files": {
+        "baseline": {
+          "header": [
+            "TransactionID",
+            "isFraud"
+          ],
+          "name": "submission_baseline.csv",
+          "rows": 506691,
+          "sha256": "76be1ce7a5277e7db147b804d1b67a6c4df24167c73dc335bdf8156f55167911"
+        },
+        "selected": {
+          "header": [
+            "TransactionID",
+            "isFraud"
+          ],
+          "name": "submission_selected.csv",
+          "rows": 506691,
+          "sha256": "0f13c7184be8cc5a58a8f1399b2062013f0fcdaab357426b20d97082fd86fd7f"
+        }
+      },
+      "holdout": {
+        "baseline": {
+          "auc": 0.9141491733964666,
+          "logloss": 0.0967513950042712
+        },
+        "selected": {
+          "auc": 0.9118340908996461,
+          "logloss": 0.10044611972178623
+        }
+      },
+      "holdout_improvement": -0.002315082496820553,
+      "identical_submission_files": false,
+      "metric": "auc",
+      "private_improvement": -0.0029209999999999514,
+      "scores": {
+        "baseline": {
+          "description": "Research transfer ieee baseline 76be1ce7a5",
+          "private": "0.905254",
+          "public": "0.924333",
+          "ref": "59206257",
+          "status": "SubmissionStatus.COMPLETE"
+        },
+        "selected": {
+          "description": "Research transfer ieee selected 0f13c7184b",
+          "private": "0.902333",
+          "public": "0.923842",
+          "ref": "59206278",
+          "status": "SubmissionStatus.COMPLETE"
+        }
+      },
+      "scores_source": "live",
+      "selected": "consensus",
+      "validation": {
+        "baseline": {
+          "auc": 0.9189545953364997,
+          "logloss": 0.07411174354533598
+        },
+        "best_two_union": {
+          "auc": 0.921225765223515,
+          "logloss": 0.07466979910382514
+        },
+        "consensus": {
+          "auc": 0.9214627625676257,
+          "logloss": 0.07556523365529391
+        },
+        "heuristic": {
+          "auc": 0.9186298531636031,
+          "logloss": 0.07421701182596444
+        },
+        "llm": {
+          "auc": 0.9213200233077883,
+          "logloss": 0.07483798990042871
+        },
+        "random": {
+          "auc": 0.9201629308121496,
+          "logloss": 0.0749551703279831
+        },
+        "union": {
+          "auc": 0.9174015981733795,
+          "logloss": 0.07517261085594226
+        }
+      },
+      "validation_improvement": 0.002508167231126013
+    },
+    "td": {
+      "files": {
+        "baseline": {
+          "bytes": 454265430,
+          "name": "submission_baseline.csv",
+          "rows": 18790469,
+          "sha256": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad"
+        },
+        "selected": {
+          "bytes": 454265430,
+          "name": "submission.csv",
+          "rows": 18790469,
+          "sha256": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad"
+        }
+      },
+      "holdout": {
+        "baseline": {
+          "auc": 0.9787534722859023,
+          "population_logloss_est": 0.006150984902421836
+        },
+        "selected": {
+          "auc": 0.9787534722859023,
+          "population_logloss_est": 0.006150984902421836
+        },
+        "selected_minus_baseline_auc": 0.0
+      },
+      "holdout_improvement": 0.0,
+      "identical_submission_files": true,
+      "metric": "auc",
+      "private_improvement": null,
+      "scores": {
+        "baseline": {
+          "description": "Conventional TalkingData LightGBM baseline 7e3eebde23",
+          "private": "0.97884",
+          "public": "0.97703",
+          "ref": "59217367",
+          "status": "SubmissionStatus.COMPLETE"
+        },
+        "selected": {
+          "description": "Conventional TalkingData LightGBM baseline 7e3eebde23",
+          "note": "Identical file; not separately submitted",
+          "private": "0.97884",
+          "public": "0.97703",
+          "ref": "59217367",
+          "status": "SubmissionStatus.COMPLETE"
+        }
+      },
+      "scores_source": "live",
+      "selected": "baseline",
+      "validation": {
+        "all_candidates": {
+          "auc": 0.9828293258639915,
+          "population_logloss_est": 0.005270094566221603,
+          "rounds": 152,
+          "width": 75
+        },
+        "baseline": {
+          "auc": 0.9828554910009689,
+          "population_logloss_est": 0.005264902953175151,
+          "rounds": 152,
+          "width": 41
+        },
+        "census": {
+          "auc": 0.9829155986887028,
+          "population_logloss_est": 0.005253468713778456,
+          "rounds": 171,
+          "width": 49
+        },
+        "llm": {
+          "auc": 0.9828585804380274,
+          "population_logloss_est": 0.005273514863692205,
+          "rounds": 144,
+          "width": 49
+        },
+        "matched_random": {
+          "auc": 0.9828036442040234,
+          "population_logloss_est": 0.005268429645599287,
+          "rounds": 152,
+          "width": 49
+        },
+        "mixed": {
+          "auc": 0.9829021171480395,
+          "population_logloss_est": 0.00526450212572681,
+          "rounds": 152,
+          "width": 49
+        },
+        "raw": {
+          "auc": 0.9707195335422901,
+          "population_logloss_est": 0.006760011657928918,
+          "rounds": 233,
+          "width": 7
+        },
+        "replicated_stack": {
+          "auc": 0.9828992000530946,
+          "population_logloss_est": 0.0052577079823534914,
+          "rounds": 152,
+          "width": 51
+        },
+        "rich_consensus": {
+          "auc": 0.9828381700347465,
+          "population_logloss_est": 0.0052739591738754045,
+          "rounds": 159,
+          "width": 49
+        }
+      },
+      "validation_improvement": 0.0
+    }
+  },
+  "generated_utc": "2026-12-01T18:12:52.740066+00:00",
+  "git_head": "f3a58178d4b07fffc3348cf83612ae701c34a57d",
+  "hypotheses": [
+    {
+      "evidence": "Nov7 selected-single AUC advantage +0.000418; 11/12 paired groups; Spearman 0.516",
+      "hypothesis": "Individual LLM selection beats structure-matched random",
+      "limitations": "Shared features and data; selected subset; within-day retraining, not independent tasks.",
+      "verdict": "Supported in TalkingData"
+    },
+    {
+      "evidence": "Nov7 stack advantage -0.000182; 3/12 wins",
+      "hypothesis": "Individual advantage translates into stacks",
+      "limitations": "Top-ranked stacks, not all adaptive search methods.",
+      "verdict": "Not supported on TalkingData"
+    },
+    {
+      "evidence": "Nov7 mixed minus within +0.000235",
+      "hypothesis": "Cross-model pooling improves stacks",
+      "limitations": "Four fixed mixtures, dependent pools.",
+      "verdict": "Suggestive"
+    },
+    {
+      "evidence": "Hit-rate difference +0.103; descriptive interval [0.05166666666666666, 0.15666666666666668]",
+      "hypothesis": "Semantic names improve blind discovery",
+      "limitations": "Two fixed models, one census, repeated semantic proposals; no deployment gain implied.",
+      "verdict": "Supported on DEV census only"
+    },
+    {
+      "evidence": "Synthetic task mean +0.025; descriptive interval [-0.012499999999999999, 0.058333333333333334]",
+      "hypothesis": "Semantic effect generalizes",
+      "limitations": "Eight synthetic tasks, not population-level evidence.",
+      "verdict": "Inconclusive"
+    },
+    {
+      "evidence": "See all four paired contrasts in saturation table.",
+      "hypothesis": "Richer baselines attenuate individual advantage",
+      "limitations": "TD baseline AUC falls; Avazu attenuation reverses; Criteo effect near zero; conditional bootstrap, not independent significance.",
+      "verdict": "Mixed; supported most clearly on IEEE"
+    },
+    {
+      "evidence": "Consensus outcomes and comparison with random vary; IEEE selected consensus lost on private leaderboard.",
+      "hypothesis": "Consensus is universally superior",
+      "limitations": "Engineering uses adapted features and different baselines; baseline-selected tasks do not test candidate leaderboard counterfactuals.",
+      "verdict": "Not established"
+    },
+    {
+      "evidence": "See engineering score table.",
+      "hypothesis": "LLM improves practical leaderboard performance",
+      "limitations": "No causal attribution to LLM if selected arm combines sources. No comparison for unsubmitted alternatives.",
+      "verdict": "Evaluate actual scored pairs only"
+    }
+  ],
+  "manual_tasks": [
+    {
+      "detail": "Trace target exclusion, time windows, label-independent sampling, per-fold encodings; historical full-window counts/next gaps are transductive; TD engineering uses unlabeled supplementary rows. Check target-derived raw IEEE fields and competition rules.",
+      "task": "Leakage review"
+    },
+    {
+      "detail": "Verify training mirror and row order against publisher or disclose uncertainty; original test checksum does not authenticate training order.",
+      "task": "Criteo source provenance"
+    },
+    {
+      "detail": "Document changing grammars, proxies, baseline feature widths vs actual AUC, repeated holdouts, sampled streams, feature budgets and model versions. No universal model rank or reasoning-effort claim.",
+      "task": "Methodological comparability"
+    },
+    {
+      "detail": "Record fit seconds separately from unobserved LLM token cost, feature computation and queue time. No pooled p-values or independence claims.",
+      "task": "Cost and statistics"
+    },
+    {
+      "detail": "Compare prior automated feature engineering and LLM search studies; establish novelty without claiming first-ever.",
+      "task": "Literature review"
+    },
+    {
+      "detail": "Review tracked paths for credentials, raw competition datasets, predictions, restricted data and private identifiers. Add license and reproducibility instructions; retain failure/repair notes.",
+      "task": "Release hygiene"
+    },
+    {
+      "detail": "Review figures/tables and final claims; update README only after the above; commit evidence and tag release manually.",
+      "task": "Editorial review"
+    }
+  ],
+  "prediction_utilization": {
+    "avazu": {
+      "L0": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 1,
+        "single_auc_max": 0.7119156828503296,
+        "single_auc_min": 0.7100951429805519,
+        "unique_single_predictions": 64
+      },
+      "L1": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 3,
+        "single_auc_max": 0.7154849900613061,
+        "single_auc_min": 0.7132714758248696,
+        "unique_single_predictions": 59
+      },
+      "L2": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 7,
+        "single_auc_max": 0.7156724298221239,
+        "single_auc_min": 0.7128917228187706,
+        "unique_single_predictions": 54
+      },
+      "L3": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 7,
+        "single_auc_max": 0.7162461192345856,
+        "single_auc_min": 0.7138799785081202,
+        "unique_single_predictions": 55
+      }
+    },
+    "criteo": {
+      "L0": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 2,
+        "single_auc_max": 0.6486701897162244,
+        "single_auc_min": 0.6466182536404402,
+        "unique_single_predictions": 62
+      },
+      "L1": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 64,
+        "single_auc_max": 0.7569037247318934,
+        "single_auc_min": 0.7569037247318934,
+        "unique_single_predictions": 1
+      },
+      "L2": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 64,
+        "single_auc_max": 0.756378148067971,
+        "single_auc_min": 0.756378148067971,
+        "unique_single_predictions": 1
+      },
+      "L3": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 60,
+        "single_auc_max": 0.756760313578801,
+        "single_auc_min": 0.7564015268050559,
+        "unique_single_predictions": 4
+      }
+    },
+    "ieee": {
+      "L0": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 1,
+        "single_auc_max": 0.7263974288430008,
+        "single_auc_min": 0.6938556067638928,
+        "unique_single_predictions": 64
+      },
+      "L1": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 3,
+        "single_auc_max": 0.8920054850874939,
+        "single_auc_min": 0.88535896127218,
+        "unique_single_predictions": 62
+      },
+      "L2": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 4,
+        "single_auc_max": 0.8924572590873677,
+        "single_auc_min": 0.8861330215525567,
+        "unique_single_predictions": 61
+      },
+      "L3": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 5,
+        "single_auc_max": 0.8907741987505381,
+        "single_auc_min": 0.8839413551524533,
+        "unique_single_predictions": 60
+      }
+    },
+    "td": {
+      "L0": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 1,
+        "single_auc_max": 0.9624483138680149,
+        "single_auc_min": 0.9448354996020902,
+        "unique_single_predictions": 64
+      },
+      "L1": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 1,
+        "single_auc_max": 0.9572586280162233,
+        "single_auc_min": 0.9383141673918565,
+        "unique_single_predictions": 64
+      },
+      "L2": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 1,
+        "single_auc_max": 0.9548786534894278,
+        "single_auc_min": 0.9400075367434408,
+        "unique_single_predictions": 64
+      },
+      "L3": {
+        "candidates": 64,
+        "exact_baseline_predictions": 0,
+        "largest_identical_group": 1,
+        "single_auc_max": 0.9523435406359233,
+        "single_auc_min": 0.9334601907060589,
+        "unique_single_predictions": 64
+      }
+    }
+  },
+  "saturation": [
+    {
+      "attenuation": -0.0012317581780442177,
+      "attenuation_interval": [
+        -0.002621265506591536,
+        0.0003470275395666711
+      ],
+      "baseline_L0": 0.9624984167251428,
+      "baseline_L3": 0.951425291028011,
+      "dataset": "td",
+      "fit_seconds": 574.4379,
+      "fits": 720,
+      "single_L0": 0.001058079506144824,
+      "single_L3": -0.0001736786718993938,
+      "stack_L3": -0.0004389880124409662,
+      "stack_L3_interval": [
+        -0.001298982341047253,
+        0.00030751038370874673
+      ]
+    },
+    {
+      "attenuation": 0.0004345877623694455,
+      "attenuation_interval": null,
+      "baseline_L0": 0.7184453205825296,
+      "baseline_L3": 0.7201321979905095,
+      "dataset": "avazu",
+      "fit_seconds": 1329.1417,
+      "fits": 704,
+      "single_L0": -0.00024000744573191013,
+      "single_L3": 0.0001945803166375354,
+      "stack_L3": -0.00014763085377869634,
+      "stack_L3_interval": null
+    },
+    {
+      "attenuation": -0.002271788992995946,
+      "attenuation_interval": [
+        -0.003866523395703044,
+        -0.0010092177728958567
+      ],
+      "baseline_L0": 0.6929993277986617,
+      "baseline_L3": 0.8607443243021915,
+      "dataset": "ieee",
+      "fit_seconds": 3689.5134,
+      "fits": 708,
+      "single_L0": 0.001701080041644154,
+      "single_L3": -0.0005707089513517921,
+      "stack_L3": -0.0010191575918127305,
+      "stack_L3_interval": [
+        -0.0012098584197170216,
+        -0.0008263750655930988
+      ]
+    },
+    {
+      "attenuation": -2.1361083053811347e-05,
+      "attenuation_interval": [
+        -0.00015537463594377763,
+        8.072019029431095e-05
+      ],
+      "baseline_L0": 0.6365751450652597,
+      "baseline_L3": 0.7465332349008063,
+      "dataset": "criteo",
+      "fit_seconds": 2768.3989,
+      "fits": 738,
+      "single_L0": 4.381250691740113e-05,
+      "single_L3": 2.245142386358978e-05,
+      "stack_L3": 0.0,
+      "stack_L3_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sources": {
+    "benchmarks/census-mapping-v2/protocol.json": "36c3eaa1ecc05d62bdd8e726b9271c0059b5bbc0e12fc654e39972d914eaf5fa",
+    "benchmarks/census-pilot-v1/protocol.json": "11597f6fa5133488ea8bceba4a569fafa45acd4db9c7e02c06fbcb25fbdbc2ec",
+    "benchmarks/mechanism-v1/integrity.json": "c16af60ad0623a9a9c8ce5850c1913ecad31cddc2b786c5e79c644f87a0667c8",
+    "benchmarks/mechanism-v1/plan.json": "f2bf4c3f817c9fc0d23d19728a41ce2c0ff2ec291c32721ce2aaeb0bd6141585",
+    "benchmarks/night-replication-v1/integrity.json": "69e11feb0477cdec7d6be250203669c3262f947b2271d3d6e3dcd16aa80b9606",
+    "benchmarks/night-replication-v1/plan.json": "13c842476444018dd74965927ea64473c4a80fd664ef651e0805a41e6bf5fb8f",
+    "benchmarks/saturation-v1/integrity.json": "39269c058a40a1605090c7d05476aacedbf39e5bbbb22b117bebc82cd71109e4",
+    "benchmarks/saturation-v1/plan.json": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+    "benchmarks/td-submission-v1/integrity.json": "06310f4f939f94b35e8788c7c4d306c6c8efc9d0c9a2d55e4cfdc4e2847c8da2",
+    "benchmarks/td-submission-v1/plan.json": "7e3eebde237b79a56319f983699aaacf95108202ad7f22bb0c7a599ce3696997",
+    "benchmarks/transfer-submission-v1/integrity.json": "1efa21087463d45fcdb8ba70d3a3a5783edf6728312d558b866849b0f78b73fc",
+    "benchmarks/transfer-submission-v1/plan.json": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+    "results/census-mapping-v2/report.json": "0d00b6c59927927db02b4cdeccf78fa848d50c4d3a79a0a60827514530f5aa3e",
+    "results/census-pilot-v1/report.json": "62cbef510f77000d7a17e8195aab5c9f230ea81f9deb3d081c16708661406566",
+    "results/confirmation/report.json": "74a4ee49ca6e6c7f172ba661fdbc1c2b27e1e75d43106829401ee3c5cecd58df",
+    "results/final-audit-v1/diagnostic/criteo_utilization.json": "39b3632eb4279c2e44b5f70b8fdd97b8f0fe49119c7957d26520eafd0abcaf9b",
+    "results/mechanism-v1/report.json": "091a5aed6b6f7a57e67e0b969d59afb99bcc4174eba240d9f809ee2bb5c0c9bc",
+    "results/night-replication-v1/report.json": "fd8239b2c013ba34cdd39264e9cf93f2d0f7cdc70a1d2b7410d80c1b68da4d40",
+    "results/report.json": "b18025b94261a79a045827624eda9bd50ef52a86498f471dd1321701ddad22b1",
+    "results/saturation-v1/report.json": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95",
+    "results/saturation-v1/workers/blind-saturation-48fa1c64-avazu/saturation.jsonl": "092aad87f84e87aeb55c5ea0b14357447208fb554e74bc360269067d90373f4f",
+    "results/saturation-v1/workers/blind-saturation-48fa1c64-criteo/saturation.jsonl": "a528ef68d74bf5858db535cc7f2a1e64775b5423476b1ad440707d1fb3493b53",
+    "results/saturation-v1/workers/blind-saturation-48fa1c64-ieee/saturation.jsonl": "e761d0a3c6442f0ceb696925541268d17619fba0da5b17c799dc4873fc10d465",
+    "results/saturation-v1/workers/blind-saturation-48fa1c64-td/saturation.jsonl": "d6d9cc06c1505fe3d15ee38d574317929a892b4a322bf3c85def95c896fac28f",
+    "results/synthetic-transfer-v1/report.json": "da2f057e62a668f5e84891921e3274d976cbc401c50713d9c15fc03ae9469069",
+    "results/td-submission-v1/submission.csv": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad",
+    "results/td-submission-v1/submission_baseline.csv": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad",
+    "results/td-submission-v1/submission_report.json": "0e6af54429ff59da4eaffcf52836636f3c43b151965680394332b079f730a97b",
+    "results/transfer-submission-v1/avazu/submission_baseline.csv": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9",
+    "results/transfer-submission-v1/avazu/submission_report.json": "8801b3e281736f2ec73e1ea72598596574ee5416b1004c1ae93ac9e29c2a5287",
+    "results/transfer-submission-v1/avazu/submission_selected.csv": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9",
+    "results/transfer-submission-v1/criteo/submission_baseline.csv": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446",
+    "results/transfer-submission-v1/criteo/submission_report.json": "07ef40541e9ef3a7769d5b499d8112aa61551fbf489b30ebd218650dbf150e25",
+    "results/transfer-submission-v1/criteo/submission_selected.csv": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446",
+    "results/transfer-submission-v1/ieee/submission_baseline.csv": "76be1ce7a5277e7db147b804d1b67a6c4df24167c73dc335bdf8156f55167911",
+    "results/transfer-submission-v1/ieee/submission_report.json": "0c63221d23f1679d2815abdaf4585def9b0ad1be80aac5da11eb30af44f708ae",
+    "results/transfer-submission-v1/ieee/submission_selected.csv": "0f13c7184be8cc5a58a8f1399b2062013f0fcdaab357426b20d97082fd86fd7f"
+  },
+  "status": "review_required"
+}

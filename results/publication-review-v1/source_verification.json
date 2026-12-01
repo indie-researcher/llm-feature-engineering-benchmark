@@ -1,0 +1,224 @@
+[
+  {
+    "actual_sha256": "36c3eaa1ecc05d62bdd8e726b9271c0059b5bbc0e12fc654e39972d914eaf5fa",
+    "expected_sha256": "36c3eaa1ecc05d62bdd8e726b9271c0059b5bbc0e12fc654e39972d914eaf5fa",
+    "path": "benchmarks/census-mapping-v2/protocol.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "11597f6fa5133488ea8bceba4a569fafa45acd4db9c7e02c06fbcb25fbdbc2ec",
+    "expected_sha256": "11597f6fa5133488ea8bceba4a569fafa45acd4db9c7e02c06fbcb25fbdbc2ec",
+    "path": "benchmarks/census-pilot-v1/protocol.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "c16af60ad0623a9a9c8ce5850c1913ecad31cddc2b786c5e79c644f87a0667c8",
+    "expected_sha256": "c16af60ad0623a9a9c8ce5850c1913ecad31cddc2b786c5e79c644f87a0667c8",
+    "path": "benchmarks/mechanism-v1/integrity.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "f2bf4c3f817c9fc0d23d19728a41ce2c0ff2ec291c32721ce2aaeb0bd6141585",
+    "expected_sha256": "f2bf4c3f817c9fc0d23d19728a41ce2c0ff2ec291c32721ce2aaeb0bd6141585",
+    "path": "benchmarks/mechanism-v1/plan.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "69e11feb0477cdec7d6be250203669c3262f947b2271d3d6e3dcd16aa80b9606",
+    "expected_sha256": "69e11feb0477cdec7d6be250203669c3262f947b2271d3d6e3dcd16aa80b9606",
+    "path": "benchmarks/night-replication-v1/integrity.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "13c842476444018dd74965927ea64473c4a80fd664ef651e0805a41e6bf5fb8f",
+    "expected_sha256": "13c842476444018dd74965927ea64473c4a80fd664ef651e0805a41e6bf5fb8f",
+    "path": "benchmarks/night-replication-v1/plan.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "39269c058a40a1605090c7d05476aacedbf39e5bbbb22b117bebc82cd71109e4",
+    "expected_sha256": "39269c058a40a1605090c7d05476aacedbf39e5bbbb22b117bebc82cd71109e4",
+    "path": "benchmarks/saturation-v1/integrity.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+    "expected_sha256": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+    "path": "benchmarks/saturation-v1/plan.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "06310f4f939f94b35e8788c7c4d306c6c8efc9d0c9a2d55e4cfdc4e2847c8da2",
+    "expected_sha256": "06310f4f939f94b35e8788c7c4d306c6c8efc9d0c9a2d55e4cfdc4e2847c8da2",
+    "path": "benchmarks/td-submission-v1/integrity.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "7e3eebde237b79a56319f983699aaacf95108202ad7f22bb0c7a599ce3696997",
+    "expected_sha256": "7e3eebde237b79a56319f983699aaacf95108202ad7f22bb0c7a599ce3696997",
+    "path": "benchmarks/td-submission-v1/plan.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "1efa21087463d45fcdb8ba70d3a3a5783edf6728312d558b866849b0f78b73fc",
+    "expected_sha256": "1efa21087463d45fcdb8ba70d3a3a5783edf6728312d558b866849b0f78b73fc",
+    "path": "benchmarks/transfer-submission-v1/integrity.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+    "expected_sha256": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+    "path": "benchmarks/transfer-submission-v1/plan.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "0d00b6c59927927db02b4cdeccf78fa848d50c4d3a79a0a60827514530f5aa3e",
+    "expected_sha256": "0d00b6c59927927db02b4cdeccf78fa848d50c4d3a79a0a60827514530f5aa3e",
+    "path": "results/census-mapping-v2/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "62cbef510f77000d7a17e8195aab5c9f230ea81f9deb3d081c16708661406566",
+    "expected_sha256": "62cbef510f77000d7a17e8195aab5c9f230ea81f9deb3d081c16708661406566",
+    "path": "results/census-pilot-v1/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "74a4ee49ca6e6c7f172ba661fdbc1c2b27e1e75d43106829401ee3c5cecd58df",
+    "expected_sha256": "74a4ee49ca6e6c7f172ba661fdbc1c2b27e1e75d43106829401ee3c5cecd58df",
+    "path": "results/confirmation/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "39b3632eb4279c2e44b5f70b8fdd97b8f0fe49119c7957d26520eafd0abcaf9b",
+    "expected_sha256": "39b3632eb4279c2e44b5f70b8fdd97b8f0fe49119c7957d26520eafd0abcaf9b",
+    "path": "results/final-audit-v1/diagnostic/criteo_utilization.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "091a5aed6b6f7a57e67e0b969d59afb99bcc4174eba240d9f809ee2bb5c0c9bc",
+    "expected_sha256": "091a5aed6b6f7a57e67e0b969d59afb99bcc4174eba240d9f809ee2bb5c0c9bc",
+    "path": "results/mechanism-v1/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "fd8239b2c013ba34cdd39264e9cf93f2d0f7cdc70a1d2b7410d80c1b68da4d40",
+    "expected_sha256": "fd8239b2c013ba34cdd39264e9cf93f2d0f7cdc70a1d2b7410d80c1b68da4d40",
+    "path": "results/night-replication-v1/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "b18025b94261a79a045827624eda9bd50ef52a86498f471dd1321701ddad22b1",
+    "expected_sha256": "b18025b94261a79a045827624eda9bd50ef52a86498f471dd1321701ddad22b1",
+    "path": "results/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95",
+    "expected_sha256": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95",
+    "path": "results/saturation-v1/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "092aad87f84e87aeb55c5ea0b14357447208fb554e74bc360269067d90373f4f",
+    "expected_sha256": "092aad87f84e87aeb55c5ea0b14357447208fb554e74bc360269067d90373f4f",
+    "path": "results/saturation-v1/workers/blind-saturation-48fa1c64-avazu/saturation.jsonl",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "a528ef68d74bf5858db535cc7f2a1e64775b5423476b1ad440707d1fb3493b53",
+    "expected_sha256": "a528ef68d74bf5858db535cc7f2a1e64775b5423476b1ad440707d1fb3493b53",
+    "path": "results/saturation-v1/workers/blind-saturation-48fa1c64-criteo/saturation.jsonl",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "e761d0a3c6442f0ceb696925541268d17619fba0da5b17c799dc4873fc10d465",
+    "expected_sha256": "e761d0a3c6442f0ceb696925541268d17619fba0da5b17c799dc4873fc10d465",
+    "path": "results/saturation-v1/workers/blind-saturation-48fa1c64-ieee/saturation.jsonl",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "d6d9cc06c1505fe3d15ee38d574317929a892b4a322bf3c85def95c896fac28f",
+    "expected_sha256": "d6d9cc06c1505fe3d15ee38d574317929a892b4a322bf3c85def95c896fac28f",
+    "path": "results/saturation-v1/workers/blind-saturation-48fa1c64-td/saturation.jsonl",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "da2f057e62a668f5e84891921e3274d976cbc401c50713d9c15fc03ae9469069",
+    "expected_sha256": "da2f057e62a668f5e84891921e3274d976cbc401c50713d9c15fc03ae9469069",
+    "path": "results/synthetic-transfer-v1/report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad",
+    "expected_sha256": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad",
+    "path": "results/td-submission-v1/submission.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad",
+    "expected_sha256": "1bf8d729c297be15c30cf926a66810175fa19df04539a2765798e4a548b557ad",
+    "path": "results/td-submission-v1/submission_baseline.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "0e6af54429ff59da4eaffcf52836636f3c43b151965680394332b079f730a97b",
+    "expected_sha256": "0e6af54429ff59da4eaffcf52836636f3c43b151965680394332b079f730a97b",
+    "path": "results/td-submission-v1/submission_report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9",
+    "expected_sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9",
+    "path": "results/transfer-submission-v1/avazu/submission_baseline.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "8801b3e281736f2ec73e1ea72598596574ee5416b1004c1ae93ac9e29c2a5287",
+    "expected_sha256": "8801b3e281736f2ec73e1ea72598596574ee5416b1004c1ae93ac9e29c2a5287",
+    "path": "results/transfer-submission-v1/avazu/submission_report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9",
+    "expected_sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9",
+    "path": "results/transfer-submission-v1/avazu/submission_selected.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446",
+    "expected_sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446",
+    "path": "results/transfer-submission-v1/criteo/submission_baseline.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "07ef40541e9ef3a7769d5b499d8112aa61551fbf489b30ebd218650dbf150e25",
+    "expected_sha256": "07ef40541e9ef3a7769d5b499d8112aa61551fbf489b30ebd218650dbf150e25",
+    "path": "results/transfer-submission-v1/criteo/submission_report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446",
+    "expected_sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446",
+    "path": "results/transfer-submission-v1/criteo/submission_selected.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "76be1ce7a5277e7db147b804d1b67a6c4df24167c73dc335bdf8156f55167911",
+    "expected_sha256": "76be1ce7a5277e7db147b804d1b67a6c4df24167c73dc335bdf8156f55167911",
+    "path": "results/transfer-submission-v1/ieee/submission_baseline.csv",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "0c63221d23f1679d2815abdaf4585def9b0ad1be80aac5da11eb30af44f708ae",
+    "expected_sha256": "0c63221d23f1679d2815abdaf4585def9b0ad1be80aac5da11eb30af44f708ae",
+    "path": "results/transfer-submission-v1/ieee/submission_report.json",
+    "status": "MATCH"
+  },
+  {
+    "actual_sha256": "0f13c7184be8cc5a58a8f1399b2062013f0fcdaab357426b20d97082fd86fd7f",
+    "expected_sha256": "0f13c7184be8cc5a58a8f1399b2062013f0fcdaab357426b20d97082fd86fd7f",
+    "path": "results/transfer-submission-v1/ieee/submission_selected.csv",
+    "status": "MATCH"
+  }
+]

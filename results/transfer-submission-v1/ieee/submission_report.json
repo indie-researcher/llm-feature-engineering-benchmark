@@ -1,0 +1,1024 @@
+{
+  "baseline_engineered": {
+    "000234fba00f11952ae2": {
+      "keys": [
+        "DeviceType"
+      ],
+      "op": "count"
+    },
+    "00bb5417292b562a9c4c": {
+      "keys": [
+        "ProductCD",
+        "card1"
+      ],
+      "op": "rate"
+    },
+    "01c63ae0bf9d02377191": {
+      "keys": [
+        "card1"
+      ],
+      "op": "count"
+    },
+    "0d72de1437830a56dbfb": {
+      "keys": [
+        "card3"
+      ],
+      "op": "count"
+    },
+    "0e848777aaa877564f28": {
+      "keys": [
+        "P_emaildomain"
+      ],
+      "op": "rate"
+    },
+    "17bf96a784f60dc00059": {
+      "keys": [
+        "ProductCD",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "19957d5845e8e635eb73": {
+      "keys": [
+        "P_emaildomain",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "1aadd9599196fe10d257": {
+      "keys": [
+        "addr1"
+      ],
+      "op": "rate"
+    },
+    "21146b730df0a3336741": {
+      "keys": [
+        "card5"
+      ],
+      "op": "count"
+    },
+    "2be15ae6fa45f1a193d1": {
+      "keys": [
+        "ProductCD",
+        "addr1"
+      ],
+      "op": "count"
+    },
+    "335c635b4ef6150b9505": {
+      "keys": [
+        "card5"
+      ],
+      "op": "rate"
+    },
+    "385b4769125cc1a73e06": {
+      "keys": [
+        "card1",
+        "card2"
+      ],
+      "op": "count"
+    },
+    "38d5716760fe0aa900c8": {
+      "keys": [
+        "addr1",
+        "card1"
+      ],
+      "op": "rate"
+    },
+    "5bf90499b4efe3f77139": {
+      "keys": [
+        "addr2"
+      ],
+      "op": "rate"
+    },
+    "68e978961d4223ffc88c": {
+      "keys": [
+        "DeviceInfo"
+      ],
+      "op": "rate"
+    },
+    "68f7a68cd22d86a764b1": {
+      "keys": [
+        "card1"
+      ],
+      "op": "rate"
+    },
+    "75f38316c48dfbad57c3": {
+      "keys": [
+        "ProductCD",
+        "addr1"
+      ],
+      "op": "rate"
+    },
+    "7674aaa2440b45968898": {
+      "keys": [
+        "ProductCD"
+      ],
+      "op": "rate"
+    },
+    "7848b182116578a5ab57": {
+      "keys": [
+        "addr1"
+      ],
+      "op": "count"
+    },
+    "8bb13892b0cf87cbf121": {
+      "keys": [
+        "card6"
+      ],
+      "op": "rate"
+    },
+    "8de978001766b7198b6a": {
+      "keys": [
+        "card4"
+      ],
+      "op": "count"
+    },
+    "9406fe29b2e840bb889c": {
+      "keys": [
+        "card3"
+      ],
+      "op": "rate"
+    },
+    "9791b61ba992d87536cc": {
+      "keys": [
+        "P_emaildomain",
+        "card1"
+      ],
+      "op": "rate"
+    },
+    "9be6a9816c024b63504e": {
+      "keys": [
+        "P_emaildomain"
+      ],
+      "op": "count"
+    },
+    "9c484502e044b68fb643": {
+      "keys": [
+        "card2"
+      ],
+      "op": "count"
+    },
+    "a01e9234f07ddbd9175a": {
+      "keys": [
+        "addr1",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "b2d585eb2af46ecc6408": {
+      "keys": [
+        "card1"
+      ],
+      "op": "nunique",
+      "target": "ProductCD"
+    },
+    "bd9f4501280b5e99bca0": {
+      "keys": [
+        "ProductCD"
+      ],
+      "op": "count"
+    },
+    "c1c8c78c17ef5d2e5922": {
+      "keys": [
+        "card2"
+      ],
+      "op": "rate"
+    },
+    "dbe99015eb2e9b3c00ab": {
+      "keys": [
+        "addr2"
+      ],
+      "op": "count"
+    },
+    "e10dbee7ddf62e8148cf": {
+      "keys": [
+        "card6"
+      ],
+      "op": "count"
+    },
+    "e1c410f0d5797a5147cd": {
+      "keys": [
+        "DeviceType"
+      ],
+      "op": "rate"
+    },
+    "e545765d24a1db181f2c": {
+      "keys": [
+        "R_emaildomain"
+      ],
+      "op": "rate"
+    },
+    "fa0d7939d6c34efd4eb0": {
+      "keys": [
+        "card1",
+        "card2"
+      ],
+      "op": "rate"
+    },
+    "fb02ae9c952036506c97": {
+      "keys": [
+        "DeviceInfo"
+      ],
+      "op": "count"
+    },
+    "fb8bbdd696dabf9e7708": {
+      "keys": [
+        "card4"
+      ],
+      "op": "rate"
+    },
+    "ff0872a1fdfaddd02ac5": {
+      "keys": [
+        "R_emaildomain"
+      ],
+      "op": "count"
+    }
+  },
+  "candidate_specs": {
+    "304c9f172d96fd5a4242": {
+      "keys": [
+        "DeviceInfo",
+        "ProductCD"
+      ],
+      "op": "count"
+    },
+    "4194dcc5035e7a8803e2": {
+      "keys": [
+        "DeviceType",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "61f4ab0a307f6317b0fc": {
+      "keys": [
+        "DeviceInfo",
+        "DeviceType",
+        "addr1",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "6c2a020539b4c8640c23": {
+      "keys": [
+        "DeviceType",
+        "ProductCD"
+      ],
+      "op": "count"
+    },
+    "6c7f6bd944160ca62b9b": {
+      "keys": [
+        "ProductCD",
+        "card1"
+      ],
+      "op": "nunique",
+      "target": "DeviceInfo"
+    },
+    "7370d495e923133ab046": {
+      "keys": [
+        "ProductCD"
+      ],
+      "op": "nunique",
+      "target": "DeviceInfo"
+    },
+    "851d18a23dfb82d968f4": {
+      "keys": [
+        "DeviceInfo",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "b0298bf1d473c72437ae": {
+      "keys": [
+        "DeviceInfo",
+        "DeviceType"
+      ],
+      "op": "count"
+    },
+    "cfadefb80c4166d61e97": {
+      "keys": [
+        "DeviceInfo",
+        "addr1",
+        "card1"
+      ],
+      "op": "count"
+    },
+    "d83f2e6c560a0841b8dc": {
+      "keys": [
+        "DeviceType",
+        "ProductCD",
+        "card1"
+      ],
+      "op": "nunique",
+      "target": "addr1"
+    },
+    "efa5b6e9b957009ad4c5": {
+      "keys": [
+        "DeviceType",
+        "ProductCD",
+        "addr1",
+        "card1"
+      ],
+      "op": "count"
+    }
+  },
+  "cats": [
+    "ProductCD",
+    "card1",
+    "card2",
+    "card3",
+    "card4",
+    "card5",
+    "card6",
+    "addr1",
+    "addr2",
+    "P_emaildomain",
+    "R_emaildomain",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "id_12",
+    "id_15",
+    "id_16",
+    "id_23",
+    "id_27",
+    "id_28",
+    "id_29",
+    "id_30",
+    "id_31",
+    "id_33",
+    "id_34",
+    "id_35",
+    "id_36",
+    "id_37",
+    "id_38",
+    "DeviceType",
+    "DeviceInfo",
+    "hour_of_day",
+    "weekday"
+  ],
+  "files": {
+    "baseline": {
+      "header": [
+        "TransactionID",
+        "isFraud"
+      ],
+      "name": "submission_baseline.csv",
+      "rows": 506691,
+      "sha256": "76be1ce7a5277e7db147b804d1b67a6c4df24167c73dc335bdf8156f55167911"
+    },
+    "selected": {
+      "header": [
+        "TransactionID",
+        "isFraud"
+      ],
+      "name": "submission_selected.csv",
+      "rows": 506691,
+      "sha256": "0f13c7184be8cc5a58a8f1399b2062013f0fcdaab357426b20d97082fd86fd7f"
+    }
+  },
+  "fold_n": [
+    155720,
+    330183,
+    54101,
+    50536
+  ],
+  "fold_ranges": [
+    [
+      86400,
+      3231294
+    ],
+    [
+      3231646,
+      12666174
+    ],
+    [
+      12666219,
+      14238653
+    ],
+    [
+      14238660,
+      15811131
+    ]
+  ],
+  "groups": {
+    "consensus": [
+      "304c9f172d96fd5a4242",
+      "4194dcc5035e7a8803e2",
+      "61f4ab0a307f6317b0fc",
+      "6c2a020539b4c8640c23",
+      "7370d495e923133ab046",
+      "efa5b6e9b957009ad4c5"
+    ],
+    "heuristic": [
+      "4194dcc5035e7a8803e2",
+      "61f4ab0a307f6317b0fc",
+      "6c2a020539b4c8640c23",
+      "d83f2e6c560a0841b8dc",
+      "efa5b6e9b957009ad4c5"
+    ],
+    "llm": [
+      "304c9f172d96fd5a4242",
+      "6c7f6bd944160ca62b9b",
+      "7370d495e923133ab046",
+      "851d18a23dfb82d968f4",
+      "b0298bf1d473c72437ae",
+      "efa5b6e9b957009ad4c5"
+    ],
+    "random": [
+      "4194dcc5035e7a8803e2",
+      "61f4ab0a307f6317b0fc",
+      "6c2a020539b4c8640c23",
+      "7370d495e923133ab046",
+      "cfadefb80c4166d61e97",
+      "efa5b6e9b957009ad4c5"
+    ],
+    "union": [
+      "304c9f172d96fd5a4242",
+      "4194dcc5035e7a8803e2",
+      "61f4ab0a307f6317b0fc",
+      "6c2a020539b4c8640c23",
+      "6c7f6bd944160ca62b9b",
+      "7370d495e923133ab046",
+      "851d18a23dfb82d968f4",
+      "b0298bf1d473c72437ae",
+      "cfadefb80c4166d61e97",
+      "d83f2e6c560a0841b8dc",
+      "efa5b6e9b957009ad4c5"
+    ]
+  },
+  "job": "ieee",
+  "notes": [
+    "Exploratory engineering; no new confirmatory scientific evidence. Same frozen dataset-specific L3 selection votes, translated into fixed earlier-history count/nunique features (not original streaming semantics).",
+    "Conventional baseline includes raw fields, historical count and smoothed label rates; reference labels come only from earliest disjoint time block. Reference not used as model training rows.",
+    "Large datasets uniformly sampled for training; full official test predictions where verified. Holdout is evaluated after selection; no claim of leaderboard competitiveness until scored.",
+    "Criteo uses original row ordinal and checksum-verified test.txt; if absent/mismatched, validation only."
+  ],
+  "plan_hash": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+  "raw": [
+    "TransactionAmt",
+    "ProductCD",
+    "card1",
+    "card2",
+    "card3",
+    "card4",
+    "card5",
+    "card6",
+    "addr1",
+    "addr2",
+    "dist1",
+    "dist2",
+    "P_emaildomain",
+    "R_emaildomain",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "V29",
+    "V30",
+    "V31",
+    "V32",
+    "V33",
+    "V34",
+    "V35",
+    "V36",
+    "V37",
+    "V38",
+    "V39",
+    "V40",
+    "V41",
+    "V42",
+    "V43",
+    "V44",
+    "V45",
+    "V46",
+    "V47",
+    "V48",
+    "V49",
+    "V50",
+    "V51",
+    "V52",
+    "V53",
+    "V54",
+    "V55",
+    "V56",
+    "V57",
+    "V58",
+    "V59",
+    "V60",
+    "V61",
+    "V62",
+    "V63",
+    "V64",
+    "V65",
+    "V66",
+    "V67",
+    "V68",
+    "V69",
+    "V70",
+    "V71",
+    "V72",
+    "V73",
+    "V74",
+    "V75",
+    "V76",
+    "V77",
+    "V78",
+    "V79",
+    "V80",
+    "V81",
+    "V82",
+    "V83",
+    "V84",
+    "V85",
+    "V86",
+    "V87",
+    "V88",
+    "V89",
+    "V90",
+    "V91",
+    "V92",
+    "V93",
+    "V94",
+    "V95",
+    "V96",
+    "V97",
+    "V98",
+    "V99",
+    "V100",
+    "V101",
+    "V102",
+    "V103",
+    "V104",
+    "V105",
+    "V106",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V114",
+    "V115",
+    "V116",
+    "V117",
+    "V118",
+    "V119",
+    "V120",
+    "V121",
+    "V122",
+    "V123",
+    "V124",
+    "V125",
+    "V126",
+    "V127",
+    "V128",
+    "V129",
+    "V130",
+    "V131",
+    "V132",
+    "V133",
+    "V134",
+    "V135",
+    "V136",
+    "V137",
+    "V138",
+    "V139",
+    "V140",
+    "V141",
+    "V142",
+    "V143",
+    "V144",
+    "V145",
+    "V146",
+    "V147",
+    "V148",
+    "V149",
+    "V150",
+    "V151",
+    "V152",
+    "V153",
+    "V154",
+    "V155",
+    "V156",
+    "V157",
+    "V158",
+    "V159",
+    "V160",
+    "V161",
+    "V162",
+    "V163",
+    "V164",
+    "V165",
+    "V166",
+    "V167",
+    "V168",
+    "V169",
+    "V170",
+    "V171",
+    "V172",
+    "V173",
+    "V174",
+    "V175",
+    "V176",
+    "V177",
+    "V178",
+    "V179",
+    "V180",
+    "V181",
+    "V182",
+    "V183",
+    "V184",
+    "V185",
+    "V186",
+    "V187",
+    "V188",
+    "V189",
+    "V190",
+    "V191",
+    "V192",
+    "V193",
+    "V194",
+    "V195",
+    "V196",
+    "V197",
+    "V198",
+    "V199",
+    "V200",
+    "V201",
+    "V202",
+    "V203",
+    "V204",
+    "V205",
+    "V206",
+    "V207",
+    "V208",
+    "V209",
+    "V210",
+    "V211",
+    "V212",
+    "V213",
+    "V214",
+    "V215",
+    "V216",
+    "V217",
+    "V218",
+    "V219",
+    "V220",
+    "V221",
+    "V222",
+    "V223",
+    "V224",
+    "V225",
+    "V226",
+    "V227",
+    "V228",
+    "V229",
+    "V230",
+    "V231",
+    "V232",
+    "V233",
+    "V234",
+    "V235",
+    "V236",
+    "V237",
+    "V238",
+    "V239",
+    "V240",
+    "V241",
+    "V242",
+    "V243",
+    "V244",
+    "V245",
+    "V246",
+    "V247",
+    "V248",
+    "V249",
+    "V250",
+    "V251",
+    "V252",
+    "V253",
+    "V254",
+    "V255",
+    "V256",
+    "V257",
+    "V258",
+    "V259",
+    "V260",
+    "V261",
+    "V262",
+    "V263",
+    "V264",
+    "V265",
+    "V266",
+    "V267",
+    "V268",
+    "V269",
+    "V270",
+    "V271",
+    "V272",
+    "V273",
+    "V274",
+    "V275",
+    "V276",
+    "V277",
+    "V278",
+    "V279",
+    "V280",
+    "V281",
+    "V282",
+    "V283",
+    "V284",
+    "V285",
+    "V286",
+    "V287",
+    "V288",
+    "V289",
+    "V290",
+    "V291",
+    "V292",
+    "V293",
+    "V294",
+    "V295",
+    "V296",
+    "V297",
+    "V298",
+    "V299",
+    "V300",
+    "V301",
+    "V302",
+    "V303",
+    "V304",
+    "V305",
+    "V306",
+    "V307",
+    "V308",
+    "V309",
+    "V310",
+    "V311",
+    "V312",
+    "V313",
+    "V314",
+    "V315",
+    "V316",
+    "V317",
+    "V318",
+    "V319",
+    "V320",
+    "V321",
+    "V322",
+    "V323",
+    "V324",
+    "V325",
+    "V326",
+    "V327",
+    "V328",
+    "V329",
+    "V330",
+    "V331",
+    "V332",
+    "V333",
+    "V334",
+    "V335",
+    "V336",
+    "V337",
+    "V338",
+    "V339",
+    "id_01",
+    "id_02",
+    "id_03",
+    "id_04",
+    "id_05",
+    "id_06",
+    "id_07",
+    "id_08",
+    "id_09",
+    "id_10",
+    "id_11",
+    "id_12",
+    "id_13",
+    "id_14",
+    "id_15",
+    "id_16",
+    "id_17",
+    "id_18",
+    "id_19",
+    "id_20",
+    "id_21",
+    "id_22",
+    "id_23",
+    "id_24",
+    "id_25",
+    "id_26",
+    "id_27",
+    "id_28",
+    "id_29",
+    "id_30",
+    "id_31",
+    "id_32",
+    "id_33",
+    "id_34",
+    "id_35",
+    "id_36",
+    "id_37",
+    "id_38",
+    "DeviceType",
+    "DeviceInfo",
+    "hour_of_day",
+    "weekday",
+    "amount_log",
+    "amount_fraction"
+  ],
+  "results": {
+    "baseline": {
+      "holdout": {
+        "auc": 0.9141491733964666,
+        "logloss": 0.0967513950042712
+      },
+      "ids": [],
+      "rounds": 316,
+      "validation": {
+        "auc": 0.9189545953364997,
+        "logloss": 0.07411174354533598
+      }
+    },
+    "best_two_union": {
+      "ids": [
+        "304c9f172d96fd5a4242",
+        "4194dcc5035e7a8803e2",
+        "61f4ab0a307f6317b0fc",
+        "6c2a020539b4c8640c23",
+        "6c7f6bd944160ca62b9b",
+        "7370d495e923133ab046",
+        "851d18a23dfb82d968f4",
+        "b0298bf1d473c72437ae",
+        "efa5b6e9b957009ad4c5"
+      ],
+      "rounds": 445,
+      "validation": {
+        "auc": 0.921225765223515,
+        "logloss": 0.07466979910382514
+      }
+    },
+    "consensus": {
+      "holdout": {
+        "auc": 0.9118340908996461,
+        "logloss": 0.10044611972178623
+      },
+      "ids": [
+        "304c9f172d96fd5a4242",
+        "4194dcc5035e7a8803e2",
+        "61f4ab0a307f6317b0fc",
+        "6c2a020539b4c8640c23",
+        "7370d495e923133ab046",
+        "efa5b6e9b957009ad4c5"
+      ],
+      "rounds": 448,
+      "validation": {
+        "auc": 0.9214627625676257,
+        "logloss": 0.07556523365529391
+      }
+    },
+    "heuristic": {
+      "ids": [
+        "4194dcc5035e7a8803e2",
+        "61f4ab0a307f6317b0fc",
+        "6c2a020539b4c8640c23",
+        "d83f2e6c560a0841b8dc",
+        "efa5b6e9b957009ad4c5"
+      ],
+      "rounds": 327,
+      "validation": {
+        "auc": 0.9186298531636031,
+        "logloss": 0.07421701182596444
+      }
+    },
+    "llm": {
+      "ids": [
+        "304c9f172d96fd5a4242",
+        "6c7f6bd944160ca62b9b",
+        "7370d495e923133ab046",
+        "851d18a23dfb82d968f4",
+        "b0298bf1d473c72437ae",
+        "efa5b6e9b957009ad4c5"
+      ],
+      "rounds": 442,
+      "validation": {
+        "auc": 0.9213200233077883,
+        "logloss": 0.07483798990042871
+      }
+    },
+    "random": {
+      "ids": [
+        "4194dcc5035e7a8803e2",
+        "61f4ab0a307f6317b0fc",
+        "6c2a020539b4c8640c23",
+        "7370d495e923133ab046",
+        "cfadefb80c4166d61e97",
+        "efa5b6e9b957009ad4c5"
+      ],
+      "rounds": 448,
+      "validation": {
+        "auc": 0.9201629308121496,
+        "logloss": 0.0749551703279831
+      }
+    },
+    "union": {
+      "ids": [
+        "304c9f172d96fd5a4242",
+        "4194dcc5035e7a8803e2",
+        "61f4ab0a307f6317b0fc",
+        "6c2a020539b4c8640c23",
+        "6c7f6bd944160ca62b9b",
+        "7370d495e923133ab046",
+        "851d18a23dfb82d968f4",
+        "b0298bf1d473c72437ae",
+        "cfadefb80c4166d61e97",
+        "d83f2e6c560a0841b8dc",
+        "efa5b6e9b957009ad4c5"
+      ],
+      "rounds": 254,
+      "validation": {
+        "auc": 0.9174015981733795,
+        "logloss": 0.07517261085594226
+      }
+    }
+  },
+  "selected": "consensus",
+  "selection_sealed": true,
+  "source": {
+    "test_path": "/kaggle/input/competitions/ieee-fraud-detection/test_transaction.csv",
+    "test_verified": true,
+    "train_path": "/kaggle/input/competitions/ieee-fraud-detection/train_transaction.csv"
+  },
+  "source_rows": 590540,
+  "status": "complete"
+}

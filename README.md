@@ -138,6 +138,8 @@ This is an empirical stress test, not a claim of universal LLM failure, statisti
 
 ## Reproduce
 
+[Repository map](docs/REPOSITORY_MAP.md) explains the file layout and local-only artifacts.
+
 The frozen proposal pools, protocols, reports and journals are the basis for downstream replay. Obtain competition data through authorized sources; original hosted model outputs may not be reproducible bit-for-bit.
 
 ```bash

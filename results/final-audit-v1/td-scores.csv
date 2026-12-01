@@ -1,0 +1,24 @@
+ref,fileName,date,description,status,publicScore,privateScore
+59217367,submission_baseline.csv,2026-12-01 17:50:57.717000,Conventional TalkingData LightGBM baseline 7e3eebde23,SubmissionStatus.COMPLETE,0.97703,0.97884
+58481915,submission.csv,2026-11-17 20:59:52.323000,,SubmissionStatus.COMPLETE,0.86656,0.87336
+58389122,submission.csv,2026-11-15 14:49:40.963000,,SubmissionStatus.COMPLETE,0.97928,0.97985
+58200379,submission.csv,2026-11-10 12:15:05.403000,,SubmissionStatus.COMPLETE,0.97921,0.98006
+57450201,outputs/submission.csv,2026-10-20 18:57:00.733000,,SubmissionStatus.COMPLETE,0.95834,0.97240
+57441591,outputs/submission.csv,2026-10-20 14:20:37.890000,,SubmissionStatus.COMPLETE,0.95840,0.97242
+57434071,outputs/submission.csv,2026-10-20 10:42:57.363000,,SubmissionStatus.COMPLETE,0.92660,0.95327
+57411841,submission_python_refactored.csv,2026-10-19 23:00:45.653000,,SubmissionStatus.COMPLETE,0.94192,0.93698
+57410690,submission_python_refactored.csv,2026-10-19 22:06:41.803000,Refactored Python LGBM - Time Split & 5% Truncation,SubmissionStatus.COMPLETE,0.94192,0.93698
+57408257,submission_python_refactored.csv,2026-10-19 20:15:07.350000,Refactored Python LGBM Run - MaxBin 512,SubmissionStatus.COMPLETE,0.94052,0.93635
+7402571,final5.csv,2018-05-07 23:05:06.370000,"From ""stacking 1/2"" Script",SubmissionStatus.COMPLETE,0.89862,0.91808
+7402481,final4.csv,2018-05-07 22:52:44.880000,"From ""stacking 1/2"" Script",SubmissionStatus.COMPLETE,0.98099,0.98158
+7402330,final3.csv,2018-05-07 22:34:20.810000,"From ""stacking 1/2"" Script",SubmissionStatus.COMPLETE,0.98114,0.98195
+7401669,final2.csv,2018-05-07 21:18:40.727000,"From ""stacking 1/2"" Script",SubmissionStatus.COMPLETE,0.98122,0.98206
+7401513,final1.csv,2018-05-07 21:00:12.740000,"From ""stacking 1/2"" Script",SubmissionStatus.COMPLETE,0.98122,0.98206
+7226616,sub_stacked.csv,2018-04-17 23:19:12.723000,"From ""Simple Linear Stacking with Ranks, LB 0.9760"" Script",SubmissionStatus.COMPLETE,0.97787,0.97944
+7221746,out_stkd_ctf_08,2018-04-17 10:39:20.983000,,SubmissionStatus.COMPLETE,0.97766,0.97914
+7221365,out_stkd_ctf_01,2018-04-17 09:38:17.530000,,SubmissionStatus.COMPLETE,0.97787,0.97944
+7221181,lgb2_0.08_5_1800.csv,2018-04-17 09:12:45.350000,"From ""R lgbm Single Model 40M rows  (LB 0.9736)"" Script",SubmissionStatus.COMPLETE,0.97339,0.97422
+7220429,lgb2_0.08.csv,2018-04-17 07:29:03.330000,"From ""R lgbm Single Model 40M rows  (LB 0.9736)"" Script",SubmissionStatus.COMPLETE,0.97367,0.97442
+7213968,lgb2_0.08_fm_1_999.csv,2018-04-16 15:38:20.070000,,SubmissionStatus.ERROR,,
+7212027,lgb2_0.08.csv,2018-04-16 11:10:07.497000,"From ""R lgbm Single Model 40M rows  (LB 0.9736)"" Script",SubmissionStatus.COMPLETE,0.97369,0.97446
+7196073,lgb1_0.12.csv,2018-04-14 08:48:14.783000,"From ""R lgbm Single Model 40M rows  (LB 0.9736)"" Script",SubmissionStatus.COMPLETE,0.97337,0.97435

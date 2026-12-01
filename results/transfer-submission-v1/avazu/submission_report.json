@@ -1,0 +1,753 @@
+{
+  "baseline_engineered": {
+    "01b11d5844cc4a7eb19d": {
+      "keys": [
+        "site_category"
+      ],
+      "op": "rate"
+    },
+    "0a9e9a3a2cc9c2dc5029": {
+      "keys": [
+        "app_domain"
+      ],
+      "op": "count"
+    },
+    "0c632ba965d88ad393fc": {
+      "keys": [
+        "app_domain",
+        "app_id"
+      ],
+      "op": "count"
+    },
+    "0edfa65172b6e50d565a": {
+      "keys": [
+        "banner_pos"
+      ],
+      "op": "count"
+    },
+    "1598f75d6dfa193961c5": {
+      "keys": [
+        "device_conn_type"
+      ],
+      "op": "rate"
+    },
+    "20180519752f4c917eb6": {
+      "keys": [
+        "C14"
+      ],
+      "op": "count"
+    },
+    "203e0f72507483c12827": {
+      "keys": [
+        "site_category"
+      ],
+      "op": "count"
+    },
+    "20cf35548ecc2be3b91a": {
+      "keys": [
+        "app_id",
+        "device_ip"
+      ],
+      "op": "rate"
+    },
+    "25f5c0e9783f23d3dc89": {
+      "keys": [
+        "app_id",
+        "device_ip"
+      ],
+      "op": "count"
+    },
+    "2c718b8749f7237d14be": {
+      "keys": [
+        "device_id",
+        "device_ip"
+      ],
+      "op": "rate"
+    },
+    "2d57a4c9ea562fc6417d": {
+      "keys": [
+        "app_domain"
+      ],
+      "op": "rate"
+    },
+    "326a10fe8b7261504179": {
+      "keys": [
+        "app_id"
+      ],
+      "op": "count"
+    },
+    "35ae261e97ccb230bd83": {
+      "keys": [
+        "device_ip",
+        "site_id"
+      ],
+      "op": "rate"
+    },
+    "36131af8e3bdf06fa751": {
+      "keys": [
+        "C1"
+      ],
+      "op": "count"
+    },
+    "3cfd97e649e64313e197": {
+      "keys": [
+        "site_domain",
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "443b8554591b08378175": {
+      "keys": [
+        "C18"
+      ],
+      "op": "rate"
+    },
+    "4641c28033c03746e399": {
+      "keys": [
+        "site_id"
+      ],
+      "op": "rate"
+    },
+    "51088a1a3eabf461c2dd": {
+      "keys": [
+        "site_domain"
+      ],
+      "op": "count"
+    },
+    "552b8d572f064e7028ed": {
+      "keys": [
+        "C18"
+      ],
+      "op": "count"
+    },
+    "56b62874eeb0d4b884a9": {
+      "keys": [
+        "C19"
+      ],
+      "op": "rate"
+    },
+    "5901ddf7745d63e69525": {
+      "keys": [
+        "device_ip"
+      ],
+      "op": "rate"
+    },
+    "61324c04d3f5507b49e5": {
+      "keys": [
+        "C14"
+      ],
+      "op": "rate"
+    },
+    "680013d553da2e4ce29d": {
+      "keys": [
+        "device_ip",
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "6ebf71aef122fcc64636": {
+      "keys": [
+        "C1"
+      ],
+      "op": "rate"
+    },
+    "72b20b95aadabe25b9e9": {
+      "keys": [
+        "device_ip"
+      ],
+      "op": "nunique",
+      "target": "app_id"
+    },
+    "7425337b0055ef37c754": {
+      "keys": [
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "7f6d982dbe4d4c611aed": {
+      "keys": [
+        "banner_pos"
+      ],
+      "op": "rate"
+    },
+    "805906b83652ef383d03": {
+      "keys": [
+        "app_id"
+      ],
+      "op": "rate"
+    },
+    "8ea598f112dd2347c4e6": {
+      "keys": [
+        "site_domain",
+        "site_id"
+      ],
+      "op": "rate"
+    },
+    "932e1368729826a5360e": {
+      "keys": [
+        "C14",
+        "app_id"
+      ],
+      "op": "count"
+    },
+    "993628d87d9d6e4997f0": {
+      "keys": [
+        "C14",
+        "site_id"
+      ],
+      "op": "rate"
+    },
+    "a3950dedb7fba3b6f8b1": {
+      "keys": [
+        "C21"
+      ],
+      "op": "count"
+    },
+    "a5cbef337f64fee52bf1": {
+      "keys": [
+        "C14",
+        "app_id"
+      ],
+      "op": "rate"
+    },
+    "a81b64ad358daf65c63e": {
+      "keys": [
+        "device_type"
+      ],
+      "op": "rate"
+    },
+    "aa606f9cf3b1c6e72a6b": {
+      "keys": [
+        "C20"
+      ],
+      "op": "count"
+    },
+    "aaca58ab4e7d086e24a2": {
+      "keys": [
+        "site_domain"
+      ],
+      "op": "rate"
+    },
+    "b264b9740c4e2b3fc434": {
+      "keys": [
+        "C21"
+      ],
+      "op": "rate"
+    },
+    "b8799da8b3dbab902abd": {
+      "keys": [
+        "device_conn_type"
+      ],
+      "op": "count"
+    },
+    "c1e21c2d7e5f300799f9": {
+      "keys": [
+        "device_id"
+      ],
+      "op": "rate"
+    },
+    "c3ed259293b89cf82b8a": {
+      "keys": [
+        "C17"
+      ],
+      "op": "count"
+    },
+    "c79cfd357435250cf4af": {
+      "keys": [
+        "hour_of_day"
+      ],
+      "op": "rate"
+    },
+    "c853baf46e49351d98f9": {
+      "keys": [
+        "C19"
+      ],
+      "op": "count"
+    },
+    "d08e0433592fce44decd": {
+      "keys": [
+        "device_model"
+      ],
+      "op": "count"
+    },
+    "d0a09e13077674541d02": {
+      "keys": [
+        "device_id",
+        "device_ip"
+      ],
+      "op": "count"
+    },
+    "d581bb57926ec81bd812": {
+      "keys": [
+        "C16"
+      ],
+      "op": "rate"
+    },
+    "dbba2c9174df5d2b9e55": {
+      "keys": [
+        "app_category"
+      ],
+      "op": "rate"
+    },
+    "dcc4f4e48f78b4598f39": {
+      "keys": [
+        "device_ip"
+      ],
+      "op": "count"
+    },
+    "dea8105bbb6e4fe7baa5": {
+      "keys": [
+        "C17"
+      ],
+      "op": "rate"
+    },
+    "debd5f128735351d8af3": {
+      "keys": [
+        "C20"
+      ],
+      "op": "rate"
+    },
+    "df88ce153fa10acf22de": {
+      "keys": [
+        "app_id",
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "e2aeb2a6d7fb2dda6de8": {
+      "keys": [
+        "app_domain",
+        "app_id"
+      ],
+      "op": "rate"
+    },
+    "e68f7500f9991b12d024": {
+      "keys": [
+        "app_id",
+        "site_id"
+      ],
+      "op": "rate"
+    },
+    "edc9bdd4f58b74ea9334": {
+      "keys": [
+        "C15"
+      ],
+      "op": "count"
+    },
+    "edf6fa7ba3a3728cd12c": {
+      "keys": [
+        "C15"
+      ],
+      "op": "rate"
+    },
+    "f07d5bcf067e80919f23": {
+      "keys": [
+        "device_model"
+      ],
+      "op": "rate"
+    },
+    "f349c289306189303078": {
+      "keys": [
+        "C16"
+      ],
+      "op": "count"
+    },
+    "f484b87049d55cc396c6": {
+      "keys": [
+        "app_category"
+      ],
+      "op": "count"
+    },
+    "f5c1463786c65d4e67b2": {
+      "keys": [
+        "hour_of_day"
+      ],
+      "op": "count"
+    },
+    "f607fccfc95744d4178d": {
+      "keys": [
+        "device_type"
+      ],
+      "op": "count"
+    },
+    "fc13d9a06165f78701ba": {
+      "keys": [
+        "device_id"
+      ],
+      "op": "count"
+    },
+    "fe387d06f661084f3436": {
+      "keys": [
+        "C14",
+        "site_id"
+      ],
+      "op": "count"
+    }
+  },
+  "candidate_specs": {
+    "55e23074a92ba16b2218": {
+      "keys": [
+        "app_id",
+        "device_ip"
+      ],
+      "op": "nunique",
+      "target": "site_id"
+    },
+    "5aac519177575249d851": {
+      "keys": [
+        "device_model",
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "7cfb76d14e6639f0b4c1": {
+      "keys": [
+        "device_ip"
+      ],
+      "op": "nunique",
+      "target": "site_id"
+    },
+    "8446ccb169f44f6fc72a": {
+      "keys": [
+        "app_id",
+        "device_id",
+        "device_ip",
+        "device_model"
+      ],
+      "op": "count"
+    },
+    "909d802d22477a2976b8": {
+      "keys": [
+        "device_id",
+        "device_ip",
+        "device_model"
+      ],
+      "op": "nunique",
+      "target": "app_id"
+    },
+    "a808f29867f616bdfb6b": {
+      "keys": [
+        "device_id",
+        "device_ip",
+        "device_model",
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "a937cc3fed5f2921d254": {
+      "keys": [
+        "app_id",
+        "device_ip",
+        "device_model"
+      ],
+      "op": "count"
+    },
+    "af05c5a43898ae62132d": {
+      "keys": [
+        "device_ip"
+      ],
+      "op": "nunique",
+      "target": "device_id"
+    },
+    "ba22a2d8e03e26b74830": {
+      "keys": [
+        "app_id",
+        "device_id",
+        "device_ip"
+      ],
+      "op": "nunique",
+      "target": "site_id"
+    },
+    "bca922dbab53ce35bf97": {
+      "keys": [
+        "site_id"
+      ],
+      "op": "nunique",
+      "target": "device_id"
+    },
+    "c2b2bc96d29287abd8cc": {
+      "keys": [
+        "device_ip",
+        "device_model",
+        "site_id"
+      ],
+      "op": "count"
+    },
+    "fdb80be6c99ce7ef9ec6": {
+      "keys": [
+        "app_id",
+        "device_id"
+      ],
+      "op": "count"
+    }
+  },
+  "cats": [
+    "C1",
+    "banner_pos",
+    "site_id",
+    "site_domain",
+    "site_category",
+    "app_id",
+    "app_domain",
+    "app_category",
+    "device_id",
+    "device_ip",
+    "device_model",
+    "device_type",
+    "device_conn_type",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "hour_of_day"
+  ],
+  "files": {
+    "baseline": {
+      "header": [
+        "id",
+        "click"
+      ],
+      "name": "submission_baseline.csv",
+      "rows": 4577464,
+      "sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9"
+    },
+    "selected": {
+      "header": [
+        "id",
+        "click"
+      ],
+      "name": "submission_selected.csv",
+      "rows": 4577464,
+      "sha256": "e5b0afd32b16af0a415a35cab30ac580c828c4364668c2dba8d2a68fa68fdee9"
+    }
+  },
+  "fold_n": [
+    702753,
+    1699620,
+    284767,
+    312614
+  ],
+  "fold_ranges": [
+    [
+      14102100,
+      14102223
+    ],
+    [
+      14102300,
+      14102823
+    ],
+    [
+      14102900,
+      14102923
+    ],
+    [
+      14103000,
+      14103023
+    ]
+  ],
+  "groups": {
+    "consensus": [
+      "5aac519177575249d851",
+      "8446ccb169f44f6fc72a",
+      "a808f29867f616bdfb6b",
+      "af05c5a43898ae62132d",
+      "ba22a2d8e03e26b74830",
+      "fdb80be6c99ce7ef9ec6"
+    ],
+    "heuristic": [
+      "55e23074a92ba16b2218",
+      "8446ccb169f44f6fc72a",
+      "a808f29867f616bdfb6b",
+      "af05c5a43898ae62132d",
+      "ba22a2d8e03e26b74830",
+      "fdb80be6c99ce7ef9ec6"
+    ],
+    "llm": [
+      "7cfb76d14e6639f0b4c1",
+      "8446ccb169f44f6fc72a",
+      "909d802d22477a2976b8",
+      "a937cc3fed5f2921d254",
+      "bca922dbab53ce35bf97",
+      "fdb80be6c99ce7ef9ec6"
+    ],
+    "random": [
+      "5aac519177575249d851",
+      "8446ccb169f44f6fc72a",
+      "a808f29867f616bdfb6b",
+      "a937cc3fed5f2921d254",
+      "c2b2bc96d29287abd8cc",
+      "fdb80be6c99ce7ef9ec6"
+    ],
+    "union": [
+      "55e23074a92ba16b2218",
+      "5aac519177575249d851",
+      "7cfb76d14e6639f0b4c1",
+      "8446ccb169f44f6fc72a",
+      "909d802d22477a2976b8",
+      "a808f29867f616bdfb6b",
+      "a937cc3fed5f2921d254",
+      "af05c5a43898ae62132d",
+      "ba22a2d8e03e26b74830",
+      "bca922dbab53ce35bf97",
+      "c2b2bc96d29287abd8cc",
+      "fdb80be6c99ce7ef9ec6"
+    ]
+  },
+  "job": "avazu",
+  "notes": [
+    "Exploratory engineering; no new confirmatory scientific evidence. Same frozen dataset-specific L3 selection votes, translated into fixed earlier-history count/nunique features (not original streaming semantics).",
+    "Conventional baseline includes raw fields, historical count and smoothed label rates; reference labels come only from earliest disjoint time block. Reference not used as model training rows.",
+    "Large datasets uniformly sampled for training; full official test predictions where verified. Holdout is evaluated after selection; no claim of leaderboard competitiveness until scored.",
+    "Criteo uses original row ordinal and checksum-verified test.txt; if absent/mismatched, validation only."
+  ],
+  "plan_hash": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+  "raw": [
+    "C1",
+    "banner_pos",
+    "site_id",
+    "site_domain",
+    "site_category",
+    "app_id",
+    "app_domain",
+    "app_category",
+    "device_id",
+    "device_ip",
+    "device_model",
+    "device_type",
+    "device_conn_type",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "hour_of_day",
+    "weekday"
+  ],
+  "results": {
+    "baseline": {
+      "holdout": {
+        "auc": 0.7331443541801819,
+        "logloss": 0.4044769569355774
+      },
+      "ids": [],
+      "rounds": 77,
+      "validation": {
+        "auc": 0.7413082965642867,
+        "logloss": 0.38502036434627407
+      }
+    },
+    "best_two_union": {
+      "ids": [
+        "55e23074a92ba16b2218",
+        "5aac519177575249d851",
+        "8446ccb169f44f6fc72a",
+        "a808f29867f616bdfb6b",
+        "af05c5a43898ae62132d",
+        "ba22a2d8e03e26b74830",
+        "fdb80be6c99ce7ef9ec6"
+      ],
+      "rounds": 81,
+      "validation": {
+        "auc": 0.740624279232974,
+        "logloss": 0.3852803516665972
+      }
+    },
+    "consensus": {
+      "ids": [
+        "5aac519177575249d851",
+        "8446ccb169f44f6fc72a",
+        "a808f29867f616bdfb6b",
+        "af05c5a43898ae62132d",
+        "ba22a2d8e03e26b74830",
+        "fdb80be6c99ce7ef9ec6"
+      ],
+      "rounds": 75,
+      "validation": {
+        "auc": 0.7413080959158616,
+        "logloss": 0.38500311271766097
+      }
+    },
+    "heuristic": {
+      "ids": [
+        "55e23074a92ba16b2218",
+        "8446ccb169f44f6fc72a",
+        "a808f29867f616bdfb6b",
+        "af05c5a43898ae62132d",
+        "ba22a2d8e03e26b74830",
+        "fdb80be6c99ce7ef9ec6"
+      ],
+      "rounds": 76,
+      "validation": {
+        "auc": 0.7411903781077566,
+        "logloss": 0.3850563038988587
+      }
+    },
+    "llm": {
+      "ids": [
+        "7cfb76d14e6639f0b4c1",
+        "8446ccb169f44f6fc72a",
+        "909d802d22477a2976b8",
+        "a937cc3fed5f2921d254",
+        "bca922dbab53ce35bf97",
+        "fdb80be6c99ce7ef9ec6"
+      ],
+      "rounds": 76,
+      "validation": {
+        "auc": 0.7412061364436524,
+        "logloss": 0.38505802056626404
+      }
+    },
+    "random": {
+      "ids": [
+        "5aac519177575249d851",
+        "8446ccb169f44f6fc72a",
+        "a808f29867f616bdfb6b",
+        "a937cc3fed5f2921d254",
+        "c2b2bc96d29287abd8cc",
+        "fdb80be6c99ce7ef9ec6"
+      ],
+      "rounds": 76,
+      "validation": {
+        "auc": 0.740974601192251,
+        "logloss": 0.3851394435574637
+      }
+    },
+    "union": {
+      "ids": [
+        "55e23074a92ba16b2218",
+        "5aac519177575249d851",
+        "7cfb76d14e6639f0b4c1",
+        "8446ccb169f44f6fc72a",
+        "909d802d22477a2976b8",
+        "a808f29867f616bdfb6b",
+        "a937cc3fed5f2921d254",
+        "af05c5a43898ae62132d",
+        "ba22a2d8e03e26b74830",
+        "bca922dbab53ce35bf97",
+        "c2b2bc96d29287abd8cc",
+        "fdb80be6c99ce7ef9ec6"
+      ],
+      "rounds": 73,
+      "validation": {
+        "auc": 0.7410033086190219,
+        "logloss": 0.3851431186726334
+      }
+    }
+  },
+  "selected": "baseline",
+  "selection_sealed": true,
+  "source": {
+    "test_path": "/kaggle/input/competitions/avazu-ctr-prediction/test.gz",
+    "test_verified": true,
+    "train_path": "/kaggle/input/competitions/avazu-ctr-prediction/train.gz"
+  },
+  "source_rows": 40428967,
+  "status": "complete"
+}

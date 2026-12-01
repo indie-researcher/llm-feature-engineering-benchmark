@@ -1,0 +1,718 @@
+{
+  "baseline_engineered": {
+    "06666db0c8de86322db6": {
+      "keys": [
+        "C5"
+      ],
+      "op": "count"
+    },
+    "0f2689097a570d890d10": {
+      "keys": [
+        "C2",
+        "C5"
+      ],
+      "op": "rate"
+    },
+    "10786ed8eb61728fd34a": {
+      "keys": [
+        "C4"
+      ],
+      "op": "count"
+    },
+    "10b3ca4aa84dbee879af": {
+      "keys": [
+        "C10"
+      ],
+      "op": "rate"
+    },
+    "20180519752f4c917eb6": {
+      "keys": [
+        "C14"
+      ],
+      "op": "count"
+    },
+    "2a651bea9ded973f9fff": {
+      "keys": [
+        "C12"
+      ],
+      "op": "rate"
+    },
+    "36131af8e3bdf06fa751": {
+      "keys": [
+        "C1"
+      ],
+      "op": "count"
+    },
+    "3b117747ac5f0d02ac74": {
+      "keys": [
+        "C1",
+        "C5"
+      ],
+      "op": "count"
+    },
+    "421997105704c04576a6": {
+      "keys": [
+        "C9"
+      ],
+      "op": "rate"
+    },
+    "443b8554591b08378175": {
+      "keys": [
+        "C18"
+      ],
+      "op": "rate"
+    },
+    "485cc044cef0f87bae12": {
+      "keys": [
+        "C7"
+      ],
+      "op": "rate"
+    },
+    "4d98ce9754465a5e596a": {
+      "keys": [
+        "C22"
+      ],
+      "op": "count"
+    },
+    "4e7e505209c2d8c91a3c": {
+      "keys": [
+        "C1",
+        "C2"
+      ],
+      "op": "rate"
+    },
+    "513f1eb49ccbf568930b": {
+      "keys": [
+        "C26"
+      ],
+      "op": "rate"
+    },
+    "547705ab981a6804e02c": {
+      "keys": [
+        "C6"
+      ],
+      "op": "rate"
+    },
+    "552b8d572f064e7028ed": {
+      "keys": [
+        "C18"
+      ],
+      "op": "count"
+    },
+    "56b62874eeb0d4b884a9": {
+      "keys": [
+        "C19"
+      ],
+      "op": "rate"
+    },
+    "572e22e94cd389cd31f9": {
+      "keys": [
+        "C1",
+        "C5"
+      ],
+      "op": "rate"
+    },
+    "57a17c9c85fc4307d44d": {
+      "keys": [
+        "C7"
+      ],
+      "op": "count"
+    },
+    "58937e38e31d8e9c3d16": {
+      "keys": [
+        "C8"
+      ],
+      "op": "rate"
+    },
+    "61324c04d3f5507b49e5": {
+      "keys": [
+        "C14"
+      ],
+      "op": "rate"
+    },
+    "647cc887ca0ee631bba0": {
+      "keys": [
+        "C8"
+      ],
+      "op": "count"
+    },
+    "66257302e1507956bab6": {
+      "keys": [
+        "C3"
+      ],
+      "op": "count"
+    },
+    "69f841d57ae8952e0392": {
+      "keys": [
+        "C5"
+      ],
+      "op": "rate"
+    },
+    "6ebf71aef122fcc64636": {
+      "keys": [
+        "C1"
+      ],
+      "op": "rate"
+    },
+    "6f0a202f461c48850211": {
+      "keys": [
+        "C26"
+      ],
+      "op": "count"
+    },
+    "705253885ff61c4130b3": {
+      "keys": [
+        "C22"
+      ],
+      "op": "rate"
+    },
+    "79e1b4e7e4cc3b838e6f": {
+      "keys": [
+        "C23"
+      ],
+      "op": "rate"
+    },
+    "856d9793b1a0faae31e2": {
+      "keys": [
+        "C1"
+      ],
+      "op": "nunique",
+      "target": "C2"
+    },
+    "88fb88eb95984bc73a3c": {
+      "keys": [
+        "C13"
+      ],
+      "op": "rate"
+    },
+    "94ee041f5c80ea4c8184": {
+      "keys": [
+        "C6"
+      ],
+      "op": "count"
+    },
+    "a238da67c3a0cce84aa5": {
+      "keys": [
+        "C25"
+      ],
+      "op": "count"
+    },
+    "a3950dedb7fba3b6f8b1": {
+      "keys": [
+        "C21"
+      ],
+      "op": "count"
+    },
+    "a8f96a569de3303794c6": {
+      "keys": [
+        "C10"
+      ],
+      "op": "count"
+    },
+    "a954d45f6ff64b1cfb54": {
+      "keys": [
+        "C2",
+        "C5"
+      ],
+      "op": "count"
+    },
+    "aa606f9cf3b1c6e72a6b": {
+      "keys": [
+        "C20"
+      ],
+      "op": "count"
+    },
+    "b0c4f57fabacf702867b": {
+      "keys": [
+        "C11"
+      ],
+      "op": "count"
+    },
+    "b264b9740c4e2b3fc434": {
+      "keys": [
+        "C21"
+      ],
+      "op": "rate"
+    },
+    "b8133f384c9fdc11e66b": {
+      "keys": [
+        "C3"
+      ],
+      "op": "rate"
+    },
+    "c36ff2e5ce69ca366917": {
+      "keys": [
+        "C2"
+      ],
+      "op": "rate"
+    },
+    "c3ed259293b89cf82b8a": {
+      "keys": [
+        "C17"
+      ],
+      "op": "count"
+    },
+    "c605b1dee3c4f21d572a": {
+      "keys": [
+        "C2"
+      ],
+      "op": "count"
+    },
+    "c74354ce078383f1b187": {
+      "keys": [
+        "C1",
+        "C2"
+      ],
+      "op": "count"
+    },
+    "c853baf46e49351d98f9": {
+      "keys": [
+        "C19"
+      ],
+      "op": "count"
+    },
+    "c8afe1b097f7371ffbfa": {
+      "keys": [
+        "C24"
+      ],
+      "op": "rate"
+    },
+    "cc69078248f7366339a3": {
+      "keys": [
+        "C12"
+      ],
+      "op": "count"
+    },
+    "cfd58f387a9dd5711093": {
+      "keys": [
+        "C4"
+      ],
+      "op": "rate"
+    },
+    "d4e981fa80cdceeacdcf": {
+      "keys": [
+        "C23"
+      ],
+      "op": "count"
+    },
+    "d53786580a9d35696d37": {
+      "keys": [
+        "C9"
+      ],
+      "op": "count"
+    },
+    "d581bb57926ec81bd812": {
+      "keys": [
+        "C16"
+      ],
+      "op": "rate"
+    },
+    "d6d493e6ece68155486a": {
+      "keys": [
+        "C11"
+      ],
+      "op": "rate"
+    },
+    "dea8105bbb6e4fe7baa5": {
+      "keys": [
+        "C17"
+      ],
+      "op": "rate"
+    },
+    "debd5f128735351d8af3": {
+      "keys": [
+        "C20"
+      ],
+      "op": "rate"
+    },
+    "ed94e4db6e8fbf4e5a8c": {
+      "keys": [
+        "C13"
+      ],
+      "op": "count"
+    },
+    "edc9bdd4f58b74ea9334": {
+      "keys": [
+        "C15"
+      ],
+      "op": "count"
+    },
+    "edf6fa7ba3a3728cd12c": {
+      "keys": [
+        "C15"
+      ],
+      "op": "rate"
+    },
+    "eed7a8987ae942570c26": {
+      "keys": [
+        "C25"
+      ],
+      "op": "rate"
+    },
+    "f349c289306189303078": {
+      "keys": [
+        "C16"
+      ],
+      "op": "count"
+    },
+    "f65914b33bff819709c0": {
+      "keys": [
+        "C24"
+      ],
+      "op": "count"
+    }
+  },
+  "candidate_specs": {
+    "177fa97ac3f09b9c273b": {
+      "keys": [
+        "C3"
+      ],
+      "op": "nunique",
+      "target": "C5"
+    },
+    "1a67d1d1f4b2581c5bae": {
+      "keys": [
+        "C5"
+      ],
+      "op": "nunique",
+      "target": "C3"
+    },
+    "314a4c6ba7bcf852615d": {
+      "keys": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "op": "nunique",
+      "target": "C2"
+    },
+    "88bf10fd0941bd4403a4": {
+      "keys": [
+        "C2"
+      ],
+      "op": "nunique",
+      "target": "C5"
+    },
+    "8f6ebc749f0d4c6d70fe": {
+      "keys": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "op": "count"
+    },
+    "a9fbf23f9e25673a06a3": {
+      "keys": [
+        "C1",
+        "C2",
+        "C3",
+        "C5"
+      ],
+      "op": "count"
+    },
+    "ad8fa361a9141c5762ec": {
+      "keys": [
+        "C3"
+      ],
+      "op": "nunique",
+      "target": "C2"
+    },
+    "b28936b0120420f59fa0": {
+      "keys": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "op": "count"
+    },
+    "fce20620fb702dc6aa33": {
+      "keys": [
+        "C1"
+      ],
+      "op": "nunique",
+      "target": "C5"
+    }
+  },
+  "cats": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26"
+  ],
+  "files": {
+    "baseline": {
+      "header": [
+        "Id",
+        "Predicted"
+      ],
+      "name": "submission_baseline.csv",
+      "rows": 6042135,
+      "sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446"
+    },
+    "selected": {
+      "header": [
+        "Id",
+        "Predicted"
+      ],
+      "name": "submission_selected.csv",
+      "rows": 6042135,
+      "sha256": "379f568950d3b9e4e76620d47c2ec1c3bc140fcf2fe12ff593f8c47d39798446"
+    }
+  },
+  "fold_n": [
+    600642,
+    1799517,
+    299961,
+    299887
+  ],
+  "fold_ranges": [
+    [
+      1,
+      9168123
+    ],
+    [
+      9168158,
+      36672490
+    ],
+    [
+      36672518,
+      41256548
+    ],
+    [
+      41256557,
+      45840599
+    ]
+  ],
+  "groups": {
+    "consensus": [
+      "177fa97ac3f09b9c273b",
+      "314a4c6ba7bcf852615d",
+      "88bf10fd0941bd4403a4",
+      "8f6ebc749f0d4c6d70fe",
+      "a9fbf23f9e25673a06a3",
+      "fce20620fb702dc6aa33"
+    ],
+    "heuristic": [
+      "88bf10fd0941bd4403a4",
+      "8f6ebc749f0d4c6d70fe",
+      "a9fbf23f9e25673a06a3",
+      "fce20620fb702dc6aa33"
+    ],
+    "llm": [
+      "1a67d1d1f4b2581c5bae",
+      "314a4c6ba7bcf852615d",
+      "88bf10fd0941bd4403a4",
+      "8f6ebc749f0d4c6d70fe",
+      "a9fbf23f9e25673a06a3",
+      "fce20620fb702dc6aa33"
+    ],
+    "random": [
+      "177fa97ac3f09b9c273b",
+      "8f6ebc749f0d4c6d70fe",
+      "a9fbf23f9e25673a06a3",
+      "ad8fa361a9141c5762ec",
+      "b28936b0120420f59fa0",
+      "fce20620fb702dc6aa33"
+    ],
+    "union": [
+      "177fa97ac3f09b9c273b",
+      "1a67d1d1f4b2581c5bae",
+      "314a4c6ba7bcf852615d",
+      "88bf10fd0941bd4403a4",
+      "8f6ebc749f0d4c6d70fe",
+      "a9fbf23f9e25673a06a3",
+      "ad8fa361a9141c5762ec",
+      "b28936b0120420f59fa0",
+      "fce20620fb702dc6aa33"
+    ]
+  },
+  "job": "criteo",
+  "notes": [
+    "Exploratory engineering; no new confirmatory scientific evidence. Same frozen dataset-specific L3 selection votes, translated into fixed earlier-history count/nunique features (not original streaming semantics).",
+    "Conventional baseline includes raw fields, historical count and smoothed label rates; reference labels come only from earliest disjoint time block. Reference not used as model training rows.",
+    "Large datasets uniformly sampled for training; full official test predictions where verified. Holdout is evaluated after selection; no claim of leaderboard competitiveness until scored.",
+    "Criteo uses original row ordinal and checksum-verified test.txt; if absent/mismatched, validation only."
+  ],
+  "plan_hash": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+  "raw": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6",
+    "I7",
+    "I8",
+    "I9",
+    "I10",
+    "I11",
+    "I12",
+    "I13",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26"
+  ],
+  "results": {
+    "baseline": {
+      "holdout": {
+        "auc": 0.7749222784930263,
+        "logloss": 0.47353848425537587
+      },
+      "ids": [],
+      "rounds": 126,
+      "validation": {
+        "auc": 0.7788030977583791,
+        "logloss": 0.4651458202681114
+      }
+    },
+    "best_two_union": {
+      "ids": [
+        "177fa97ac3f09b9c273b",
+        "1a67d1d1f4b2581c5bae",
+        "314a4c6ba7bcf852615d",
+        "88bf10fd0941bd4403a4",
+        "8f6ebc749f0d4c6d70fe",
+        "a9fbf23f9e25673a06a3",
+        "fce20620fb702dc6aa33"
+      ],
+      "rounds": 127,
+      "validation": {
+        "auc": 0.778849810564225,
+        "logloss": 0.4651954549045791
+      }
+    },
+    "consensus": {
+      "ids": [
+        "177fa97ac3f09b9c273b",
+        "314a4c6ba7bcf852615d",
+        "88bf10fd0941bd4403a4",
+        "8f6ebc749f0d4c6d70fe",
+        "a9fbf23f9e25673a06a3",
+        "fce20620fb702dc6aa33"
+      ],
+      "rounds": 133,
+      "validation": {
+        "auc": 0.7787230548266795,
+        "logloss": 0.46522719598768286
+      }
+    },
+    "heuristic": {
+      "ids": [
+        "88bf10fd0941bd4403a4",
+        "8f6ebc749f0d4c6d70fe",
+        "a9fbf23f9e25673a06a3",
+        "fce20620fb702dc6aa33"
+      ],
+      "rounds": 127,
+      "validation": {
+        "auc": 0.7786205507624002,
+        "logloss": 0.4653533555581139
+      }
+    },
+    "llm": {
+      "ids": [
+        "1a67d1d1f4b2581c5bae",
+        "314a4c6ba7bcf852615d",
+        "88bf10fd0941bd4403a4",
+        "8f6ebc749f0d4c6d70fe",
+        "a9fbf23f9e25673a06a3",
+        "fce20620fb702dc6aa33"
+      ],
+      "rounds": 133,
+      "validation": {
+        "auc": 0.7787230548266795,
+        "logloss": 0.46522719598768286
+      }
+    },
+    "random": {
+      "ids": [
+        "177fa97ac3f09b9c273b",
+        "8f6ebc749f0d4c6d70fe",
+        "a9fbf23f9e25673a06a3",
+        "ad8fa361a9141c5762ec",
+        "b28936b0120420f59fa0",
+        "fce20620fb702dc6aa33"
+      ],
+      "rounds": 133,
+      "validation": {
+        "auc": 0.7787230548266795,
+        "logloss": 0.46522719598768286
+      }
+    },
+    "union": {
+      "ids": [
+        "177fa97ac3f09b9c273b",
+        "1a67d1d1f4b2581c5bae",
+        "314a4c6ba7bcf852615d",
+        "88bf10fd0941bd4403a4",
+        "8f6ebc749f0d4c6d70fe",
+        "a9fbf23f9e25673a06a3",
+        "ad8fa361a9141c5762ec",
+        "b28936b0120420f59fa0",
+        "fce20620fb702dc6aa33"
+      ],
+      "rounds": 127,
+      "validation": {
+        "auc": 0.7787250991048832,
+        "logloss": 0.4652461159143033
+      }
+    }
+  },
+  "selected": "baseline",
+  "selection_sealed": true,
+  "source": {
+    "test_md5": "94ccf2787a67fd3d6e78a62129af0ed9",
+    "test_path": "/kaggle/input/datasets/mrkmakr/criteo-dataset/dac/test.txt",
+    "test_verified": true,
+    "train_path": "/kaggle/input/datasets/mrkmakr/criteo-dataset/dac/train.txt",
+    "train_sha256": "f09ccdc7e76403030cd56455b8c16fde6a2ab73a9e3736a1563ffb0cd02d68fb"
+  },
+  "source_rows": 45840617,
+  "status": "complete"
+}
