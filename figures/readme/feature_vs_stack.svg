@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#192d40">
+<text x="24" y="32" font-size="24" font-weight="bold">Individual feature gains do not reliably survive stacking</text>
+<text x="24" y="57" font-size="14">Held-out saturation results; higher values favor LLM proposals</text>
+<rect x="28" y="73" width="14" height="14" fill="#3569a4"/>
+<text x="48" y="85" font-size="13">L0 fixed singles</text>
+<rect x="333" y="73" width="14" height="14" fill="#bd6731"/>
+<text x="353" y="85" font-size="13">L3 fixed singles</text>
+<rect x="638" y="73" width="14" height="14" fill="#2c8979"/>
+<text x="658" y="85" font-size="13">L3 reranked stack</text>
+<line x1="155.0" y1="106" x2="155.0" y2="318" stroke="#e4e9ef"/>
+<text x="155.0" y="340" font-size="12" text-anchor="middle">-0.0019</text>
+<line x1="357.5" y1="106" x2="357.5" y2="318" stroke="#e4e9ef"/>
+<text x="357.5" y="340" font-size="12" text-anchor="middle">-0.0010</text>
+<line x1="560.0" y1="106" x2="560.0" y2="318" stroke="#566577"/>
+<text x="560.0" y="340" font-size="12" text-anchor="middle">+0.0000</text>
+<line x1="762.5" y1="106" x2="762.5" y2="318" stroke="#e4e9ef"/>
+<text x="762.5" y="340" font-size="12" text-anchor="middle">+0.0010</text>
+<line x1="965.0" y1="106" x2="965.0" y2="318" stroke="#e4e9ef"/>
+<text x="965.0" y="340" font-size="12" text-anchor="middle">+0.0019</text>
+<text x="24" y="136" font-size="15">TalkingData</text>
+<rect x="560.0" y="116.0" width="224.92128398786053" height="8" fill="#3569a4"/>
+<rect x="523.0802509092628" y="128.0" width="36.91974909073724" height="8" fill="#bd6731"/>
+<rect x="466.6821095767577" y="140.0" width="93.31789042324232" height="8" fill="#2c8979"/>
+<text x="24" y="184" font-size="15">Avazu</text>
+<rect x="508.98040974505074" y="164.0" width="51.019590254949264" height="8" fill="#3569a4"/>
+<rect x="560.0" y="176.0" width="41.36291687223036" height="8" fill="#bd6731"/>
+<rect x="528.6173666579045" y="188.0" width="31.38263334209546" height="8" fill="#2c8979"/>
+<text x="24" y="232" font-size="15">IEEE-CIS</text>
+<rect x="560.0" y="212.0" width="361.6071428571428" height="8" fill="#3569a4"/>
+<rect x="438.6815268834432" y="224.0" width="121.31847311655679" height="8" fill="#bd6731"/>
+<rect x="343.35254316406775" y="236.0" width="216.64745683593225" height="8" fill="#2c8979"/>
+<text x="24" y="280" font-size="15">Criteo</text>
+<rect x="560.0" y="260.0" width="9.313445023138001" height="8" fill="#3569a4"/>
+<rect x="560.0" y="272.0" width="4.77261212737551" height="8" fill="#bd6731"/>
+<rect x="560.0" y="284.0" width="1" height="8" fill="#2c8979"/>
+<text x="560.0" y="363" font-size="14" text-anchor="middle">AUC difference (LLM minus matched random)</text>
+<text x="24" y="390" font-size="11">Conditional on fixed proposal pools, dataset splits and fitted models. No pooled significance claim.</text>
+</g></svg>
