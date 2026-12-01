@@ -42,21 +42,34 @@ def read_hours(path,training,hours=None,days=None):
             if (hours is None or h%24 in hours) and (days is None or day in days):parts.append(ch.iloc[a:b].copy())
     if parts:yield active,pd.concat(parts,ignore_index=True)
 
+def sample_index(ids):
+    order=np.argsort(ids,kind='stable'); ordered=ids[order]
+    if len(ordered)>1 and np.any(ordered[1:]==ordered[:-1]):raise ValueError('Duplicate sample click_id')
+    return ordered,order
+
+def locate_ids(ids,ordered,order,seen):
+    i=np.searchsorted(ordered,ids)
+    if np.any(i>=len(ordered)) or not np.array_equal(ordered[i],ids):raise ValueError('Unknown test click_id')
+    p=order[i]
+    if len(np.unique(p))!=len(p) or np.any(seen[p]):raise ValueError('Duplicate test click_id')
+    seen[p]=True
+    return p
+
 def inspect_test(test,sample,expected):
+    if list(pd.read_csv(sample,nrows=0).columns)!=['click_id','is_attributed']:raise ValueError('Unexpected submission schema')
+    ids=pd.read_csv(sample,usecols=['click_id'],dtype={'click_id':'uint32'}).click_id.to_numpy(copy=True)
+    if len(ids)!=expected:raise ValueError(f'Sample row count {len(ids)} != {expected}')
+    ordered,order=sample_index(ids);seen=np.zeros(len(ids),dtype=bool)
     hours=set();n=0;last=None
-    a=pd.read_csv(test,usecols=['click_id','click_time'],dtype={'click_id':'uint32'},chunksize=CHUNK)
-    b=pd.read_csv(sample,usecols=['click_id'],dtype={'click_id':'uint32'},chunksize=CHUNK)
-    from itertools import zip_longest
-    for x,y in zip_longest(a,b):
-        guard()
-        if x is None or y is None or not np.array_equal(x.click_id.to_numpy(),y.click_id.to_numpy()):raise ValueError('Test/sample submission click_id mismatch')
-        if not np.array_equal(x.click_id.to_numpy(),np.arange(n,n+len(x),dtype='uint32')):raise ValueError('Official click_id sequence differs from expected 0..N-1')
-        t=seconds(x.click_time)
+    for x in pd.read_csv(test,usecols=['click_id','click_time'],dtype={'click_id':'uint32'},chunksize=CHUNK):
+        guard();locate_ids(x.click_id.to_numpy(),ordered,order,seen);t=seconds(x.click_time)
+        if len(t)==0:continue
         if (last is not None and t[0]<last) or np.any(t[1:]<t[:-1]):raise ValueError('Test not in chronological order')
         last=t[-1];hours.update(map(int,np.unique(t//3600%24)));n+=len(x)
-    if n!=expected:raise ValueError(f'Test row count {n} != {expected}')
-    if list(pd.read_csv(sample,nrows=0).columns)!=['click_id','is_attributed']:raise ValueError('Unexpected submission schema')
-    return hours,n
+    if n!=expected or not seen.all():raise ValueError(f'Incomplete test ID coverage {n}/{expected}')
+    return hours,n,ids
+
+def id_sha(ids):return hashlib.sha256(ids.astype('<u4',copy=False).tobytes()).hexdigest()
 
 def feature(d,s):
     k=s['keys'];op=s['op'];g=d.groupby(k,sort=False,observed=True,dropna=False);t=s.get('target')
@@ -120,7 +133,7 @@ def predict(m,x,cols):
 
 def workflow(train,test,sample,out,expected,supplement=None):
     out.mkdir(parents=True,exist_ok=True);rp=out/'submission_report.json';r=dict(status='running',plan_hash=CFG['plan_hash'],negative_rate=CFG['negative_rate'],protocol=CFG['notes'],groups=CFG['groups'],omitted_groups=CFG.get('omitted_groups',[]),unsupported_skipped=CFG.get('unsupported_skipped',{}),provenance=CFG['provenance'],source_hashes=CFG['source_hashes'],software=dict(lightgbm=lgb.__version__,pandas=pd.__version__,numpy=np.__version__))
-    dump(rp,r);hours,n=inspect_test(test,sample,expected);r['test_hours_utc']=sorted(hours);r['test_rows']=n;r['test_context']='test_supplement (unlabeled, tuple-matched)' if supplement else 'official test only (supplement absent; distribution mismatch possible)';dump(rp,r);log('TEST_PREFLIGHT_OK',n,sorted(hours));ids=list(CFG['specs']);col={i:j for j,i in enumerate(ids,7)};raw=list(range(7));base=raw+[col[i] for i in CFG['base']];cats=set(range(6))|{col[i] for i in ids if CFG['specs'][i]['op']=='shift'}
+    dump(rp,r);hours,n,sample_ids=inspect_test(test,sample,expected);r['sample_id_sha256']=id_sha(sample_ids);r['submission_order']='sample template';r['test_hours_utc']=sorted(hours);r['test_rows']=n;r['test_context']='test_supplement (unlabeled, tuple-matched)' if supplement else 'official test only (supplement absent; distribution mismatch possible)';dump(rp,r);log('TEST_PREFLIGHT_OK',n,sorted(hours));ids=list(CFG['specs']);col={i:j for j,i in enumerate(ids,7)};raw=list(range(7));base=raw+[col[i] for i in CFG['base']];cats=set(range(6))|{col[i] for i in ids if CFG['specs'][i]['op']=='shift'}
     # Use a fixed sorted column order, including for all group ablations.
     arms={'raw':raw,'baseline':base};arms.update({name:sorted(set(base)|{col[i] for i in v}) for name,v in CFG['groups'].items()});arms['all_candidates']=sorted(set(base)|{col[i] for v in CFG['groups'].values() for i in v});r['arm_features']={k:[ids[i-7] for i in v if i>=7] for k,v in arms.items()}
     data,raw_counts=load_train(train,hours,ids);d0,d1,d2=CFG['train_days'];tx,ty=data[d0];vx,vy=data[d1];hx,hy=data[d2];r['days']={d:dict(rows=len(y),positives=int(y.sum()),context_rows=raw_counts[d][0],context_positives=raw_counts[d][1]) for d,(x,y) in data.items()};r['validation']={};dump(rp,r)
@@ -143,7 +156,7 @@ def workflow(train,test,sample,out,expected,supplement=None):
         log('REFIT',name);final[name]=fit(xx,yy,arms[name],cats,iters[name]);final[name].save_model(str(out/f'model_{name}.txt'))
     del xx,yy;gc.collect();r['status']='predicting';dump(rp,r)
     files={'baseline':out/'submission_baseline.csv','selected':out/'submission.csv'};tmp={k:p.with_suffix('.csv.tmp') for k,p in files.items()};count=0
-    for p in tmp.values():p.write_text('click_id,is_attributed\n')
+    ordered,order=sample_index(sample_ids);seen=np.zeros(n,dtype=bool);pred_out={k:np.empty(n,dtype='float64') for k in files}
     # Use the permitted supplementary test set as unlabeled feature context. Map on
     # all five identifiers plus timestamp, never supplement click_id (different IDs).
     # Indistinguishable duplicate tuples receive the average of matching predictions.
@@ -162,16 +175,22 @@ def workflow(train,test,sample,out,expected,supplement=None):
         else:
             x=make_matrix(d,np.arange(len(d)),finalids);pred={k:calibrate(predict(m,x,predcols[k]),CFG['negative_rate']) for k,m in final.items()}
         p0=pred['baseline'];p1=sum(w*pred[k] for k,w in zip(chosen,weights));click=d.click_id.to_numpy()
+        positions=locate_ids(click,ordered,order,seen)
         for name,p in [('baseline',p0),('selected',p1)]:
-            assert len(p)==len(click) and np.all(np.isfinite(p)) and np.all((p>=0)&(p<=1));pd.DataFrame({'click_id':click,'is_attributed':p}).to_csv(tmp[name],mode='a',header=False,index=False,float_format='%.10g')
+            assert len(p)==len(click) and np.all(np.isfinite(p)) and np.all((p>=0)&(p<=1));pred_out[name][positions]=p
         count+=len(click);log('TEST_HOUR',h%24,'rows',len(click),'total',count);del x,d,pred;gc.collect()
-    if count!=n:raise ValueError(f'Incomplete test predictions: {count}/{n}')
+    if count!=n or not seen.all():raise ValueError(f'Incomplete test predictions: {count}/{n}')
+    del ordered,order,seen,sh,supp;gc.collect()
+    for k,p in tmp.items():
+        for a in range(0,n,CHUNK):
+            guard();z=slice(a,min(a+CHUNK,n));pd.DataFrame({'click_id':sample_ids[z],'is_attributed':pred_out[k][z]}).to_csv(p,mode='w' if a==0 else 'a',header=a==0,index=False,float_format='%.10g')
+    del pred_out,sample_ids;gc.collect()
     r['files']={}
     for k,p in files.items():tmp[k].replace(p);r['files'][k]=dict(name=p.name,rows=count,sha256=sha(p),bytes=p.stat().st_size)
     r['status']='complete';r['elapsed_seconds']=time.monotonic()-START;dump(rp,r);log('SUBMISSIONS_COMPLETE',r['files']);return r
 
 def main():
-    log('TD_FINAL_V1',CFG['plan_hash']);tests();train=find(['train.csv','train.csv.gz']);test=find(['test.csv','test.csv.gz']);sample=find(['sampleSubmission.csv','sample_submission.csv','sampleSubmission.csv.gz']);
+    log('TD_CLICK_ID_FIX_V3',CFG['plan_hash']);tests();train=find(['train.csv','train.csv.gz']);test=find(['test.csv','test.csv.gz']);sample=find(['sampleSubmission.csv','sample_submission.csv','sampleSubmission.csv.gz']);
     try:supp=find(['test_supplement.csv','test_supplement.csv.gz'])
     except FileNotFoundError:supp=None;log('SUPPLEMENT_MISSING: using official test only; see report limitation')
     workflow(train,test,sample,OUT,18790469,supp)

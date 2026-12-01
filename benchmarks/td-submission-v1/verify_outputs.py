@@ -1,4 +1,4 @@
-import csv, hashlib, json, math, sys
+import csv, hashlib, json, math, sys, struct
 from itertools import zip_longest
 from pathlib import Path
 ROOT=Path.cwd();B=ROOT/'benchmarks/td-submission-v1';OUT=ROOT/'results/td-submission-v1';K=json.loads((B/'kernel.json').read_text());R=OUT/'submission_report.json';N=18790469
@@ -16,15 +16,16 @@ def validate(n=N):
         d=r['files'][key];p=OUT/name;assert d['name']==name and d['rows']==n and p.stat().st_size==d['bytes'] and sha(p)==d['sha256'],'Output hash/size mismatch: '+name;fs.append(p)
     # Full streamed schema, row count, row alignment and probability check.
     with fs[0].open(newline='') as a,fs[1].open(newline='') as b:
-        aa,bb=csv.reader(a),csv.reader(b);assert next(aa)==next(bb)==['click_id','is_attributed'];count=0
+        aa,bb=csv.reader(a),csv.reader(b);assert next(aa)==next(bb)==['click_id','is_attributed'];count=0;digest=hashlib.sha256()
         for x,y in zip_longest(aa,bb):
             assert x is not None and y is not None and len(x)==len(y)==2 and x[0]==y[0],'CSV mismatch'
-            # Official click_ids checked against sample on the worker; also require full unique 0..N-1 order.
-            assert int(x[0])==count, f'Unexpected click_id at row {count}: {x[0]}'
+            # Verify exact template order certified by remote preflight.
+            digest.update(struct.pack('<I',int(x[0])))
             for z in (x,y):
                 p=float(z[1]);assert math.isfinite(p) and 0<=p<=1
             count+=1
         assert count==n,f'Row count {count} != {n}'
+        assert r['submission_order']=='sample template' and digest.hexdigest()==r['sample_id_sha256'],'Submission IDs differ from official template order'
     print('VALIDATED',count,'rows in each submission');return r
 if __name__=='__main__':
     r=validate();print('Validation AUC:')

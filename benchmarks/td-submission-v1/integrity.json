@@ -2,8 +2,8 @@
   "benchmarks/td-submission-v1/kernel.json": "3bd91c149591238634fc6f3480aee1bd488a30a5bb2de7868b03165553ec1b58",
   "benchmarks/td-submission-v1/plan.json": "7e3eebde237b79a56319f983699aaacf95108202ad7f22bb0c7a599ce3696997",
   "benchmarks/td-submission-v1/prepare.py": "aa4953d1f5b4b78edc5e77ad0d2ebaf7c09fc1f1500df42bd13161609e059a0a",
-  "benchmarks/td-submission-v1/verify_outputs.py": "8f692a24436bf7bba32f4e7a551c46fedf89c28ce600982c48d9e540d975fceb",
-  "benchmarks/td-submission-v1/worker.py": "554e4ef5000b418c66e2c67abaefa3d0c0176a2690e2eefa8d287a421fd8bb55",
+  "benchmarks/td-submission-v1/verify_outputs.py": "0e882b8f7bf384eabd5aa62abfacf7d0af0cb236f482f461b52ec78da28c12fc",
+  "benchmarks/td-submission-v1/worker.py": "c081cf7f687eb19c5c79ef5f7184d2853f9c880888e53f585971c6b82be18680",
   "kaggle/blind-td-submission-7e3eebde23/kernel-metadata.json": "55c245401bd6b34f16951afe52a6baf06709baf335e1ac84e94bd4722e3665a6",
-  "kaggle/blind-td-submission-7e3eebde23/run.py": "06e8fe6b0708a6724b68ce1e5a0ef8a3d07ea3da3a3a446c6a0eb1556d2b32c6"
+  "kaggle/blind-td-submission-7e3eebde23/run.py": "e2c6f1c47d9ecbe18247b012bb1df274dd6b50f4188402ca0f576ae1d8c6be33"
 }
