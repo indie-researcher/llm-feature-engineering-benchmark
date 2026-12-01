@@ -1,0 +1,1426 @@
+{
+  "base": [
+    "79f889c1cded885e8f068b50",
+    "c9697e319f4a16ec8a306d01",
+    "3c67c32392c6378e3378d223",
+    "5b00f2abd2608d8652701750",
+    "c671ef284738340657a9a64f",
+    "e1daaf83ddca1911a6951fb6",
+    "242a758a82883d31ece5ab87",
+    "a460f4e9f755eb547057e0be",
+    "9c59002f1c74dab8e35933a8",
+    "3171bac5cd8299277537c1f5",
+    "49184478b880dd7d02a3e2ad",
+    "cc44863142da191b0fb3e773",
+    "1b8aa5a6d0ee72f5c0f4b4c6",
+    "2aff75d879be000695621fe9",
+    "21fcb95c0017e1c09579c6e6",
+    "7ac7bb566fb744d39dc974fa",
+    "91bef3f44c4d519b018f051d",
+    "f5c7b366ad56ae7dc7a12459",
+    "e9db7284504f4d5eec0bfc97",
+    "f281826c8fb377539dc2ec4e",
+    "9af33580df13c96e283abd00",
+    "76d4338e69f660f9d16ba98d",
+    "792697558392b84dc2495e0a",
+    "181a8adde63d1732b166817d",
+    "dd39620a89e24a73c0f94c46",
+    "0c9338d8fdbdfd55ecdbb8f7",
+    "910a577d40c43f3dbdfc44c5",
+    "a3094163104e4d0820aa339f",
+    "aa690b900795e36459f55e2a",
+    "f26d188a9fe8edbf15badf7e",
+    "925bab418eadfe647f286d1b",
+    "d9e950568aeea1e21d1bf535",
+    "cf51b127058e7a78477cae3a",
+    "3ae42a25588fc88588c147bd"
+  ],
+  "comp": "talkingdata-adtracking-fraud-detection",
+  "groups": {
+    "census": [
+      "627c727d68869560070d8f2c",
+      "efa715c8fc6d96e54ee20659",
+      "866dd124b4f7559b9d36b519",
+      "3fa4b3b025186c7603058090",
+      "25759a4cd755a8d7ee136ede",
+      "f8f8f0505968f8865ab5fe43",
+      "b6d4f1706bb52e8ff750120f",
+      "63e7038aebf512da033ef4b2"
+    ],
+    "llm": [
+      "84e9320465a3ebebde78d4f4",
+      "5d92c7974ec9617fcd6e3821",
+      "b38d4ec35d9a0169201c0ba5",
+      "8ed98865caeb6e401aff3c85",
+      "902fc1d0cf87818a657170f0",
+      "d43dc374f066aa539b2a2ca3",
+      "4d8e64f318e8099f7a3a1811",
+      "825cde458b956e4651f5f8d4"
+    ],
+    "matched_random": [
+      "84e9320465a3ebebde78d4f4",
+      "406e4d04b8c3c3797292a907",
+      "5d92c7974ec9617fcd6e3821",
+      "8ed98865caeb6e401aff3c85",
+      "56598e0b65285823c8bc8f7a",
+      "3dc6e25444bbe8a51b5f8b8f",
+      "902fc1d0cf87818a657170f0",
+      "d43dc374f066aa539b2a2ca3"
+    ],
+    "mixed": [
+      "5d92c7974ec9617fcd6e3821",
+      "b38d4ec35d9a0169201c0ba5",
+      "8ed98865caeb6e401aff3c85",
+      "902fc1d0cf87818a657170f0",
+      "41cb00ecff8226d690b512fc",
+      "8282612e5998dc5ae12a7c9b",
+      "925b9869392bce9fe90b1498",
+      "34f387afa84ecf13a82ce4e2"
+    ],
+    "replicated_stack": [
+      "5d92c7974ec9617fcd6e3821",
+      "d6c892c51458d13d8e117b83",
+      "825cde458b956e4651f5f8d4",
+      "3dc6e25444bbe8a51b5f8b8f",
+      "dc4948ce430bd56ef7940875",
+      "925b9869392bce9fe90b1498",
+      "41cb00ecff8226d690b512fc",
+      "8282612e5998dc5ae12a7c9b",
+      "15afbad8b6608b62515a3643",
+      "902fc1d0cf87818a657170f0"
+    ],
+    "rich_consensus": [
+      "c537a49bfed73a44ca236862",
+      "16d01734ba4ac5b3fa8f3336",
+      "98c0fb964fd2c89f5b604fc2",
+      "14e0e61e992281dc8b1fbefa",
+      "16f6221f6899b309ef671651",
+      "5928416ceb19dc5a0e5b01a0",
+      "f2213fe96c597444449080df",
+      "5b0135a136b90f7363ce9a70"
+    ]
+  },
+  "negative_rate": 0.1,
+  "notes": [
+    "Exploratory engineering on previously inspected dates; not a new scientific confirmation.",
+    "All engineered features reset each UTC hour and are computed before negative sampling. Batch counts and future gaps use unlabeled rows in that hour, not a causal deployment claim. Test supplement is used if available, with multiset key matching and duplicate averaging.",
+    "Historical source scores rank candidates, not marginal gains under this baseline. Numeric rolling IDs, ratios and h-based features excluded.",
+    "No pretrained baseline checkpoint assumed. Conventional baseline newly fitted."
+  ],
+  "omitted_groups": [],
+  "prepare_sha": "aa4953d1f5b4b78edc5e77ad0d2ebaf7c09fc1f1500df42bd13161609e059a0a",
+  "provenance": {
+    "14e0e61e992281dc8b1fbefa": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 9,
+        "source_spec": {
+          "keys": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "op": "count"
+        }
+      }
+    ],
+    "15afbad8b6608b62515a3643": [
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-10-null0",
+        "source_score": 0.004393220791340968,
+        "source_spec": {
+          "keys": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "mode": "prev",
+          "n": 1,
+          "op": "lag",
+          "target": "c1"
+        }
+      }
+    ],
+    "16d01734ba4ac5b3fa8f3336": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 14,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "count"
+        }
+      }
+    ],
+    "16f6221f6899b309ef671651": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 7,
+        "source_spec": {
+          "keys": [
+            "c1",
+            "c3"
+          ],
+          "op": "count"
+        }
+      }
+    ],
+    "25759a4cd755a8d7ee136ede": [
+      {
+        "group": "census",
+        "source": "census_proxy",
+        "source_score": 0.005421303505629083,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "34f387afa84ecf13a82ce4e2": [
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.004539888767064237,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "mode": "prev",
+          "n": 3,
+          "op": "lag",
+          "target": "c2"
+        }
+      }
+    ],
+    "3dc6e25444bbe8a51b5f8b8f": [
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.0050300313675232244,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-04-null1",
+        "source_score": 0.00458062280936955,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      }
+    ],
+    "3fa4b3b025186c7603058090": [
+      {
+        "group": "census",
+        "source": "census_proxy",
+        "source_score": 0.005426292962957935,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "406e4d04b8c3c3797292a907": [
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005472849482326292,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c4"
+          ],
+          "mode": "prev",
+          "n": 3,
+          "op": "lag",
+          "target": "c1"
+        }
+      }
+    ],
+    "41cb00ecff8226d690b512fc": [
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.004616202094260724,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "cumcount"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-08-null0",
+        "source_score": 0.004522834308891999,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "cumcount"
+        }
+      }
+    ],
+    "4d8e64f318e8099f7a3a1811": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005004237291224123,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      }
+    ],
+    "56598e0b65285823c8bc8f7a": [
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005079520947686933,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "nunique",
+          "target": "c3"
+        }
+      }
+    ],
+    "5928416ceb19dc5a0e5b01a0": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 6,
+        "source_spec": {
+          "keys": [
+            "c0"
+          ],
+          "op": "nunique",
+          "target": "c3"
+        }
+      }
+    ],
+    "5b0135a136b90f7363ce9a70": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 5,
+        "source_spec": {
+          "keys": [
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      }
+    ],
+    "5d92c7974ec9617fcd6e3821": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005411669642661487,
+        "source_spec": {
+          "keys": [
+            "c0"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      },
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005411669642661487,
+        "source_spec": {
+          "keys": [
+            "c0"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      },
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005411669642661487,
+        "source_spec": {
+          "keys": [
+            "c0"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-04-null1",
+        "source_score": 0.00458062280936955,
+        "source_spec": {
+          "keys": [
+            "c0"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "627c727d68869560070d8f2c": [
+      {
+        "group": "census",
+        "source": "census_full_single",
+        "source_score": 0.005603888600278162,
+        "source_spec": {
+          "dir": "next",
+          "k": 1,
+          "keys": [
+            "c0",
+            "c1",
+            "c3"
+          ],
+          "op": "lag"
+        }
+      }
+    ],
+    "63e7038aebf512da033ef4b2": [
+      {
+        "group": "census",
+        "source": "census_proxy",
+        "source_score": 0.005254078859599831,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1"
+          ],
+          "op": "nunique",
+          "target": "c3"
+        }
+      }
+    ],
+    "825cde458b956e4651f5f8d4": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.004905846595396723,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c4"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-04-null1",
+        "source_score": 0.00458062280936955,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c4"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      }
+    ],
+    "8282612e5998dc5ae12a7c9b": [
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.004602011855623145,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-08-null0",
+        "source_score": 0.004522834308891999,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      }
+    ],
+    "84e9320465a3ebebde78d4f4": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005541992071094071,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "mode": "prev",
+          "n": 1,
+          "op": "lag",
+          "target": "c2"
+        }
+      },
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005541992071094071,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "mode": "prev",
+          "n": 1,
+          "op": "lag",
+          "target": "c2"
+        }
+      }
+    ],
+    "866dd124b4f7559b9d36b519": [
+      {
+        "group": "census",
+        "source": "census_full_single",
+        "source_score": 0.005253191859872386,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "nunique",
+          "target": "c3"
+        }
+      }
+    ],
+    "8ed98865caeb6e401aff3c85": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005109759494513422,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      },
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005109759494513422,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      },
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005109759494513422,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      }
+    ],
+    "902fc1d0cf87818a657170f0": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.0050176656531177866,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      },
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.0050176656531177866,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      },
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.0050176656531177866,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-07-null0",
+        "source_score": 0.00438529532054216,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      }
+    ],
+    "925b9869392bce9fe90b1498": [
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.004552019664234241,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "cumcount"
+        }
+      },
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-08-null0",
+        "source_score": 0.004522834308891999,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "cumcount"
+        }
+      }
+    ],
+    "98c0fb964fd2c89f5b604fc2": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 9,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "op": "count"
+        }
+      }
+    ],
+    "b38d4ec35d9a0169201c0ba5": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005167803699668627,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1"
+          ],
+          "mode": "prev",
+          "n": 2,
+          "op": "lag",
+          "target": "c2"
+        }
+      },
+      {
+        "group": "mixed",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005167803699668627,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1"
+          ],
+          "mode": "prev",
+          "n": 2,
+          "op": "lag",
+          "target": "c2"
+        }
+      }
+    ],
+    "b6d4f1706bb52e8ff750120f": [
+      {
+        "group": "census",
+        "source": "census_proxy",
+        "source_score": 0.005257255126204674,
+        "source_spec": {
+          "dir": "next",
+          "k": 1,
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "lag"
+        }
+      }
+    ],
+    "c537a49bfed73a44ca236862": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 14,
+        "source_spec": {
+          "keys": [
+            "c0"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "d43dc374f066aa539b2a2ca3": [
+      {
+        "group": "llm",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005013703894049426,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "cumcount"
+        }
+      },
+      {
+        "group": "matched_random",
+        "source": "confirmation Nov7 selected-single proxy",
+        "source_score": 0.005013703894049426,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2",
+            "c3"
+          ],
+          "op": "cumcount"
+        }
+      }
+    ],
+    "d6c892c51458d13d8e117b83": [
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-04-null1",
+        "source_score": 0.00458062280936955,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1"
+          ],
+          "op": "nunique",
+          "target": "c2"
+        }
+      }
+    ],
+    "dc4948ce430bd56ef7940875": [
+      {
+        "group": "replicated_stack",
+        "source": "confirmation mean two-day stack gain: H1-08-null0",
+        "source_score": 0.004522834308891999,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "efa715c8fc6d96e54ee20659": [
+      {
+        "group": "census",
+        "source": "census_full_single",
+        "source_score": 0.005298198889901129,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c2"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "f2213fe96c597444449080df": [
+      {
+        "group": "rich_consensus",
+        "source": "saturation TD L3 selection frequency",
+        "source_score": 5,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c1",
+            "c2"
+          ],
+          "op": "nunique",
+          "target": "c4"
+        }
+      }
+    ],
+    "f8f8f0505968f8865ab5fe43": [
+      {
+        "group": "census",
+        "source": "census_proxy",
+        "source_score": 0.0053278258233895315,
+        "source_spec": {
+          "keys": [
+            "c0",
+            "c3"
+          ],
+          "op": "nunique",
+          "target": "c1"
+        }
+      }
+    ]
+  },
+  "rounds": 450,
+  "seed": 20261201,
+  "source_hashes": {
+    "benchmarks/saturation-v1/plan.json": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+    "data/confirmation_plan.json": "6c8b9e4ab97384e117ac7e4568344663413851cadc5a4bfddc37ecc370aa8102",
+    "legacy/kernel-metadata.json": "d562889fc0d0d4ff9d96c8033709fedbd68203f0137f55301f6cbd1c85cfef95",
+    "reference/census_proxy.csv": "7baf754794f8addc6a2586ec8782e447bbea809419d3365cb6a5e0dca9d9e1d3",
+    "reference/census_top_full.csv": "db9bf0525ee62cc45f99ad478050bbc8ebdaffe6aaaeed1a1bb2f71bc7ca362d",
+    "results/confirmation/report.json": "74a4ee49ca6e6c7f172ba661fdbc1c2b27e1e75d43106829401ee3c5cecd58df",
+    "results/saturation-v1/report.json": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95"
+  },
+  "specs": {
+    "0c9338d8fdbdfd55ecdbb8f7": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "14e0e61e992281dc8b1fbefa": {
+      "keys": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "op": "prior_count_time"
+    },
+    "15afbad8b6608b62515a3643": {
+      "keys": [
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "shift",
+      "target": "c1"
+    },
+    "16d01734ba4ac5b3fa8f3336": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "prior_count_time"
+    },
+    "16f6221f6899b309ef671651": {
+      "keys": [
+        "c1",
+        "c3"
+      ],
+      "op": "prior_count_time"
+    },
+    "181a8adde63d1732b166817d": {
+      "keys": [
+        "c0"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "1b8aa5a6d0ee72f5c0f4b4c6": {
+      "keys": [
+        "c0"
+      ],
+      "op": "batch_unique",
+      "target": "c3"
+    },
+    "21fcb95c0017e1c09579c6e6": {
+      "keys": [
+        "c0"
+      ],
+      "op": "batch_unique",
+      "target": "c2"
+    },
+    "242a758a82883d31ece5ab87": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "batch_count"
+    },
+    "25759a4cd755a8d7ee136ede": {
+      "keys": [
+        "c0",
+        "c2",
+        "c3"
+      ],
+      "op": "batch_unique",
+      "target": "c4"
+    },
+    "2aff75d879be000695621fe9": {
+      "keys": [
+        "c0"
+      ],
+      "op": "batch_unique",
+      "target": "c4"
+    },
+    "3171bac5cd8299277537c1f5": {
+      "keys": [
+        "c0",
+        "c1",
+        "c3"
+      ],
+      "op": "batch_count"
+    },
+    "34f387afa84ecf13a82ce4e2": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "mode": "prev",
+      "n": 3,
+      "op": "shift",
+      "target": "c2"
+    },
+    "3ae42a25588fc88588c147bd": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "3c67c32392c6378e3378d223": {
+      "keys": [
+        "c4"
+      ],
+      "op": "batch_count"
+    },
+    "3dc6e25444bbe8a51b5f8b8f": {
+      "keys": [
+        "c0",
+        "c1",
+        "c4"
+      ],
+      "op": "prior_unique_row",
+      "target": "c2"
+    },
+    "3fa4b3b025186c7603058090": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "batch_unique",
+      "target": "c4"
+    },
+    "406e4d04b8c3c3797292a907": {
+      "keys": [
+        "c0",
+        "c4"
+      ],
+      "mode": "prev",
+      "n": 3,
+      "op": "shift",
+      "target": "c1"
+    },
+    "41cb00ecff8226d690b512fc": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "prior_count_row"
+    },
+    "49184478b880dd7d02a3e2ad": {
+      "keys": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "op": "batch_count"
+    },
+    "4d8e64f318e8099f7a3a1811": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "prior_unique_row",
+      "target": "c1"
+    },
+    "56598e0b65285823c8bc8f7a": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "prior_unique_row",
+      "target": "c3"
+    },
+    "5928416ceb19dc5a0e5b01a0": {
+      "keys": [
+        "c0"
+      ],
+      "op": "prior_unique_time",
+      "target": "c3"
+    },
+    "5b00f2abd2608d8652701750": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "op": "batch_count"
+    },
+    "5b0135a136b90f7363ce9a70": {
+      "keys": [
+        "c3"
+      ],
+      "op": "prior_unique_time",
+      "target": "c2"
+    },
+    "5d92c7974ec9617fcd6e3821": {
+      "keys": [
+        "c0"
+      ],
+      "op": "prior_unique_row",
+      "target": "c4"
+    },
+    "627c727d68869560070d8f2c": {
+      "keys": [
+        "c0",
+        "c1",
+        "c3"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "63e7038aebf512da033ef4b2": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "op": "batch_unique",
+      "target": "c3"
+    },
+    "76d4338e69f660f9d16ba98d": {
+      "keys": [
+        "c1",
+        "c4"
+      ],
+      "op": "prior_count_row"
+    },
+    "792697558392b84dc2495e0a": {
+      "keys": [
+        "c0"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "gap"
+    },
+    "79f889c1cded885e8f068b50": {
+      "keys": [
+        "c0"
+      ],
+      "op": "batch_count"
+    },
+    "7ac7bb566fb744d39dc974fa": {
+      "keys": [
+        "c1"
+      ],
+      "op": "batch_unique",
+      "target": "c4"
+    },
+    "825cde458b956e4651f5f8d4": {
+      "keys": [
+        "c0",
+        "c4"
+      ],
+      "op": "prior_unique_row",
+      "target": "c2"
+    },
+    "8282612e5998dc5ae12a7c9b": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "prior_unique_row",
+      "target": "c2"
+    },
+    "84e9320465a3ebebde78d4f4": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "shift",
+      "target": "c2"
+    },
+    "866dd124b4f7559b9d36b519": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "batch_unique",
+      "target": "c3"
+    },
+    "8ed98865caeb6e401aff3c85": {
+      "keys": [
+        "c0",
+        "c2",
+        "c3"
+      ],
+      "op": "prior_unique_row",
+      "target": "c1"
+    },
+    "902fc1d0cf87818a657170f0": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "prior_unique_row",
+      "target": "c1"
+    },
+    "910a577d40c43f3dbdfc44c5": {
+      "keys": [
+        "c0",
+        "c4"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "gap"
+    },
+    "91bef3f44c4d519b018f051d": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "op": "batch_unique",
+      "target": "c4"
+    },
+    "925b9869392bce9fe90b1498": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "prior_count_row"
+    },
+    "925bab418eadfe647f286d1b": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "gap"
+    },
+    "98c0fb964fd2c89f5b604fc2": {
+      "keys": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "op": "prior_count_time"
+    },
+    "9af33580df13c96e283abd00": {
+      "keys": [
+        "c0",
+        "c4"
+      ],
+      "op": "prior_count_row"
+    },
+    "9c59002f1c74dab8e35933a8": {
+      "keys": [
+        "c1",
+        "c3"
+      ],
+      "op": "batch_count"
+    },
+    "a3094163104e4d0820aa339f": {
+      "keys": [
+        "c0",
+        "c4"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "a460f4e9f755eb547057e0be": {
+      "keys": [
+        "c1",
+        "c4"
+      ],
+      "op": "batch_count"
+    },
+    "aa690b900795e36459f55e2a": {
+      "keys": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "gap"
+    },
+    "b38d4ec35d9a0169201c0ba5": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "mode": "prev",
+      "n": 2,
+      "op": "shift",
+      "target": "c2"
+    },
+    "b6d4f1706bb52e8ff750120f": {
+      "keys": [
+        "c0",
+        "c2",
+        "c3"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "c537a49bfed73a44ca236862": {
+      "keys": [
+        "c0"
+      ],
+      "op": "prior_unique_time",
+      "target": "c4"
+    },
+    "c671ef284738340657a9a64f": {
+      "keys": [
+        "c0",
+        "c4"
+      ],
+      "op": "batch_count"
+    },
+    "c9697e319f4a16ec8a306d01": {
+      "keys": [
+        "c1"
+      ],
+      "op": "batch_count"
+    },
+    "cc44863142da191b0fb3e773": {
+      "keys": [
+        "c0"
+      ],
+      "op": "batch_unique",
+      "target": "c1"
+    },
+    "cf51b127058e7a78477cae3a": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "gap"
+    },
+    "d43dc374f066aa539b2a2ca3": {
+      "keys": [
+        "c0",
+        "c2",
+        "c3"
+      ],
+      "op": "prior_count_row"
+    },
+    "d6c892c51458d13d8e117b83": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "op": "prior_unique_row",
+      "target": "c2"
+    },
+    "d9e950568aeea1e21d1bf535": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "dc4948ce430bd56ef7940875": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "prior_unique_row",
+      "target": "c4"
+    },
+    "dd39620a89e24a73c0f94c46": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "mode": "prev",
+      "n": 1,
+      "op": "gap"
+    },
+    "e1daaf83ddca1911a6951fb6": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "batch_count"
+    },
+    "e9db7284504f4d5eec0bfc97": {
+      "keys": [
+        "c0"
+      ],
+      "op": "prior_count_row"
+    },
+    "efa715c8fc6d96e54ee20659": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "batch_unique",
+      "target": "c4"
+    },
+    "f2213fe96c597444449080df": {
+      "keys": [
+        "c0",
+        "c1",
+        "c2"
+      ],
+      "op": "prior_unique_time",
+      "target": "c4"
+    },
+    "f26d188a9fe8edbf15badf7e": {
+      "keys": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "mode": "next",
+      "n": 1,
+      "op": "gap"
+    },
+    "f281826c8fb377539dc2ec4e": {
+      "keys": [
+        "c0",
+        "c1"
+      ],
+      "op": "prior_count_row"
+    },
+    "f5c7b366ad56ae7dc7a12459": {
+      "keys": [
+        "c0",
+        "c2"
+      ],
+      "op": "batch_unique",
+      "target": "c1"
+    },
+    "f8f8f0505968f8865ab5fe43": {
+      "keys": [
+        "c0",
+        "c3"
+      ],
+      "op": "batch_unique",
+      "target": "c1"
+    }
+  },
+  "threads": 4,
+  "train_days": [
+    "2017-11-07",
+    "2017-11-08",
+    "2017-11-09"
+  ],
+  "unsupported_skipped": {
+    "census": 59,
+    "llm": 8,
+    "matched_random": 10,
+    "mixed": 4,
+    "replicated_stack": 19
+  },
+  "validation_threshold": 0.0002,
+  "version": 1,
+  "worker_sha": "554e4ef5000b418c66e2c67abaefa3d0c0176a2690e2eefa8d287a421fd8bb55"
+}

@@ -1,0 +1,6 @@
+*.csv
+*.csv.tmp
+model_*.txt
+*.log
+*.attempted
+download/
