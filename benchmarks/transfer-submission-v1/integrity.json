@@ -1,0 +1,14 @@
+{
+  "benchmarks/transfer-submission-v1/PROTOCOL.md": "aba4c3a8d9da525dc97faca68b713782ea5477e4121be567d790b6563e32fdf8",
+  "benchmarks/transfer-submission-v1/kernels.json": "99b1b673fed461b0af58285d12825ac300d3af9b9a9377857f7a272a7f30ab90",
+  "benchmarks/transfer-submission-v1/plan.json": "a067f865fbcf23ffa510203c74f68afcef63b7a80183176d7a3eb9cac109df1a",
+  "benchmarks/transfer-submission-v1/prepare.py": "5de8f6c6ac974ea21a17c730d3a7c74685a0364de0b8f6d132a0822e2cacf345",
+  "benchmarks/transfer-submission-v1/verify.py": "22069be4d65a81b9154a3fce9ef0d31c8bfa98efd7e7b191b7b24cb69bfb1107",
+  "benchmarks/transfer-submission-v1/worker.py": "79cf22ef13a98cc7107ce0e2cf68986c0f494a3fcd31fc0520728e9b11606965",
+  "kaggle/blind-transfer-a067f865-avazu/kernel-metadata.json": "edc955af41f35c579923d71f494f112aae39dd615d3b504f72d9ef8436def367",
+  "kaggle/blind-transfer-a067f865-avazu/run.py": "81704a9602e7b9d1aaeee3ee10a071e846fb312d446773da6bb02f1e192124d4",
+  "kaggle/blind-transfer-a067f865-criteo/kernel-metadata.json": "eb2a772b2925eed2b6fe330956d13ac138a8637dc37327353ed524408c525794",
+  "kaggle/blind-transfer-a067f865-criteo/run.py": "83ca501d7c41a5e6eeed8d6ee374f86d41575aa8cd64a028c9fb1645d8104872",
+  "kaggle/blind-transfer-a067f865-ieee/kernel-metadata.json": "4f1d206e1d5c57a842c6e0c955fcbd389632d790e80aa39da71151ea2b996c8a",
+  "kaggle/blind-transfer-a067f865-ieee/run.py": "da7eadccb3e8171d9180dc75d971b92fdb2bb8cdb0fbc2201633a6114fb23da0"
+}

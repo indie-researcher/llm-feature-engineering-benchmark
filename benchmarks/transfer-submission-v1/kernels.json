@@ -1,0 +1,17 @@
+{
+  "avazu": {
+    "comp": "avazu-ctr-prediction",
+    "id": "yoka33/blind-transfer-a067f865-avazu",
+    "path": "kaggle/blind-transfer-a067f865-avazu"
+  },
+  "criteo": {
+    "comp": "criteo-display-ad-challenge",
+    "id": "yoka33/blind-transfer-a067f865-criteo",
+    "path": "kaggle/blind-transfer-a067f865-criteo"
+  },
+  "ieee": {
+    "comp": "ieee-fraud-detection",
+    "id": "yoka33/blind-transfer-a067f865-ieee",
+    "path": "kaggle/blind-transfer-a067f865-ieee"
+  }
+}

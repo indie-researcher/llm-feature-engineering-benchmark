@@ -1,0 +1,1107 @@
+{
+  "configs": {
+    "avazu": {
+      "comp": "avazu-ctr-prediction",
+      "criteo_train_sha": "f09ccdc7e76403030cd56455b8c16fde6a2ab73a9e3736a1563ffb0cd02d68fb",
+      "groups": {
+        "consensus": [
+          "7425337b0055ef37c754",
+          "fc13d9a06165f78701ba",
+          "8446ccb169f44f6fc72a",
+          "af05c5a43898ae62132d",
+          "fdb80be6c99ce7ef9ec6",
+          "a808f29867f616bdfb6b",
+          "ba22a2d8e03e26b74830",
+          "5aac519177575249d851"
+        ],
+        "heuristic": [
+          "af05c5a43898ae62132d",
+          "7425337b0055ef37c754",
+          "ba22a2d8e03e26b74830",
+          "fc13d9a06165f78701ba",
+          "55e23074a92ba16b2218",
+          "fdb80be6c99ce7ef9ec6",
+          "8446ccb169f44f6fc72a",
+          "a808f29867f616bdfb6b"
+        ],
+        "llm": [
+          "7425337b0055ef37c754",
+          "909d802d22477a2976b8",
+          "8446ccb169f44f6fc72a",
+          "fc13d9a06165f78701ba",
+          "7cfb76d14e6639f0b4c1",
+          "a937cc3fed5f2921d254",
+          "bca922dbab53ce35bf97",
+          "fdb80be6c99ce7ef9ec6"
+        ],
+        "random": [
+          "fc13d9a06165f78701ba",
+          "8446ccb169f44f6fc72a",
+          "7425337b0055ef37c754",
+          "a808f29867f616bdfb6b",
+          "fdb80be6c99ce7ef9ec6",
+          "5aac519177575249d851",
+          "c2b2bc96d29287abd8cc",
+          "a937cc3fed5f2921d254"
+        ]
+      },
+      "job": "avazu",
+      "notes": [
+        "Exploratory engineering; no new confirmatory scientific evidence. Same frozen dataset-specific L3 selection votes, translated into fixed earlier-history count/nunique features (not original streaming semantics).",
+        "Conventional baseline includes raw fields, historical count and smoothed label rates; reference labels come only from earliest disjoint time block. Reference not used as model training rows.",
+        "Large datasets uniformly sampled for training; full official test predictions where verified. Holdout is evaluated after selection; no claim of leaderboard competitiveness until scored.",
+        "Criteo uses original row ordinal and checksum-verified test.txt; if absent/mismatched, validation only."
+      ],
+      "provenance": {
+        "55e23074a92ba16b2218": {
+          "research_id": "35a75c95ddaddc81b5f0abff",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "heuristic": 2
+          }
+        },
+        "5aac519177575249d851": {
+          "research_id": "83ee459eaf0c9f155e4ba192",
+          "research_spec": {
+            "keys": [
+              "c3",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 4,
+            "random": 3
+          }
+        },
+        "7425337b0055ef37c754": {
+          "research_id": "19f251b738c4772be27f85c9",
+          "research_spec": {
+            "keys": [
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 14,
+            "heuristic": 5,
+            "llm": 4,
+            "random": 5
+          }
+        },
+        "7cfb76d14e6639f0b4c1": {
+          "research_id": "1c38594fca27b5ed78e532b8",
+          "research_spec": {
+            "keys": [
+              "c0"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "llm": 2
+          }
+        },
+        "8446ccb169f44f6fc72a": {
+          "research_id": "0096748ec17a46e59b506f60",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c2",
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 9,
+            "heuristic": 1,
+            "llm": 3,
+            "random": 5
+          }
+        },
+        "909d802d22477a2976b8": {
+          "research_id": "ee3c29bf985776a181bb9973",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c2",
+              "c3"
+            ],
+            "op": "nunique",
+            "target": "c1"
+          },
+          "votes": {
+            "llm": 4
+          }
+        },
+        "a808f29867f616bdfb6b": {
+          "research_id": "6ac7e7d723972b552c90a2e9",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c2",
+              "c3",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 6,
+            "heuristic": 1,
+            "random": 4
+          }
+        },
+        "a937cc3fed5f2921d254": {
+          "research_id": "d055b7f015656d6b87226d22",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "llm": 2,
+            "random": 2
+          }
+        },
+        "af05c5a43898ae62132d": {
+          "research_id": "c19c09ec08e0b1ca5797571e",
+          "research_spec": {
+            "keys": [
+              "c0"
+            ],
+            "op": "nunique",
+            "target": "c2"
+          },
+          "votes": {
+            "consensus": 7,
+            "heuristic": 6
+          }
+        },
+        "ba22a2d8e03e26b74830": {
+          "research_id": "3b3a8faba88d940fdaae6359",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c2"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "consensus": 4,
+            "heuristic": 4
+          }
+        },
+        "bca922dbab53ce35bf97": {
+          "research_id": "01d0f7c99d9c1c5811bd8b58",
+          "research_spec": {
+            "keys": [
+              "c4"
+            ],
+            "op": "nunique",
+            "target": "c2"
+          },
+          "votes": {
+            "llm": 1
+          }
+        },
+        "c2b2bc96d29287abd8cc": {
+          "research_id": "1992fb687ca079aaaab48753",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c3",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "random": 2
+          }
+        },
+        "fc13d9a06165f78701ba": {
+          "research_id": "02eef80d29113b6b3271f6fe",
+          "research_spec": {
+            "keys": [
+              "c2"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 13,
+            "heuristic": 3,
+            "llm": 3,
+            "random": 7
+          }
+        },
+        "fdb80be6c99ce7ef9ec6": {
+          "research_id": "5138c310ae20b3c0355d74be",
+          "research_spec": {
+            "keys": [
+              "c1",
+              "c2"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 6,
+            "heuristic": 2,
+            "llm": 1,
+            "random": 3
+          }
+        }
+      },
+      "roles": [
+        "device_ip",
+        "app_id",
+        "device_id",
+        "device_model",
+        "site_id"
+      ],
+      "rounds": 450,
+      "search_cap": 500000,
+      "seed": 20261201,
+      "source_hashes": {
+        "benchmarks/saturation-v1/plan.json": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+        "results/saturation-v1/report.json": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95"
+      },
+      "specs": {
+        "55e23074a92ba16b2218": {
+          "keys": [
+            "app_id",
+            "device_ip"
+          ],
+          "op": "nunique",
+          "target": "site_id"
+        },
+        "5aac519177575249d851": {
+          "keys": [
+            "device_model",
+            "site_id"
+          ],
+          "op": "count"
+        },
+        "7425337b0055ef37c754": {
+          "keys": [
+            "site_id"
+          ],
+          "op": "count"
+        },
+        "7cfb76d14e6639f0b4c1": {
+          "keys": [
+            "device_ip"
+          ],
+          "op": "nunique",
+          "target": "site_id"
+        },
+        "8446ccb169f44f6fc72a": {
+          "keys": [
+            "app_id",
+            "device_id",
+            "device_ip",
+            "device_model"
+          ],
+          "op": "count"
+        },
+        "909d802d22477a2976b8": {
+          "keys": [
+            "device_id",
+            "device_ip",
+            "device_model"
+          ],
+          "op": "nunique",
+          "target": "app_id"
+        },
+        "a808f29867f616bdfb6b": {
+          "keys": [
+            "device_id",
+            "device_ip",
+            "device_model",
+            "site_id"
+          ],
+          "op": "count"
+        },
+        "a937cc3fed5f2921d254": {
+          "keys": [
+            "app_id",
+            "device_ip",
+            "device_model"
+          ],
+          "op": "count"
+        },
+        "af05c5a43898ae62132d": {
+          "keys": [
+            "device_ip"
+          ],
+          "op": "nunique",
+          "target": "device_id"
+        },
+        "ba22a2d8e03e26b74830": {
+          "keys": [
+            "app_id",
+            "device_id",
+            "device_ip"
+          ],
+          "op": "nunique",
+          "target": "site_id"
+        },
+        "bca922dbab53ce35bf97": {
+          "keys": [
+            "site_id"
+          ],
+          "op": "nunique",
+          "target": "device_id"
+        },
+        "c2b2bc96d29287abd8cc": {
+          "keys": [
+            "device_ip",
+            "device_model",
+            "site_id"
+          ],
+          "op": "count"
+        },
+        "fc13d9a06165f78701ba": {
+          "keys": [
+            "device_id"
+          ],
+          "op": "count"
+        },
+        "fdb80be6c99ce7ef9ec6": {
+          "keys": [
+            "app_id",
+            "device_id"
+          ],
+          "op": "count"
+        }
+      },
+      "threads": 4,
+      "threshold": 0.0001,
+      "train_cap": 3000000,
+      "valid_cap": 150000,
+      "worker_sha": "79cf22ef13a98cc7107ce0e2cf68986c0f494a3fcd31fc0520728e9b11606965"
+    },
+    "criteo": {
+      "comp": "criteo-display-ad-challenge",
+      "criteo_train_sha": "f09ccdc7e76403030cd56455b8c16fde6a2ab73a9e3736a1563ffb0cd02d68fb",
+      "groups": {
+        "consensus": [
+          "06666db0c8de86322db6",
+          "66257302e1507956bab6",
+          "fce20620fb702dc6aa33",
+          "8f6ebc749f0d4c6d70fe",
+          "a9fbf23f9e25673a06a3",
+          "88bf10fd0941bd4403a4",
+          "177fa97ac3f09b9c273b",
+          "314a4c6ba7bcf852615d"
+        ],
+        "heuristic": [
+          "fce20620fb702dc6aa33",
+          "a9fbf23f9e25673a06a3",
+          "06666db0c8de86322db6",
+          "66257302e1507956bab6",
+          "88bf10fd0941bd4403a4",
+          "8f6ebc749f0d4c6d70fe"
+        ],
+        "llm": [
+          "06666db0c8de86322db6",
+          "314a4c6ba7bcf852615d",
+          "8f6ebc749f0d4c6d70fe",
+          "66257302e1507956bab6",
+          "88bf10fd0941bd4403a4",
+          "fce20620fb702dc6aa33",
+          "1a67d1d1f4b2581c5bae",
+          "a9fbf23f9e25673a06a3"
+        ],
+        "random": [
+          "66257302e1507956bab6",
+          "8f6ebc749f0d4c6d70fe",
+          "177fa97ac3f09b9c273b",
+          "06666db0c8de86322db6",
+          "ad8fa361a9141c5762ec",
+          "a9fbf23f9e25673a06a3",
+          "b28936b0120420f59fa0",
+          "fce20620fb702dc6aa33"
+        ]
+      },
+      "job": "criteo",
+      "notes": [
+        "Exploratory engineering; no new confirmatory scientific evidence. Same frozen dataset-specific L3 selection votes, translated into fixed earlier-history count/nunique features (not original streaming semantics).",
+        "Conventional baseline includes raw fields, historical count and smoothed label rates; reference labels come only from earliest disjoint time block. Reference not used as model training rows.",
+        "Large datasets uniformly sampled for training; full official test predictions where verified. Holdout is evaluated after selection; no claim of leaderboard competitiveness until scored.",
+        "Criteo uses original row ordinal and checksum-verified test.txt; if absent/mismatched, validation only."
+      ],
+      "provenance": {
+        "06666db0c8de86322db6": {
+          "research_id": "19f251b738c4772be27f85c9",
+          "research_spec": {
+            "keys": [
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 14,
+            "heuristic": 5,
+            "llm": 5,
+            "random": 4
+          }
+        },
+        "177fa97ac3f09b9c273b": {
+          "research_id": "1473221fc6d5d38061675ede",
+          "research_spec": {
+            "keys": [
+              "c2"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "consensus": 4,
+            "random": 4
+          }
+        },
+        "1a67d1d1f4b2581c5bae": {
+          "research_id": "01d0f7c99d9c1c5811bd8b58",
+          "research_spec": {
+            "keys": [
+              "c4"
+            ],
+            "op": "nunique",
+            "target": "c2"
+          },
+          "votes": {
+            "llm": 1
+          }
+        },
+        "314a4c6ba7bcf852615d": {
+          "research_id": "ee3c29bf985776a181bb9973",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c2",
+              "c3"
+            ],
+            "op": "nunique",
+            "target": "c1"
+          },
+          "votes": {
+            "consensus": 4,
+            "llm": 4
+          }
+        },
+        "66257302e1507956bab6": {
+          "research_id": "02eef80d29113b6b3271f6fe",
+          "research_spec": {
+            "keys": [
+              "c2"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 13,
+            "heuristic": 3,
+            "llm": 3,
+            "random": 7
+          }
+        },
+        "88bf10fd0941bd4403a4": {
+          "research_id": "2f26b80e7a4b1dc2248ab4a9",
+          "research_spec": {
+            "keys": [
+              "c1"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "consensus": 6,
+            "heuristic": 2,
+            "llm": 3
+          }
+        },
+        "8f6ebc749f0d4c6d70fe": {
+          "research_id": "0096748ec17a46e59b506f60",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c2",
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 9,
+            "heuristic": 1,
+            "llm": 3,
+            "random": 5
+          }
+        },
+        "a9fbf23f9e25673a06a3": {
+          "research_id": "0843bd894f108b6a39ff9f98",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c2",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 9,
+            "heuristic": 6,
+            "llm": 1,
+            "random": 2
+          }
+        },
+        "ad8fa361a9141c5762ec": {
+          "research_id": "e17abf1f928ae574de63b7fe",
+          "research_spec": {
+            "keys": [
+              "c2"
+            ],
+            "op": "nunique",
+            "target": "c1"
+          },
+          "votes": {
+            "random": 3
+          }
+        },
+        "b28936b0120420f59fa0": {
+          "research_id": "1992fb687ca079aaaab48753",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c3",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "random": 2
+          }
+        },
+        "fce20620fb702dc6aa33": {
+          "research_id": "1c38594fca27b5ed78e532b8",
+          "research_spec": {
+            "keys": [
+              "c0"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "consensus": 11,
+            "heuristic": 7,
+            "llm": 2,
+            "random": 2
+          }
+        }
+      },
+      "roles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "rounds": 450,
+      "search_cap": 500000,
+      "seed": 20261201,
+      "source_hashes": {
+        "benchmarks/saturation-v1/plan.json": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+        "results/saturation-v1/report.json": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95"
+      },
+      "specs": {
+        "06666db0c8de86322db6": {
+          "keys": [
+            "C5"
+          ],
+          "op": "count"
+        },
+        "177fa97ac3f09b9c273b": {
+          "keys": [
+            "C3"
+          ],
+          "op": "nunique",
+          "target": "C5"
+        },
+        "1a67d1d1f4b2581c5bae": {
+          "keys": [
+            "C5"
+          ],
+          "op": "nunique",
+          "target": "C3"
+        },
+        "314a4c6ba7bcf852615d": {
+          "keys": [
+            "C1",
+            "C3",
+            "C4"
+          ],
+          "op": "nunique",
+          "target": "C2"
+        },
+        "66257302e1507956bab6": {
+          "keys": [
+            "C3"
+          ],
+          "op": "count"
+        },
+        "88bf10fd0941bd4403a4": {
+          "keys": [
+            "C2"
+          ],
+          "op": "nunique",
+          "target": "C5"
+        },
+        "8f6ebc749f0d4c6d70fe": {
+          "keys": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "op": "count"
+        },
+        "a9fbf23f9e25673a06a3": {
+          "keys": [
+            "C1",
+            "C2",
+            "C3",
+            "C5"
+          ],
+          "op": "count"
+        },
+        "ad8fa361a9141c5762ec": {
+          "keys": [
+            "C3"
+          ],
+          "op": "nunique",
+          "target": "C2"
+        },
+        "b28936b0120420f59fa0": {
+          "keys": [
+            "C1",
+            "C4",
+            "C5"
+          ],
+          "op": "count"
+        },
+        "fce20620fb702dc6aa33": {
+          "keys": [
+            "C1"
+          ],
+          "op": "nunique",
+          "target": "C5"
+        }
+      },
+      "threads": 4,
+      "threshold": 0.0001,
+      "train_cap": 3000000,
+      "valid_cap": 150000,
+      "worker_sha": "79cf22ef13a98cc7107ce0e2cf68986c0f494a3fcd31fc0520728e9b11606965"
+    },
+    "ieee": {
+      "comp": "ieee-fraud-detection",
+      "criteo_train_sha": "f09ccdc7e76403030cd56455b8c16fde6a2ab73a9e3736a1563ffb0cd02d68fb",
+      "groups": {
+        "consensus": [
+          "7848b182116578a5ab57",
+          "fb02ae9c952036506c97",
+          "efa5b6e9b957009ad4c5",
+          "61f4ab0a307f6317b0fc",
+          "7370d495e923133ab046",
+          "6c2a020539b4c8640c23",
+          "4194dcc5035e7a8803e2",
+          "304c9f172d96fd5a4242"
+        ],
+        "heuristic": [
+          "efa5b6e9b957009ad4c5",
+          "7848b182116578a5ab57",
+          "d83f2e6c560a0841b8dc",
+          "4194dcc5035e7a8803e2",
+          "6c2a020539b4c8640c23",
+          "61f4ab0a307f6317b0fc",
+          "fb02ae9c952036506c97",
+          "bd9f4501280b5e99bca0"
+        ],
+        "llm": [
+          "7848b182116578a5ab57",
+          "7370d495e923133ab046",
+          "304c9f172d96fd5a4242",
+          "851d18a23dfb82d968f4",
+          "bd9f4501280b5e99bca0",
+          "6c7f6bd944160ca62b9b",
+          "b0298bf1d473c72437ae",
+          "efa5b6e9b957009ad4c5"
+        ],
+        "random": [
+          "fb02ae9c952036506c97",
+          "61f4ab0a307f6317b0fc",
+          "7848b182116578a5ab57",
+          "7370d495e923133ab046",
+          "6c2a020539b4c8640c23",
+          "4194dcc5035e7a8803e2",
+          "efa5b6e9b957009ad4c5",
+          "cfadefb80c4166d61e97"
+        ]
+      },
+      "job": "ieee",
+      "notes": [
+        "Exploratory engineering; no new confirmatory scientific evidence. Same frozen dataset-specific L3 selection votes, translated into fixed earlier-history count/nunique features (not original streaming semantics).",
+        "Conventional baseline includes raw fields, historical count and smoothed label rates; reference labels come only from earliest disjoint time block. Reference not used as model training rows.",
+        "Large datasets uniformly sampled for training; full official test predictions where verified. Holdout is evaluated after selection; no claim of leaderboard competitiveness until scored.",
+        "Criteo uses original row ordinal and checksum-verified test.txt; if absent/mismatched, validation only."
+      ],
+      "provenance": {
+        "304c9f172d96fd5a4242": {
+          "research_id": "f6bdd2a02905552e639e3301",
+          "research_spec": {
+            "keys": [
+              "c1",
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 6,
+            "llm": 3
+          }
+        },
+        "4194dcc5035e7a8803e2": {
+          "research_id": "a8b2a0822ba9487c525594ed",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c2"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 6,
+            "heuristic": 3,
+            "random": 3
+          }
+        },
+        "61f4ab0a307f6317b0fc": {
+          "research_id": "6ac7e7d723972b552c90a2e9",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c2",
+              "c3",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 8,
+            "heuristic": 1,
+            "random": 6
+          }
+        },
+        "6c2a020539b4c8640c23": {
+          "research_id": "5138c310ae20b3c0355d74be",
+          "research_spec": {
+            "keys": [
+              "c1",
+              "c2"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 6,
+            "heuristic": 2,
+            "random": 3
+          }
+        },
+        "6c7f6bd944160ca62b9b": {
+          "research_id": "d5ec7aecc110fb9634485bf8",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1"
+            ],
+            "op": "nunique",
+            "target": "c3"
+          },
+          "votes": {
+            "llm": 2
+          }
+        },
+        "7370d495e923133ab046": {
+          "research_id": "63511e2954064a6b7b2f972d",
+          "research_spec": {
+            "keys": [
+              "c1"
+            ],
+            "op": "nunique",
+            "target": "c3"
+          },
+          "votes": {
+            "consensus": 7,
+            "llm": 3,
+            "random": 4
+          }
+        },
+        "7848b182116578a5ab57": {
+          "research_id": "19f251b738c4772be27f85c9",
+          "research_spec": {
+            "keys": [
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 15,
+            "heuristic": 5,
+            "llm": 5,
+            "random": 5
+          }
+        },
+        "851d18a23dfb82d968f4": {
+          "research_id": "67d213609995f0c1a49d7eb4",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "llm": 2
+          }
+        },
+        "b0298bf1d473c72437ae": {
+          "research_id": "f337072602a491d906b395d1",
+          "research_spec": {
+            "keys": [
+              "c2",
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "llm": 2
+          }
+        },
+        "bd9f4501280b5e99bca0": {
+          "research_id": "cd6bfcbc653ac9540beb5c80",
+          "research_spec": {
+            "keys": [
+              "c1"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "heuristic": 1,
+            "llm": 2
+          }
+        },
+        "cfadefb80c4166d61e97": {
+          "research_id": "1992fb687ca079aaaab48753",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c3",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "random": 2
+          }
+        },
+        "d83f2e6c560a0841b8dc": {
+          "research_id": "3b3a8faba88d940fdaae6359",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c2"
+            ],
+            "op": "nunique",
+            "target": "c4"
+          },
+          "votes": {
+            "heuristic": 4
+          }
+        },
+        "efa5b6e9b957009ad4c5": {
+          "research_id": "0843bd894f108b6a39ff9f98",
+          "research_spec": {
+            "keys": [
+              "c0",
+              "c1",
+              "c2",
+              "c4"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 9,
+            "heuristic": 6,
+            "llm": 1,
+            "random": 2
+          }
+        },
+        "fb02ae9c952036506c97": {
+          "research_id": "c71fa7a10c5939741a5d76e6",
+          "research_spec": {
+            "keys": [
+              "c3"
+            ],
+            "op": "count"
+          },
+          "votes": {
+            "consensus": 10,
+            "heuristic": 1,
+            "random": 8
+          }
+        }
+      },
+      "roles": [
+        "card1",
+        "ProductCD",
+        "DeviceType",
+        "DeviceInfo",
+        "addr1"
+      ],
+      "rounds": 450,
+      "search_cap": 500000,
+      "seed": 20261201,
+      "source_hashes": {
+        "benchmarks/saturation-v1/plan.json": "48fa1c64258e4ec35946ddc5740b6e39d37ccbdd886500879b2644f66c417525",
+        "results/saturation-v1/report.json": "2023a07fd7138a6a52b82c9e317a57d156b4f3a6de3a093e78956488f1bddb95"
+      },
+      "specs": {
+        "304c9f172d96fd5a4242": {
+          "keys": [
+            "DeviceInfo",
+            "ProductCD"
+          ],
+          "op": "count"
+        },
+        "4194dcc5035e7a8803e2": {
+          "keys": [
+            "DeviceType",
+            "card1"
+          ],
+          "op": "count"
+        },
+        "61f4ab0a307f6317b0fc": {
+          "keys": [
+            "DeviceInfo",
+            "DeviceType",
+            "addr1",
+            "card1"
+          ],
+          "op": "count"
+        },
+        "6c2a020539b4c8640c23": {
+          "keys": [
+            "DeviceType",
+            "ProductCD"
+          ],
+          "op": "count"
+        },
+        "6c7f6bd944160ca62b9b": {
+          "keys": [
+            "ProductCD",
+            "card1"
+          ],
+          "op": "nunique",
+          "target": "DeviceInfo"
+        },
+        "7370d495e923133ab046": {
+          "keys": [
+            "ProductCD"
+          ],
+          "op": "nunique",
+          "target": "DeviceInfo"
+        },
+        "7848b182116578a5ab57": {
+          "keys": [
+            "addr1"
+          ],
+          "op": "count"
+        },
+        "851d18a23dfb82d968f4": {
+          "keys": [
+            "DeviceInfo",
+            "card1"
+          ],
+          "op": "count"
+        },
+        "b0298bf1d473c72437ae": {
+          "keys": [
+            "DeviceInfo",
+            "DeviceType"
+          ],
+          "op": "count"
+        },
+        "bd9f4501280b5e99bca0": {
+          "keys": [
+            "ProductCD"
+          ],
+          "op": "count"
+        },
+        "cfadefb80c4166d61e97": {
+          "keys": [
+            "DeviceInfo",
+            "addr1",
+            "card1"
+          ],
+          "op": "count"
+        },
+        "d83f2e6c560a0841b8dc": {
+          "keys": [
+            "DeviceType",
+            "ProductCD",
+            "card1"
+          ],
+          "op": "nunique",
+          "target": "addr1"
+        },
+        "efa5b6e9b957009ad4c5": {
+          "keys": [
+            "DeviceType",
+            "ProductCD",
+            "addr1",
+            "card1"
+          ],
+          "op": "count"
+        },
+        "fb02ae9c952036506c97": {
+          "keys": [
+            "DeviceInfo"
+          ],
+          "op": "count"
+        }
+      },
+      "threads": 4,
+      "threshold": 0.0001,
+      "train_cap": 590540,
+      "valid_cap": 150000,
+      "worker_sha": "79cf22ef13a98cc7107ce0e2cf68986c0f494a3fcd31fc0520728e9b11606965"
+    }
+  },
+  "criteo_sources": [
+    "mrkmakr/criteo-dataset"
+  ],
+  "gpu_hosts": 2
+}
