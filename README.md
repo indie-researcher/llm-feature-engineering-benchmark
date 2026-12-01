@@ -34,5 +34,14 @@ The mechanism experiment reduced the individual-feature advantage under richer b
 
 See [frozen protocol](benchmarks/saturation-v1/PROTOCOL.md). The follow-up excludes exact baseline duplicates, uses strictly prior-event statistics, tests four nested baselines and records conditional temporal-block uncertainty and CPU fit costs. Criteo is the only new dataset; other periods were previously inspected. No claims of independent tasks, dollar superiority or leaderboard competitiveness.
 
-Status: frozen protocol, results pending.
+### Frozen saturation experiment results
+
+| Dataset | L0 single advantage | L3 single advantage | L3-L0 attenuation | L3 reranked stack advantage | L3 heuristic contrast |
+|---|---:|---:|---:|---:|---:|
+| td | +0.001058 | -0.000174 | -0.001232 | -0.000439 | +0.001010 |
+| avazu | -0.000240 | +0.000195 | +0.000435 | -0.000148 | +0.000041 |
+| ieee | +0.001701 | -0.000571 | -0.002272 | -0.001019 | -0.001436 |
+| criteo | +0.000044 | +0.000022 | -0.000021 | +0.000000 | +0.000000 |
+
+Full [report](results/saturation-v1/report.json) includes paired contrasts, baseline performance, conditional block-bootstrap intervals, seed audit and fit costs. Intervals are conditional descriptive uncertainty, not independent task-level inference. The candidate grammar and sampled-stream features differ from previous studies.
 <!-- saturation-v1:end -->
