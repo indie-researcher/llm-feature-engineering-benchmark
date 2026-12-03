@@ -1,23 +1,8 @@
-#!/usr/bin/env bash
-set -euo pipefail
-SELF=$(realpath "$0")
-if [[ ${FINAL_AUDIT_LIMITED:-0} != 1 ]]; then
- export FINAL_AUDIT_LIMITED=1
- exec timeout --kill-after=15s 110m bash "$SELF" "$@"
-fi
-cd "$(git rev-parse --show-toplevel)"
-[[ -f results/saturation-v1/report.json && -f data/confirmation_plan.json ]] || { echo 'Run from blind-feature-discovery repository.' >&2; exit 1; }
-case ${1:-audit} in
- collect-td) bash run_talkingdata_submission_v2.sh collect; exit;;
- submit-td) bash run_talkingdata_submission_v2.sh submit-all; exit;;
- audit|offline|diagnose-criteo|diagnostic-status|diagnostic-collect) ;;
- *) echo "Usage: $0 {audit|offline|collect-td|submit-td|diagnose-criteo|diagnostic-status|diagnostic-collect}";exit 2;;
-esac
-python3 - "${1:-audit}" <<'PY'
 import ast,csv,hashlib,io,json,math,os,re,subprocess,sys,datetime,collections
 from pathlib import Path
 R=Path.cwd(); O=R/'results/final-audit-v1'; O.mkdir(parents=True,exist_ok=True)
 mode=sys.argv[1]; checks=[]; sources={}; errors=[]
+if mode not in ("offline", "audit"): raise SystemExit("Historical diagnostic execution is not exposed here.")
 def sha(p):
  h=hashlib.sha256()
  with p.open('rb') as f:
@@ -269,4 +254,3 @@ for i,v in enumerate(satrows):
  svg.append(f'<circle cx="{xx(v["attenuation"]):.2f}" cy="{y}" r="5" fill="#315d83"/>')
 svg.extend([f'<line x1="{left}" y1="255" x2="{right}" y2="255" stroke="#333"/>',f'<text x="{left}" y="276">{lo:+.4f}</text>',f'<text x="{xx(0):.2f}" y="276" text-anchor="middle">0</text>',f'<text x="{right}" y="276" text-anchor="end">{hi:+.4f}</text>','<text x="24" y="305" font-size="12">Avazu: no interval (three temporal blocks). Conditional on fitted models, not across tasks.</text>','</g></svg>']);(O/'attenuation.svg').write_text('\n'.join(svg))
 (O/'FINAL_REVIEW.md').write_text('\n'.join(lines));print('Audit:' ,O/'audit.json');print('Review:',O/'FINAL_REVIEW.md');print('Blocked:',sum(c['status']=='BLOCKED' for c in checks),'review:',sum(c['status']=='REVIEW' for c in checks));print('README and Git untouched.');sys.exit(1 if any(c['status']=='BLOCKED' for c in checks) else 0)
-PY

@@ -1,13 +1,8 @@
-#!/usr/bin/env bash
-set -euo pipefail
-# Offline, read-only with respect to existing research, Git and README.
-cd "${REPO:-$HOME/AAA_GHUB/blind-feature-discovery}"
-python3 - "$@" <<'PY'
 import csv, hashlib, html, io, json, os, re, subprocess, sys
 from pathlib import Path
 from collections import Counter
 root=Path.cwd(); audit=root/'results/final-audit-v1/audit.json'; out=root/'results/publication-review-v1'
-if not audit.is_file(): sys.exit('Missing final audit. Run bash run_final_audit_v2.sh audit first.')
+if not audit.is_file(): sys.exit('Missing final audit. Run bash scripts/audit.sh audit first.')
 a=json.loads(audit.read_text()); checks=Counter(x['status'] for x in a['checks'])
 if checks['BLOCKED']: sys.exit('Final audit still has blocked checks; resolve these first.')
 if set(a['engineering'])!={'td','avazu','ieee','criteo'}: sys.exit('Missing competition results')
@@ -185,7 +180,7 @@ The results are frozen; do not rerun searches to select a favorable outcome. The
 1. Clone the repository and obtain each competition's data via its authorized source. Do not redistribute raw competition data or submission files.
 2. Record Python, Kaggle CLI, LightGBM, pandas and NumPy versions; use the versions in worker journals where recorded. No exact dependency lock was verified by this script.
 3. Review the frozen protocols under `benchmarks/`, including the confirmation, mapping, mechanism and saturation plans. Original LLM inference may not be reproducible bit-for-bit because hosted models can change; frozen proposal pools allow downstream replay.
-4. From the project root, run `bash run_final_audit_v2.sh audit` to regenerate the audit (queries Kaggle scores), then `bash run_publication_review.sh` to regenerate these notes, tables and figures without new remote execution.
+4. From the project root, run `bash scripts/audit.sh audit` to regenerate the audit (queries Kaggle scores), then `bash scripts/publication_review.sh` to regenerate these notes, tables and figures without new remote execution.
 5. Review the final report, source checksums, repaired worker versions, tracked-file flags and the manual review checklist. Do not blindly stage all files.
 6. Choose a license only for code you have rights to publish; verify competition terms and third-party licenses separately. Use an explicit allowlist to stage reviewed artifacts; tag only after review.
 
@@ -203,4 +198,3 @@ print('Publication pack:',out)
 print('Audit:',dict(checks),'Source mismatches:',sum(r['status']!='MATCH' for r in source_rows),'Hygiene flags:',len(risks))
 print('README, Git and research results unchanged. Review SIGNOFF.md manually.')
 if any(r['status']!='MATCH' for r in source_rows):sys.exit('Source verification incomplete; inspect source_verification.json before release.')
-PY

@@ -79,3 +79,19 @@ sample_submission.csv*
 /results/final-audit-v1/attenuation.svg
 /results/final-audit-v1/diagnostic/diagnostic.json
 # END publication cleanup
+
+# Historical operational launchers
+/run_*.sh
+/repair_*.sh
+/bootstrap_*.sh
+/apply_*.sh
+/patch_*.sh
+/prepare_*.sh
+/retry_*.sh
+/finalize_*.sh
+/publish_*.sh
+/clean_*.sh
+/clean_feature_benchmark*.py
+/tidy_repo.sh
+/scripts/kaggle_jobs.sh
+/scripts/confirmation_jobs.sh

@@ -138,14 +138,15 @@ This is an empirical stress test, not a claim of universal LLM failure, statisti
 
 ## Reproduce
 
+[Local replay and historical execution guide](docs/REPRODUCTION.md).
 [Repository map](docs/REPOSITORY_MAP.md) explains the file layout and local-only artifacts.
 
 The frozen proposal pools, protocols, reports and journals are the basis for downstream replay. Obtain competition data through authorized sources; original hosted model outputs may not be reproducible bit-for-bit.
 
 ```bash
 # From the project root, with the frozen outputs available:
-bash run_final_audit_v2.sh audit
-bash run_publication_review.sh
+bash scripts/audit.sh audit
+bash scripts/publication_review.sh
 ```
 
 These commands regenerate audit and publication artifacts without new training or submissions. The audit queries Kaggle scores and requires the original local submission artifacts for its full integrity checks. Raw competition data and prediction CSVs should not be redistributed; a public checkout alone may therefore not support every audit check. No exact dependency lock has been independently verified.
